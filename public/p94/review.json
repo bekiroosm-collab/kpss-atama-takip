@@ -125,8 +125,8 @@
     "status": "pending",
     "reason": "Ayrıntı alanları boş ve belediye metniyle şartlar doğrulanamadı.",
     "evidence": "https://kariyerkapisi.gov.tr/IlanDetay?i=9ff8772a-9434-42fb-84ad-f8080f79640d",
-    "checkedAt": "2026-12-02T22:24:56Z",
-    "lastAttempt": "Portalda ilan şartları görüntülenemedi."
+    "checkedAt": "2026-12-02T22:44:22Z",
+    "lastAttempt": "Bağlantı tekrar kontrol edildi. Başvuru şartlarının tamamı doğrulanamadı."
   },
   "https://kariyerkapisi.gov.tr/IlanDetay?i=35749108-46fb-4b62-bc89-3700f1525802": {
     "status": "ineligible",
@@ -6700,11 +6700,10 @@
     "lastAttempt": "27 Kasım Resmî Gazete ekinde itfaiye eri alımının iptali yeniden doğrulandı."
   },
   "https://yerelyonetimler.csb.gov.tr/antalya-ili-akseki-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-478744": {
-    "status": "pending",
-    "reason": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek.",
-    "checkedAt": "2026-12-02T05:54:50Z",
-    "evidence": "https://yerelyonetimler.csb.gov.tr/antalya-ili-akseki-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-478744",
-    "lastAttempt": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek."
+    "status": "ineligible",
+    "checkedAt": "2026-12-02T22:44:22Z",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261108-4-6.pdf",
+    "reason": "8 Kasım tarihli kadro tablosunda tek mühendis kadrosu için ilgili lisans programı, B sınıfı ehliyet ve 2026 KPSS P3 en az 75 şartı var."
   },
   "https://yerelyonetimler.csb.gov.tr/antalya-ili-gundogmus-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-478729": {
     "status": "pending",
@@ -6716,9 +6715,9 @@
   "https://yerelyonetimler.csb.gov.tr/tokat-ili-tanoba-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-478728": {
     "status": "pending",
     "reason": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek.",
-    "checkedAt": "2026-12-02T05:54:50Z",
+    "checkedAt": "2026-12-02T22:44:22Z",
     "evidence": "https://yerelyonetimler.csb.gov.tr/tokat-ili-tanoba-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-478728",
-    "lastAttempt": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek."
+    "lastAttempt": "8 Kasım çeşitli ilan dizininde Tanoba ilanı bulundu. 20261108-4-8.pdf açılamadı. Kadro tablosu yeniden kontrol edilecek."
   },
   "https://yerelyonetimler.csb.gov.tr/mugla-ili-ula-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alimi-ilani-duyuru-478727": {
     "status": "ineligible",
@@ -19898,15 +19897,15 @@
     "status": "pending",
     "reason": "2 Aralık tarihli 11 sürekli işçi alımında lise mezuniyetini kabul eden kadrolar var. Tabloda P94 şartı belirtilmiyor. İŞKUR talep kaydında seçim yöntemi ve son tarih araştırılacak.",
     "evidence": "https://www.esk.gov.tr/upload/Node/17484/files/SUREKLI_ISCI_ALIMI_NITELIK_NICELIK_TABLOSU.pdf",
-    "checkedAt": "2026-12-02T22:24:56Z",
-    "lastAttempt": "İŞKUR talebinin seçim usulü doğrulanamadı."
+    "checkedAt": "2026-12-02T22:44:22Z",
+    "lastAttempt": "Kurumun 11 işçi için yayımladığı nitelik ve sayı tablosu açıldı. Güncel İŞKUR taleplerinin seçim yöntemi belirsiz."
   },
   "https://www.esk.gov.tr/tr/17485/Yeni-4857-Sayili-Kanuna-T-bi-Surekli-Isci-Statusunde-Engelli-Eski-Hukumlu-ve-Terorle-Mucadelede-Malul-Sayilmayacak-Sekilde-Yaralanan-Niteliklerini-Haiz-Personel-Alimi-Hakkinda-Duyuru": {
     "status": "pending",
     "reason": "Özel statülü işçi kadrolarının ek tablosu okundu. İŞKUR talebinde P94 ile başvuru ve son tarih doğrulanamadı.",
     "evidence": "https://www.esk.gov.tr/upload/Node/17485/files/SUREKLI_ISCI_STATUSUNDE_ENGELLI_ESKI_HUKUMLU_VE_TERORLE_MUCADELEDE_MALUL_SAYILMAYACAK_SEKILDE_YARALANAN_PERSONEL_ALIMI_NITELIK_NICELIK_TABLOSU.pdf",
-    "checkedAt": "2026-12-02T22:24:56Z",
-    "lastAttempt": "İŞKUR talebinin seçim usulü doğrulanamadı."
+    "checkedAt": "2026-12-02T22:44:22Z",
+    "lastAttempt": "Bağlantı tekrar kontrol edildi. Başvuru şartlarının tamamı doğrulanamadı."
   },
   "https://omerhalisdemir.edu.tr/personel/personel/duyuru/97027": {
     "status": "closed",
@@ -19968,5 +19967,11 @@
     "reason": "2 Aralık duyurusu zabıt kâtibi sözlü sınav sonuçlarını ve kazananların 17 Aralık evrak teslim süresini bildiriyor.",
     "evidence": "https://cankiri.adalet.gov.tr/sozlesmeli-zabit-katibi-mubasir-hizmetli-ve-asci-sinav-sonuclarina-iliskin-duyuru",
     "checkedAt": "2026-12-02T22:24:56Z"
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261108-4-6.pdf": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-02T22:44:22Z",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261108-4-6.pdf",
+    "reason": "8 Kasım tarihli kadro tablosunda tek mühendis kadrosu için ilgili lisans programı, B sınıfı ehliyet ve 2026 KPSS P3 en az 75 şartı var."
   }
 }
