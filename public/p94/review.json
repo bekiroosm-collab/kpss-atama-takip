@@ -149,9 +149,10 @@
   },
   "https://izmir.bel.tr/tr/Haberler/izmir-buyuksehir-belediyesi-90-zabita-memuru-alacak/59670/156": {
     "status": "ineligible",
-    "checkedAt": "2026-11-20T20:46:57Z",
-    "reason": "İzmir’in 90 zabıta memuru kadrosunun 60’ı lisans, 30’u ön lisans mezunlarına ayrılmış.",
-    "evidence": "https://izmir.bel.tr/tr/Haberler/izmir-buyuksehir-belediyesi-90-zabita-memuru-alacak/59670/156"
+    "checkedAt": "2026-12-02T07:23:00Z",
+    "reason": "60 lisans ve 30 ön lisans kadrosu var.",
+    "evidence": "https://izmir.bel.tr/tr/Haberler/izmir-buyuksehir-belediyesi-90-zabita-memuru-alacak/59670/156",
+    "lastAttempt": "60 lisans ve 30 ön lisans kadrosu var."
   },
   "https://personel.akdeniz.edu.tr/tr/duyuru/t_c__akdeniz_universitesi_rektorlugunden_surekli_isci_alim_ilani-19880": {
     "status": "ineligible",
@@ -18751,10 +18752,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261126-4-11.pdf": {
     "status": "ineligible",
-    "reason": "Özburun Belediyesi iki sürekli işçi kadrosu için şartları sağlayan tüm adayları noter kurasına alıyor.",
+    "reason": "Özburun Belediyesinin iki lise mezunu operatör kadrosunda noter kurası, sözlü ve uygulamalı sınav var. P94 şartı bulunmuyor.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261126-4-11.pdf",
-    "checkedAt": "2026-11-28T10:09:17Z",
-    "lastAttempt": "Özburun Belediyesinin iki operatör pozisyonu için noter kurası, sözlü ve uygulamalı sınav yapılacak."
+    "checkedAt": "2026-12-02T07:23:00Z",
+    "lastAttempt": "Özburun Belediyesinin iki lise mezunu operatör kadrosunda noter kurası, sözlü ve uygulamalı sınav var. P94 şartı bulunmuyor."
   },
   "https://istanbulanadolu.adalet.gov.tr/sozlesmeli-personel-zabit-katibi-mubasir-koruma-ve-guvenlik-gorevlisi-teknisyen-destek-personel": {
     "status": "closed",
@@ -19546,11 +19547,11 @@
     "evidence": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU%2FUNIVERSAL%2F2026%2FDuyuru_27112026_Guvenlik.pdf"
   },
   "https://www.caldiran.bel.tr/duyuru/gecici-personel-alimi": {
-    "status": "pending",
-    "reason": "Belediyenin ilan eki açıldı. Görsel PDF’de P94 şartı ve açık başvuru süresi doğrulanamadı.",
-    "checkedAt": "2026-12-02T05:54:50Z",
+    "status": "closed",
+    "reason": "Ek formdaki üç geçici beden işçisi için son başvuru 25 Kasım 2026 saat 17.00.",
+    "checkedAt": "2026-12-02T07:23:00Z",
     "evidence": "https://www.caldiran.bel.tr/duyuru/gecici-personel-alimi",
-    "lastAttempt": "Belediyenin ilan eki açıldı. Görsel PDF’de P94 şartı ve açık başvuru süresi doğrulanamadı."
+    "lastAttempt": "Ek formdaki üç geçici beden işçisi için son başvuru 25 Kasım 2026 saat 17.00."
   },
   "https://www.cerkezkoy.bel.tr/duyuru-detay/hurdaatil-araclarin-toplatilmasi": {
     "status": "ineligible",
@@ -19735,11 +19736,11 @@
     "lastAttempt": "Sayfanın konusu “Zabıta Ekiplerinden Kantinlere Denetim”. Açık bir P94 personel alımı içermiyor."
   },
   "https://www.tortum.bel.tr/duyuru/tortum-belediyesi-personel-alimi-duyurusu": {
-    "status": "pending",
-    "reason": "Belediyenin ilan eki açıldı. Görsel PDF’de P94 şartı ve açık başvuru süresi doğrulanamadı.",
-    "checkedAt": "2026-12-02T05:54:50Z",
+    "status": "closed",
+    "reason": "Ek işçi alım formunda başvuru tarihleri 12–16 Ocak 2026.",
+    "checkedAt": "2026-12-02T07:23:00Z",
     "evidence": "https://www.tortum.bel.tr/duyuru/tortum-belediyesi-personel-alimi-duyurusu",
-    "lastAttempt": "Belediyenin ilan eki açıldı. Görsel PDF’de P94 şartı ve açık başvuru süresi doğrulanamadı."
+    "lastAttempt": "Ek işçi alım formunda başvuru tarihleri 12–16 Ocak 2026."
   },
   "https://personel.aku.edu.tr/2026/11/25/2026-2-sozlesmeli-personel-alimi-2-yedek-liste/": {
     "status": "closed",
@@ -19925,23 +19926,30 @@
   },
   "https://www.bursa.bel.tr/duyuru/bursa-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-90-adet-zabita-memuru-alim-ilani": {
     "status": "ineligible",
-    "reason": "Bursa Büyükşehir Belediyesinin beş zabıta satırı P93 veya P3 istiyor.",
-    "checkedAt": "2026-12-02T05:54:50Z",
+    "reason": "90 zabıta memuru kadrosu için ön lisans veya lisans gerekiyor.",
+    "checkedAt": "2026-12-02T07:23:00Z",
     "evidence": "https://www.bursa.bel.tr/duyuru/bursa-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-90-adet-zabita-memuru-alim-ilani",
-    "lastAttempt": "Bursa Büyükşehir Belediyesinin beş zabıta satırı P93 veya P3 istiyor."
+    "lastAttempt": "90 zabıta memuru kadrosu için ön lisans veya lisans gerekiyor."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261129-4-8.pdf": {
     "status": "ineligible",
-    "reason": "Başyayla Belediyesi inşaat mühendisliği lisans mezuniyeti ve en az 75 P3 istiyor.",
-    "checkedAt": "2026-12-02T05:54:50Z",
+    "reason": "Başyayla Belediyesi inşaat mühendisi için lisans ve en az 75 P3 istiyor.",
+    "checkedAt": "2026-12-02T07:23:00Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261129-4-8.pdf",
-    "lastAttempt": "Başyayla Belediyesi inşaat mühendisliği lisans mezuniyeti ve en az 75 P3 istiyor."
+    "lastAttempt": "Başyayla Belediyesi inşaat mühendisi için lisans ve en az 75 P3 istiyor."
   },
   "https://www.tuba.gov.tr/tr/duyurular/turkiye-bilimler-akademisi-baskanligindan-personel-ilani-5": {
-    "status": "pending",
-    "reason": "1 Aralık tarihli TÜBA ilanında şartlar görsel olarak sunulmuş. Asıl ilan ekindeki eğitim ve puan şartları doğrulanamadı.",
-    "checkedAt": "2026-12-02T05:54:50Z",
-    "evidence": "https://www.tuba.gov.tr/tr/duyurular/turkiye-bilimler-akademisi-baskanligindan-personel-ilani-5",
-    "lastAttempt": "1 Aralık tarihli TÜBA ilanında şartlar görsel olarak sunulmuş. Asıl ilan ekindeki eğitim ve puan şartları doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Beş TÜBA uzmanı kadrosunun tamamı doktora veya tezli yüksek lisans ve alan deneyimi gerektiriyor.",
+    "checkedAt": "2026-12-02T07:23:00Z",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261201-4-10.pdf",
+    "lastAttempt": "Beş TÜBA uzmanı kadrosunun tamamı doktora veya tezli yüksek lisans ve alan deneyimi gerektiriyor."
+  },
+  "https://www.tbb.gov.tr/tr/duyurular/turkiye-belediyeler-birligi-personel-alim-ilani": {
+    "status": "ineligible",
+    "reason": "Proje yöneticisi ve proje finans uzmanı ilan formları dört yıllık lisans mezuniyeti istiyor.",
+    "evidence": "https://www.tbb.gov.tr/tr/duyurular/turkiye-belediyeler-birligi-personel-alim-ilani",
+    "lastAttempt": "Proje yöneticisi ve proje finans uzmanı ilan formları dört yıllık lisans mezuniyeti istiyor.",
+    "checkedAt": "2026-12-02T07:23:00Z"
   }
 }
