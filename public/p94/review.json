@@ -125,8 +125,8 @@
     "status": "pending",
     "reason": "Ayrıntı alanları boş ve belediye metniyle şartlar doğrulanamadı.",
     "evidence": "https://kariyerkapisi.gov.tr/IlanDetay?i=9ff8772a-9434-42fb-84ad-f8080f79640d",
-    "checkedAt": "2026-12-02T20:21:11Z",
-    "lastAttempt": "Kariyer Kapısı ayrıntı alanları boş. Karabağlar Belediyesinin ilan şartları ayrıca arandı."
+    "checkedAt": "2026-12-02T22:24:56Z",
+    "lastAttempt": "Portalda ilan şartları görüntülenemedi."
   },
   "https://kariyerkapisi.gov.tr/IlanDetay?i=35749108-46fb-4b62-bc89-3700f1525802": {
     "status": "ineligible",
@@ -6347,9 +6347,9 @@
   "https://gonen.bel.tr/zabita-amirligi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-02T22:24:56Z",
     "evidence": "https://gonen.bel.tr/zabita-amirligi",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "Bu adresten açık P94 kadrosu doğrulanamadı."
   },
   "https://www.isparta.edu.tr/duyuru/10157/16-eylul-2026-tarihli-sozlesmeli-personel-alim-ilanina-basvuru-yapan-adaylarin-basvuru-nihai-sonuclari": {
     "status": "closed",
@@ -6376,16 +6376,16 @@
   "https://www.esenyurt.edu.tr/icerik/1295-personel-daire-baskanligi-akademik-personel-ise-alim-ilanlari": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-02T22:24:56Z",
     "evidence": "https://www.esenyurt.edu.tr/icerik/1295-personel-daire-baskanligi-akademik-personel-ise-alim-ilanlari",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Bu adresten açık P94 kadrosu doğrulanamadı."
   },
   "https://www.esenyurt.edu.tr/icerik/1297-personel-daire-baskanligi-idari-personel-ise-alim-ilanlari": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-02T22:24:56Z",
     "evidence": "https://www.esenyurt.edu.tr/icerik/1297-personel-daire-baskanligi-idari-personel-ise-alim-ilanlari",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Bu adresten açık P94 kadrosu doğrulanamadı."
   },
   "https://www.esenyurt.edu.tr/duyuru/1107-ogretim-uyesi-disindaki-ogretim-elemani-kadrolarina-personel-alim-ilaninin-on-degerlendirme-sonuclari-aciklanmistir-5": {
     "status": "closed",
@@ -6908,11 +6908,10 @@
     "lastAttempt": "İzmir Kâtip Çelebi Üniversitesi duyurusu öğretim üyesi alımına ait."
   },
   "https://ikcu.edu.tr/Etkinlik/9147": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "Sanat tarihi araştırmaları sempozyumu.",
     "evidence": "https://ikcu.edu.tr/Etkinlik/9147",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-02T22:24:56Z"
   },
   "https://ubs.ikc.edu.tr/": {
     "status": "ineligible",
@@ -6938,9 +6937,9 @@
   "https://personel.ikcu.edu.tr/Duyuru/40650/izmir-katip-celebi-universitesi-rektorlugu-ogretim-uyesi-duzeltme-ve-iptal-ilani": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-02T22:24:56Z",
     "evidence": "https://personel.ikcu.edu.tr/Duyuru/40650/izmir-katip-celebi-universitesi-rektorlugu-ogretim-uyesi-duzeltme-ve-iptal-ilani",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "İlan adresi personel dairesi ana sayfasına yönlendi."
   },
   "https://ikcu.edu.tr/": {
     "status": "ineligible",
@@ -6957,60 +6956,52 @@
     "lastAttempt": "Öğrenci otoparkına ilişkin kurum duyurusu."
   },
   "https://ikcu.edu.tr/Duyuru/40610/2027-ozdemir-bayraktar-mill-teknoloji-burs-programi-basvurulari": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "Öğrencilere yönelik teknoloji bursu başvurusu.",
     "evidence": "https://ikcu.edu.tr/Duyuru/40610/2027-ozdemir-bayraktar-mill-teknoloji-burs-programi-basvurulari",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-02T22:24:56Z"
   },
   "https://ikcu.edu.tr/Duyuru/40609/ozdemir-bayraktar-mill-teknoloji-burs-programi-2027": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "Öğrencilere yönelik teknoloji bursu.",
     "evidence": "https://ikcu.edu.tr/Duyuru/40609/ozdemir-bayraktar-mill-teknoloji-burs-programi-2027",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-02T22:24:56Z"
   },
   "https://ikcu.edu.tr/Duyuru/40532/kismi-zamanli-ogrenci-alimi-yapilacaktir": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "Üniversite öğrencilerinin kısmi zamanlı çalışması için başvuru.",
     "evidence": "https://ikcu.edu.tr/Duyuru/40532/kismi-zamanli-ogrenci-alimi-yapilacaktir",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-02T22:24:56Z"
   },
   "https://ikcu.edu.tr/Duyuru/40476/7592-sayili-ogrenci-affi-kanunu-senato-usul-ve-esaslari": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "Öğrenci affına ilişkin senato kararı.",
     "evidence": "https://ikcu.edu.tr/Duyuru/40476/7592-sayili-ogrenci-affi-kanunu-senato-usul-ve-esaslari",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-02T22:24:56Z"
   },
   "https://ikcu.edu.tr/Duyuru/40422/irandaki-yuksekogretim-kurumlarinda-egitim-goren-turkiye-cumhuriyeti-vatandasi-ogrencilerin-universitemize-yatay-gecis-ve-ozel-ogrencilik-islemleri-hakkinda": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "Yatay geçiş ve özel öğrencilik işlemleri.",
     "evidence": "https://ikcu.edu.tr/Duyuru/40422/irandaki-yuksekogretim-kurumlarinda-egitim-goren-turkiye-cumhuriyeti-vatandasi-ogrencilerin-universitemize-yatay-gecis-ve-ozel-ogrencilik-islemleri-hakkinda",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-02T22:24:56Z"
   },
   "https://ikcu.edu.tr/Duyuru/40420/2026-yks-ek-yerlestirme-kayit-islemleri": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "YKS ek yerleştirme öğrenci kayıtları.",
     "evidence": "https://ikcu.edu.tr/Duyuru/40420/2026-yks-ek-yerlestirme-kayit-islemleri",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-02T22:24:56Z"
   },
   "https://ikcu.edu.tr/Duyuru/40380/7592-sayili-ogrenci-affi-kanunu-senato-usul-ve-esaslari": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "Öğrenci affına ilişkin senato kararı.",
     "evidence": "https://ikcu.edu.tr/Duyuru/40380/7592-sayili-ogrenci-affi-kanunu-senato-usul-ve-esaslari",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-02T22:24:56Z"
   },
   "https://ikcu.edu.tr/Duyuru/40247/2026-dikey-gecis-sinavi-dgs-ile-yerlesenlerin-kayit-islemleri": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "DGS öğrenci kayıt işlemleri.",
     "evidence": "https://ikcu.edu.tr/Duyuru/40247/2026-dikey-gecis-sinavi-dgs-ile-yerlesenlerin-kayit-islemleri",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-02T22:24:56Z"
   },
   "https://personel.iyte.edu.tr/duyuru/14-08-2026-tarihli-sozlesmeli-personel-alimi-ilani-degerlendirme-sonuclarina-gore-yedek-adaylarin-cagrilmasi-duyuru-2-13-10-2026/": {
     "status": "closed",
@@ -7025,9 +7016,9 @@
   "https://personeltemin.jandarma.gov.tr/": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-02T22:24:56Z",
     "evidence": "https://personeltemin.jandarma.gov.tr/",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "Personel temin portalından tüm güncel başvuru şartları alınamadı."
   },
   "https://www.jandarma.gov.tr/2026-yili-sozlesmeli-pilot-ucak-temini": {
     "status": "closed",
@@ -7130,11 +7121,10 @@
     "checkedAt": "2026-11-21T01:52:24Z"
   },
   "https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/Diger/Duyuru-49.pdf ": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/Diger/Duyuru-49.pdf ",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "21–22 Kasım uzman yardımcılığı sınavına katılacak adaylara yer ve saat bildirimi.",
+    "evidence": "https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/Diger/Duyuru-49.pdf",
+    "checkedAt": "2026-12-02T22:24:56Z"
   },
   "https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/Diger/S%C4%B1nava%20Kat%C4%B1lmaya%20Hak%20Kazanan%20Adaylar(1).pdf ": {
     "status": "closed",
@@ -7158,9 +7148,9 @@
   "https://www.kangal.bel.tr/duyuru/birim/zabita-amirligi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-02T22:24:56Z",
     "evidence": "https://www.kangal.bel.tr/duyuru/birim/zabita-amirligi",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "Bu adresten açık P94 kadrosu doğrulanamadı."
   },
   "https://www.karabiga.bel.tr/guncel-ilan-karabiga-belediyesi-personel-ltd.-sti.-isci-alim-ilani": {
     "status": "closed",
@@ -7180,11 +7170,10 @@
     "checkedAt": "2026-11-21T01:52:24Z"
   },
   "https://www.karabiga.bel.tr/guncel-karabigada-zincir-marketlere-zabita-denetimi": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "Zabıtanın zincir marketlerdeki denetimi hakkında haber.",
     "evidence": "https://www.karabiga.bel.tr/guncel-karabigada-zincir-marketlere-zabita-denetimi",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-02T22:24:56Z"
   },
   "http://karacabey.bel.tr/sayfalar/zabita-hizmetleri": {
     "status": "ineligible",
@@ -7342,11 +7331,10 @@
     "lastAttempt": "Duyuru incelendi. Açık bir P94 kadrosunu gösteren güncel başvuru tablosu doğrulanamadı."
   },
   "https://www.karacadag.gov.tr/duyuru/27451/guney-ege-kalkinma-ajansi-personel-giris-sinavi-ilani/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "26 Aralık 2025 tarihli ajans personel duyurusu.",
     "evidence": "https://www.karacadag.gov.tr/duyuru/27451/guney-ege-kalkinma-ajansi-personel-giris-sinavi-ilani/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-02T22:24:56Z"
   },
   "https://www.karacadag.gov.tr/duyuru/26445/ankara-kalkinma-ajansi-personel-alim-ilani/": {
     "status": "closed",
@@ -19897,7 +19885,7 @@
     "status": "ineligible",
     "reason": "90 zabıta kadrosunun 60’ı lisans, 30’u ön lisans mezunlarına ayrılmış.",
     "evidence": "https://izmir.bel.tr/tr/Haberler/izmir-de-zabita-alimi-icin-basvurular-basladi/59934/156",
-    "checkedAt": "2026-12-02T16:50:15Z"
+    "checkedAt": "2026-12-02T22:24:56Z"
   },
   "https://demoapi.karsiyaka.bel.tr/ilan-metni531374101.pdf": {
     "status": "ineligible",
@@ -19910,15 +19898,15 @@
     "status": "pending",
     "reason": "2 Aralık tarihli 11 sürekli işçi alımında lise mezuniyetini kabul eden kadrolar var. Tabloda P94 şartı belirtilmiyor. İŞKUR talep kaydında seçim yöntemi ve son tarih araştırılacak.",
     "evidence": "https://www.esk.gov.tr/upload/Node/17484/files/SUREKLI_ISCI_ALIMI_NITELIK_NICELIK_TABLOSU.pdf",
-    "checkedAt": "2026-12-02T20:21:11Z",
-    "lastAttempt": "Kurumun ilan ve ek dosya adresleri yeniden denendi. İŞKUR üzerinden P94 koşulu doğrulanamadı."
+    "checkedAt": "2026-12-02T22:24:56Z",
+    "lastAttempt": "İŞKUR talebinin seçim usulü doğrulanamadı."
   },
   "https://www.esk.gov.tr/tr/17485/Yeni-4857-Sayili-Kanuna-T-bi-Surekli-Isci-Statusunde-Engelli-Eski-Hukumlu-ve-Terorle-Mucadelede-Malul-Sayilmayacak-Sekilde-Yaralanan-Niteliklerini-Haiz-Personel-Alimi-Hakkinda-Duyuru": {
     "status": "pending",
     "reason": "Özel statülü işçi kadrolarının ek tablosu okundu. İŞKUR talebinde P94 ile başvuru ve son tarih doğrulanamadı.",
     "evidence": "https://www.esk.gov.tr/upload/Node/17485/files/SUREKLI_ISCI_STATUSUNDE_ENGELLI_ESKI_HUKUMLU_VE_TERORLE_MUCADELEDE_MALUL_SAYILMAYACAK_SEKILDE_YARALANAN_PERSONEL_ALIMI_NITELIK_NICELIK_TABLOSU.pdf",
-    "checkedAt": "2026-12-02T20:21:11Z",
-    "lastAttempt": "Kurumun ilan ve ek dosya adresleri yeniden denendi. İŞKUR üzerinden P94 koşulu doğrulanamadı."
+    "checkedAt": "2026-12-02T22:24:56Z",
+    "lastAttempt": "İŞKUR talebinin seçim usulü doğrulanamadı."
   },
   "https://omerhalisdemir.edu.tr/personel/personel/duyuru/97027": {
     "status": "closed",
@@ -19943,5 +19931,42 @@
     "reason": "3 Aralık, destek personeli ve sağlık teknikeri yedeklerinin evrak teslim tarihidir.",
     "evidence": "https://d.pau.edu.tr/f58359fe",
     "checkedAt": "2026-12-02T20:21:11Z"
+  },
+  "https://www.mehmetakif.edu.tr/content/13721/1/17112025-tarih-ve-33080-sayili-resmi-gazetede-yayimlanan-sozlesmeli-personel-alim-ilanina-ait-yedek-olarak-atanmaya-hak-kazanan-adaylara-iliskin-duyuru": {
+    "status": "ineligible",
+    "reason": "2025 ilanının yedek listesinden atamaya hak kazananlara yönelik duyuru.",
+    "evidence": "https://www.mehmetakif.edu.tr/content/13721/1/17112025-tarih-ve-33080-sayili-resmi-gazetede-yayimlanan-sozlesmeli-personel-alim-ilanina-ait-yedek-olarak-atanmaya-hak-kazanan-adaylara-iliskin-duyuru",
+    "checkedAt": "2026-12-02T22:24:56Z"
+  },
+  "https://cerkezkoy.bel.tr/duyuru-detay/hurdaatil-araclarin-toplatilmasi": {
+    "status": "ineligible",
+    "reason": "Hurda ve atıl araçların toplatılması hakkında belediye duyurusu.",
+    "evidence": "https://cerkezkoy.bel.tr/duyuru-detay/hurdaatil-araclarin-toplatilmasi",
+    "checkedAt": "2026-12-02T22:24:56Z"
+  },
+  "https://www.cu.edu.tr/haber-detay/cukurova-universitesi-rektorlugunden-akademık-personel-alım-ılanı-02-12-2026/": {
+    "status": "ineligible",
+    "reason": "2 Aralık tarihli kadro tablosu öğretim görevlisi ve öğretim üyelerini kapsıyor.",
+    "evidence": "https://personel.cu.edu.tr/storage/02.12.2026%20Akademik%20Personel%20Al%C4%B1m%C4%B1/02.12.2026%20tarihli%20Akademik%20Personel%20%C4%B0lan%C4%B1.pdf",
+    "checkedAt": "2026-12-02T22:24:56Z"
+  },
+  "https://personel.cu.edu.tr/haber-detay/420/cukurova-universitesi-rektorlugunden-akademi-k-personel-alim-i-lani-02-12-2026": {
+    "status": "ineligible",
+    "reason": "2 Aralık tarihli kadro tablosu öğretim görevlisi ve öğretim üyelerini kapsıyor.",
+    "evidence": "https://personel.cu.edu.tr/storage/02.12.2026%20Akademik%20Personel%20Al%C4%B1m%C4%B1/02.12.2026%20tarihli%20Akademik%20Personel%20%C4%B0lan%C4%B1.pdf",
+    "checkedAt": "2026-12-02T22:24:56Z"
+  },
+  "https://www.devrek.bel.tr/haber/zabita-ekiplerimiz-denetimlerini-araliksiz-surduruyor": {
+    "status": "pending",
+    "reason": "Belediyenin denetim haberi bağlantısı açılamadı.",
+    "evidence": "https://www.devrek.bel.tr/haber/zabita-ekiplerimiz-denetimlerini-araliksiz-surduruyor",
+    "checkedAt": "2026-12-02T22:24:56Z",
+    "lastAttempt": "Kurum sayfası açılamadı."
+  },
+  "https://cankiri.adalet.gov.tr/sozlesmeli-zabit-katibi-mubasir-hizmetli-ve-asci-sinav-sonuclarina-iliskin-duyuru": {
+    "status": "ineligible",
+    "reason": "2 Aralık duyurusu zabıt kâtibi sözlü sınav sonuçlarını ve kazananların 17 Aralık evrak teslim süresini bildiriyor.",
+    "evidence": "https://cankiri.adalet.gov.tr/sozlesmeli-zabit-katibi-mubasir-hizmetli-ve-asci-sinav-sonuclarina-iliskin-duyuru",
+    "checkedAt": "2026-12-02T22:24:56Z"
   }
 }
