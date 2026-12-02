@@ -2514,11 +2514,11 @@
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://pdb.amasya.edu.tr/4b-sozlesmeli-personel-pozisyonuna-asil-olarak-yerlesmeye-hak-kazananlardan-istenilen-evraklar.aspx": {
-    "status": "pending",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "evidence": "https://pdb.amasya.edu.tr/4b-sozlesmeli-personel-pozisyonuna-asil-olarak-yerlesmeye-hak-kazananlardan-istenilen-evraklar.aspx",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "checkedAt": "2026-12-02T07:55:00Z",
+    "reason": "Belge yalnızca asıl olarak yerleşen adayların atama evraklarını açıklıyor.",
+    "evidence": "https://pdb.amasya.edu.tr/media/33257/duyuru.pdf",
+    "lastAttempt": "Belge yalnızca asıl olarak yerleşen adayların atama evraklarını açıklıyor."
   },
   "https://pdb.amasya.edu.tr/4b-sozlesmeli-personel-alim-ilani-sonuclari.aspx": {
     "status": "pending",
@@ -2701,9 +2701,10 @@
   },
   "https://www.karsiyaka.bel.tr/2026-kpss-ile-ilk-defa-aciktan-atanmak-uzere-memur-alimi-ilani": {
     "status": "ineligible",
-    "checkedAt": "2026-11-19T03:46:02+03:00",
-    "reason": "Bilgisayar işletmeni kadrosunda lisans ve P3 türünde en az 70 puan aranıyor.",
-    "evidence": "https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Kar%C5%9F%C4%B1yaka%20%28%C4%B0zmir%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Bilgisayar%20%C4%B0%C5%9Fletmeni%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2830%20Kas%C4%B1m-02%20Aral%C4%B1k%202026%29.pdf"
+    "checkedAt": "2026-12-02T07:55:00Z",
+    "reason": "Kadro tablosunda altı bilgisayar işletmeni için lisans ve en az 70 KPSS P3 aranıyor.",
+    "evidence": "https://demoapi.karsiyaka.bel.tr/ilan-metni76475264.pdf",
+    "lastAttempt": "Kadro tablosunda altı bilgisayar işletmeni için lisans ve en az 70 KPSS P3 aranıyor."
   },
   "https://tga.gov.tr/kariyer": {
     "status": "ineligible",
@@ -3569,11 +3570,11 @@
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://pdb.bingol.edu.tr/duyurular/sozlesmeli-personelin-kadroya-gecirilmesine-iliskin-duyuru/": {
-    "status": "pending",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "checkedAt": "2026-12-02T07:55:00Z",
+    "reason": "Duyuru mevcut sözleşmeli personelin kadroya geçirilmesine ilişkin.",
     "evidence": "https://pdb.bingol.edu.tr/duyurular/sozlesmeli-personelin-kadroya-gecirilmesine-iliskin-duyuru/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Duyuru mevcut sözleşmeli personelin kadroya geçirilmesine ilişkin."
   },
   "https://pdb.bingol.edu.tr/duyurular/universitemiz-sozlesmeli-personel-alim-ilani-sonuclari_25-03-2026/": {
     "status": "closed",
@@ -3778,11 +3779,11 @@
     "lastAttempt": "BOTAŞ duyurusu 10–14 Kasım 2025 dönemindeki İŞKUR alımına ait."
   },
   "https://www.botas.gov.tr/Icerik/223-kisilik-personel-alim-duyu/1203": {
-    "status": "pending",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "evidence": "https://www.botas.gov.tr/Icerik/223-kisilik-personel-alim-duyu/1203",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "status": "closed",
+    "checkedAt": "2026-12-02T07:55:00Z",
+    "reason": "BOTAŞ duyuru dizininde 223 kişilik alımın başvuru dönemi 10–14 Kasım 2025 olarak belirtiliyor.",
+    "evidence": "https://www.botas.gov.tr/",
+    "lastAttempt": "BOTAŞ duyuru dizininde 223 kişilik alımın başvuru dönemi 10–14 Kasım 2025 olarak belirtiliyor."
   },
   "https://www.aksaray.bel.tr/DuyuruDetay.aspx?icerikId=5658": {
     "status": "closed",
@@ -5675,11 +5676,11 @@
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://personel.ogu.edu.tr/Sayfa/Index/179/sozlesmeli-personel-sube-mudurlugu": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "Üniversitenin sözleşmeli personel şube müdürlüğü tanıtım sayfası.",
+    "checkedAt": "2026-12-02T07:55:00Z",
     "evidence": "https://personel.ogu.edu.tr/Sayfa/Index/179/sozlesmeli-personel-sube-mudurlugu",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Üniversitenin sözleşmeli personel şube müdürlüğü tanıtım sayfası."
   },
   "https://personel.ogu.edu.tr/Sayfa/Index/210/sozlesmeliden-kadroya-gecis-belgeleri": {
     "status": "pending",
@@ -7856,11 +7857,11 @@
     "lastAttempt": "Duyuru incelendi. Açık bir P94 kadrosunu gösteren güncel başvuru tablosu doğrulanamadı."
   },
   "https://kmu.edu.tr/personel/duyuru/48793/sozlesmeli-personel-ilani-iptali/tr": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "cancelled",
+    "reason": "Üniversite, 7 Ağustos 2026 tarihli alımı 15 Ağustos’ta iptal etti. İptal edilen alım güncel akışta yer almıyor.",
+    "checkedAt": "2026-12-02T07:55:00Z",
     "evidence": "https://kmu.edu.tr/personel/duyuru/48793/sozlesmeli-personel-ilani-iptali/tr",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Üniversite, 7 Ağustos 2026 tarihli alımı 15 Ağustos’ta iptal etti. İptal edilen alım güncel akışta yer almıyor."
   },
   "https://kmu.edu.tr/personel/duyuru/48741/07082026-tarihli-sozlesmeli-personel-alim-ilani/tr": {
     "status": "pending",
@@ -8060,11 +8061,11 @@
     "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
   },
   "https://kmu.edu.tr/personel/duyuru/41514/sozlesmeli-personel-(4/b)-alim-ilani/tr": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "closed",
+    "reason": "Kurum ilanında son başvuru 16 Haziran 2023 saat 17.00.",
+    "checkedAt": "2026-12-02T07:55:00Z",
     "evidence": "https://kmu.edu.tr/personel/duyuru/41514/sozlesmeli-personel-(4/b)-alim-ilani/tr",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Kurum ilanında son başvuru 16 Haziran 2023 saat 17.00."
   },
   "https://kmu.edu.tr/personel/duyuru/41417/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
     "status": "pending",
