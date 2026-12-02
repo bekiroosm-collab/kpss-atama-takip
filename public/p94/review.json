@@ -123,10 +123,10 @@
   },
   "https://kariyerkapisi.gov.tr/IlanDetay?i=9ff8772a-9434-42fb-84ad-f8080f79640d": {
     "status": "pending",
-    "reason": "Kariyer Kapısı ayrıntı sayfasında koşullar boş. Karabağlar Belediyesi duyurularında eşleşen asıl metin doğrulanamadı.",
+    "reason": "Kariyer Kapısı ayrıntıları boş döndü. Belediye alan adı aramasında asıl metin bulunamadı.",
     "evidence": "https://kariyerkapisi.gov.tr/IlanDetay?i=9ff8772a-9434-42fb-84ad-f8080f79640d",
-    "checkedAt": "2026-12-02T14:20:25Z",
-    "lastAttempt": "Kariyer Kapısı ayrıntı sayfasında koşullar boş. Karabağlar Belediyesi duyurularında eşleşen asıl metin doğrulanamadı."
+    "checkedAt": "2026-12-02T14:35:59Z",
+    "lastAttempt": "Kariyer Kapısı ayrıntıları boş döndü. Belediye alan adı aramasında asıl metin bulunamadı."
   },
   "https://kariyerkapisi.gov.tr/IlanDetay?i=35749108-46fb-4b62-bc89-3700f1525802": {
     "status": "ineligible",
@@ -6746,9 +6746,10 @@
   },
   "https://ula.bel.tr/duyurular/zabita-memuru-alim-ilani": {
     "status": "ineligible",
-    "reason": "Dört zabıta memuru kadrosunun tamamı ön lisans mezuniyeti ve 2026 KPSS P93 türünde en az 70 puan gerektiriyor.",
+    "reason": "21–23 Aralık 2026 başvuru tarihli dört zabıta memuru kadrosu ön lisans ve en az 70 P93 gerektiriyor.",
     "evidence": "https://ula.bel.tr/duyurular/zabita-memuru-alim-ilani",
-    "checkedAt": "2026-11-27T20:31:25Z"
+    "checkedAt": "2026-12-02T14:35:59Z",
+    "lastAttempt": "21–23 Aralık 2026 başvuru tarihli dört zabıta memuru kadrosu ön lisans ve en az 70 P93 gerektiriyor."
   },
   "https://yerelyonetimler.csb.gov.tr/mudurnu-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani-duyuru-479031": {
     "status": "ineligible",
@@ -8577,10 +8578,10 @@
   },
   "https://kinik.bel.tr/Announcement/Detail/72": {
     "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "reason": "Kurum sayfasından güncel başvuru şartları doğrulanamadı.",
+    "checkedAt": "2026-12-02T14:35:59Z",
     "evidence": "https://kinik.bel.tr/Announcement/Detail/72",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "Kurum sayfasından güncel başvuru şartları doğrulanamadı."
   },
   "https://kinik.bel.tr/Announcement/Detail/65": {
     "status": "pending",
@@ -10532,11 +10533,11 @@
     "reason": "Duyuru, daha önce başvurmuş adayların sınav, değerlendirme veya yerleştirme aşamasına ilişkin."
   },
   "https://www.safranbolu.bel.tr/duyurular/ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani": {
-    "status": "pending",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "status": "closed",
+    "checkedAt": "2026-12-02T14:35:59Z",
+    "reason": "Belediyenin ayrıntılı ilan PDF’sinde başvuru 5–9 Mayıs 2025 olarak yazılı.",
     "evidence": "https://www.safranbolu.bel.tr/duyurular/ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Belediyenin ayrıntılı ilan PDF’sinde başvuru 5–9 Mayıs 2025 olarak yazılı."
   },
   "https://www.safranbolu.bel.tr/duyurular/ilk-defa-atanmak-uzere-zabita-memuru-ve-itfaiye-eri-alimi-sinav-sonuclarina-iliskin-duyuru": {
     "status": "closed",
@@ -10794,11 +10795,11 @@
     "reason": "Kurumun başvuru takvimi 10–12 Ağustos 2026."
   },
   "https://www.sarikaya.bel.tr/duyurular/yozgat-ili-sarikaya-belediyesi-ilk-defa-sozlesmeli-personel-alim-iptal-ilani": {
-    "status": "pending",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "status": "cancelled",
+    "checkedAt": "2026-12-02T14:35:59Z",
+    "reason": "Belediyenin iptal PDF’si 9 Aralık 2025 tarihli ve 33102 sayılı Resmî Gazete’deki alımı açıkça tanımlıyor.",
     "evidence": "https://www.sarikaya.bel.tr/duyurular/yozgat-ili-sarikaya-belediyesi-ilk-defa-sozlesmeli-personel-alim-iptal-ilani",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Belediyenin iptal PDF’si 9 Aralık 2025 tarihli ve 33102 sayılı Resmî Gazete’deki alımı açıkça tanımlıyor."
   },
   "https://www.sariveliler.bel.tr/kurumsal/zabita-yonetmeligi/6/": {
     "status": "pending",
@@ -13229,10 +13230,10 @@
   },
   "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/": {
     "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "reason": "İŞKUR kamu memur ilanları sayfası il seçim alanı gösterdi. İlan satırları doğrulanamadı.",
+    "checkedAt": "2026-12-02T14:35:59Z",
     "evidence": "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "İŞKUR kamu memur ilanları sayfası il seçim alanı gösterdi. İlan satırları doğrulanamadı."
   },
   "https://www.iskur.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozlu-uygulamali-sinava-girmeye-hak-kazananlar-hakkinda-duyuru-1/": {
     "status": "ineligible",
@@ -14361,10 +14362,10 @@
   },
   "https://www.subasi.bel.tr/duyuru/kurum-ici-zabita-memur-alim-sinavi": {
     "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "reason": "Kurum sayfasından güncel başvuru şartları doğrulanamadı.",
+    "checkedAt": "2026-12-02T14:35:59Z",
     "evidence": "https://www.subasi.bel.tr/duyuru/kurum-ici-zabita-memur-alim-sinavi",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Kurum sayfasından güncel başvuru şartları doğrulanamadı."
   },
   "https://www.yalovataskopru.bel.tr/duyurular/sozlu-sinav-kurum-disi-kamu-isci-alim-ilani": {
     "status": "closed",
@@ -14872,10 +14873,10 @@
   },
   "https://www.acipayam.bel.tr/kurum-icinde-zabita-memuru-alimi-ilani": {
     "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
+    "reason": "Kurum sayfasından güncel başvuru şartları doğrulanamadı.",
     "evidence": "https://www.acipayam.bel.tr/kurum-icinde-zabita-memuru-alimi-ilani",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-02T14:35:59Z",
+    "lastAttempt": "Kurum sayfasından güncel başvuru şartları doğrulanamadı."
   },
   "https://adilcevaz.bel.tr/hizmetler/zabita-hizmetleri/": {
     "status": "ineligible",
@@ -14983,11 +14984,11 @@
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://www.akkus.bel.tr/duyurular/kurum-ici-zabita-memuru-alimi-sinav-sonuclari": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "reason": "Mevcut belediye personeline yönelik kurum içi zabıta sınavı veya bu sınava ait başvuru ve sonuç listesi.",
     "evidence": "https://www.akkus.bel.tr/duyurular/kurum-ici-zabita-memuru-alimi-sinav-sonuclari",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-02T14:35:59Z",
+    "lastAttempt": "Mevcut belediye personeline yönelik kurum içi zabıta sınavı veya bu sınava ait başvuru ve sonuç listesi."
   },
   "https://www.akkus.bel.tr/duyurular/kurum-ici-zabita-memur-alimi-sinavina-girmeye-hak-kazananlar-aday-listesi": {
     "status": "pending",
@@ -14997,11 +14998,11 @@
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://www.akkus.bel.tr/duyurular/kurum-ici-zabita-memuru-alimi-sinav-ilani": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "reason": "Mevcut belediye personeline yönelik kurum içi zabıta sınavı veya bu sınava ait başvuru ve sonuç listesi.",
     "evidence": "https://www.akkus.bel.tr/duyurular/kurum-ici-zabita-memuru-alimi-sinav-ilani",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-02T14:35:59Z",
+    "lastAttempt": "Mevcut belediye personeline yönelik kurum içi zabıta sınavı veya bu sınava ait başvuru ve sonuç listesi."
   },
   "https://www.akkus.bel.tr/duyurular/ilk-defa-atanmak-uzere-memur-alimi-iptal-ilani": {
     "status": "closed",
@@ -15039,18 +15040,18 @@
     "lastAttempt": "Belediyenin birim, hizmet veya denetim sayfası. Personel başvurusu duyurmuyor."
   },
   "https://alapli.bel.tr/duyuru/418-kurum-ici-zabita-memuru-alimi-basvuru-listesi": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "reason": "Mevcut belediye personeline yönelik kurum içi zabıta sınavı veya bu sınava ait başvuru ve sonuç listesi.",
     "evidence": "https://alapli.bel.tr/duyuru/418-kurum-ici-zabita-memuru-alimi-basvuru-listesi",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-02T14:35:59Z",
+    "lastAttempt": "Mevcut belediye personeline yönelik kurum içi zabıta sınavı veya bu sınava ait başvuru ve sonuç listesi."
   },
   "https://alapli.bel.tr/duyuru/417-kurum-ici-zabita-memuru-alimi-sinav-ilani": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "reason": "Mevcut belediye personeline yönelik kurum içi zabıta sınavı veya bu sınava ait başvuru ve sonuç listesi.",
     "evidence": "https://alapli.bel.tr/duyuru/417-kurum-ici-zabita-memuru-alimi-sinav-ilani",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-02T14:35:59Z",
+    "lastAttempt": "Mevcut belediye personeline yönelik kurum içi zabıta sınavı veya bu sınava ait başvuru ve sonuç listesi."
   },
   "https://alapli.bel.tr/duyuru/409-alapli-belediyesi-isci-alimi": {
     "status": "closed",
@@ -15074,18 +15075,18 @@
     "lastAttempt": "Belediyenin birim, hizmet veya denetim sayfası. Personel başvurusu duyurmuyor."
   },
   "https://alapli.bel.tr/detay/418-kurum-ici-zabita-memuru-alimi-basvuru-listesi": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "reason": "Mevcut belediye personeline yönelik kurum içi zabıta sınavı veya bu sınava ait başvuru ve sonuç listesi.",
     "evidence": "https://alapli.bel.tr/detay/418-kurum-ici-zabita-memuru-alimi-basvuru-listesi",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-02T14:35:59Z",
+    "lastAttempt": "Mevcut belediye personeline yönelik kurum içi zabıta sınavı veya bu sınava ait başvuru ve sonuç listesi."
   },
   "https://alapli.bel.tr/detay/417-kurum-ici-zabita-memuru-alimi-sinav-ilani": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "reason": "Mevcut belediye personeline yönelik kurum içi zabıta sınavı veya bu sınava ait başvuru ve sonuç listesi.",
     "evidence": "https://alapli.bel.tr/detay/417-kurum-ici-zabita-memuru-alimi-sinav-ilani",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-02T14:35:59Z",
+    "lastAttempt": "Mevcut belediye personeline yönelik kurum içi zabıta sınavı veya bu sınava ait başvuru ve sonuç listesi."
   },
   "https://alapli.bel.tr/detay/409-alapli-belediyesi-isci-alimi": {
     "status": "closed",
@@ -15116,11 +15117,11 @@
     "lastAttempt": "2025 itfaiye eri alımı sözlü ve uygulamalı sınav aşamasına geçti."
   },
   "https://alapli.bel.tr/detay/379-alapli-belediye-baskanligi-kurum-ici-zabita-memuru-alimi-sinav-ilani": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "reason": "Mevcut belediye personeline yönelik kurum içi zabıta sınavı veya bu sınava ait başvuru ve sonuç listesi.",
     "evidence": "https://alapli.bel.tr/detay/379-alapli-belediye-baskanligi-kurum-ici-zabita-memuru-alimi-sinav-ilani",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-02T14:35:59Z",
+    "lastAttempt": "Mevcut belediye personeline yönelik kurum içi zabıta sınavı veya bu sınava ait başvuru ve sonuç listesi."
   },
   "https://alapli.bel.tr/detay/375-isci-personel-alimi": {
     "status": "closed",
@@ -15810,10 +15811,10 @@
   },
   "https://beyoglu.bel.tr/duyurular/ilk-defa-atanmak-uzere-memur-ve-zabita-memuru-alim-ilani/": {
     "status": "pending",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "checkedAt": "2026-12-02T14:35:59Z",
+    "reason": "25 Kasım 2025 tarihli duyuru açıldı. Ayrıntılı DOCX eki okunamadı.",
     "evidence": "https://beyoglu.bel.tr/duyurular/ilk-defa-atanmak-uzere-memur-ve-zabita-memuru-alim-ilani/",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "25 Kasım 2025 tarihli duyuru açıldı. Ayrıntılı DOCX eki okunamadı."
   },
   "https://www.birecik.bel.tr/birim/zabita-amirligi": {
     "status": "ineligible",
@@ -16424,9 +16425,10 @@
   },
   "https://www.dikmen.bel.tr/4.9.24.basvuru.formu.pdf": {
     "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "reason": "Kurum sayfasından güncel başvuru şartları doğrulanamadı.",
+    "checkedAt": "2026-12-02T14:35:59Z",
+    "lastAttempt": "Kurum sayfasından güncel başvuru şartları doğrulanamadı.",
+    "evidence": "https://www.dikmen.bel.tr/4.9.24.basvuru.formu.pdf"
   },
   "https://www.dinar.bel.tr/duyuru/1/88/dinar-belediye-baskanligimiz-zabita-mudurlugunden-bildirilmistir.aspx": {
     "status": "pending",
@@ -16573,10 +16575,11 @@
     "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
   },
   "https://eskil.bel.tr/memur-ve-zabita-memuru-alim-ilaninin-iptaline-iliskin-duyuru/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "cancelled",
+    "reason": "Belediyenin 8 Temmuz 2026 tarihli duyurusu, 474943 numaralı memur ve zabıta memuru alımını iptal ediyor.",
+    "checkedAt": "2026-12-02T14:35:59Z",
+    "lastAttempt": "Belediyenin 8 Temmuz 2026 tarihli duyurusu, 474943 numaralı memur ve zabıta memuru alımını iptal ediyor.",
+    "evidence": "https://eskil.bel.tr/memur-ve-zabita-memuru-alim-ilaninin-iptaline-iliskin-duyuru/"
   },
   "https://www.evciler.bel.tr/birim/zabita-amirligi": {
     "status": "ineligible",
@@ -16667,16 +16670,18 @@
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://www.golpazari.bel.tr/memur-alimi-mulakat-sonucu/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Mevcut alımın mülakat aşamasına ilişkin duyuru.",
+    "checkedAt": "2026-12-02T14:35:59Z",
+    "lastAttempt": "Mevcut alımın mülakat aşamasına ilişkin duyuru.",
+    "evidence": "https://www.golpazari.bel.tr/memur-alimi-mulakat-sonucu/"
   },
   "https://www.golpazari.bel.tr/memur-alimi-mulakat-duyurusu/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Mevcut alımın mülakat aşamasına ilişkin duyuru.",
+    "checkedAt": "2026-12-02T14:35:59Z",
+    "lastAttempt": "Mevcut alımın mülakat aşamasına ilişkin duyuru.",
+    "evidence": "https://www.golpazari.bel.tr/memur-alimi-mulakat-duyurusu/"
   },
   "https://gomec.bel.tr/zabita-amirligi/": {
     "status": "ineligible",
