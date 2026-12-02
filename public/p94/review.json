@@ -123,10 +123,9 @@
   },
   "https://kariyerkapisi.gov.tr/IlanDetay?i=9ff8772a-9434-42fb-84ad-f8080f79640d": {
     "status": "pending",
-    "reason": "Kariyer Kapısı ayrıntıları boş döndü. Belediye alan adı aramasında asıl metin bulunamadı.",
+    "reason": "Kariyer Kapısı ayrıntı sayfasında başvuru ve şart alanları boş. Kurum ilanı ve kadro tablosu yeniden aranacak.",
     "evidence": "https://kariyerkapisi.gov.tr/IlanDetay?i=9ff8772a-9434-42fb-84ad-f8080f79640d",
-    "checkedAt": "2026-12-02T14:35:59Z",
-    "lastAttempt": "Kariyer Kapısı ayrıntıları boş döndü. Belediye alan adı aramasında asıl metin bulunamadı."
+    "checkedAt": "2026-12-02T16:33:00Z"
   },
   "https://kariyerkapisi.gov.tr/IlanDetay?i=35749108-46fb-4b62-bc89-3700f1525802": {
     "status": "ineligible",
@@ -3566,10 +3565,10 @@
   },
   "https://sogut.bel.tr/itea-seramik-is-ilani/": {
     "status": "pending",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-02T16:33:00Z",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
     "evidence": "https://sogut.bel.tr/itea-seramik-is-ilani/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Bu kontrolde güncel bir P94 başvurusu doğrulanamadı."
   },
   "https://pdb.bingol.edu.tr/duyurular/sozlesmeli-personelin-kadroya-gecirilmesine-iliskin-duyuru/": {
     "status": "ineligible",
@@ -4035,9 +4034,9 @@
   "https://www.bozkir.bel.tr/ilan/memur-mimar-alim-sonuc-ilani": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-02T16:33:00Z",
     "evidence": "https://www.bozkir.bel.tr/ilan/memur-mimar-alim-sonuc-ilani",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "Bu kontrolde güncel bir P94 başvurusu doğrulanamadı."
   },
   "https://www.bozkir.bel.tr/ilan/konya-ili-bozkir-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-mimar-alim-ilani": {
     "status": "pending",
@@ -4139,11 +4138,10 @@
     "checkedAt": "2026-11-19T12:12:08Z"
   },
   "https://www.csgb.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozluuygulamali-sinav-tarihlerine-iliskin-duyuru-2/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.csgb.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozluuygulamali-sinav-tarihlerine-iliskin-duyuru-2/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "26 Ekim 2026, Pazartesi tarihli duyuru sınav veya yerleştirme aşamasıyla ilgili. Yeni başvuru alınmıyor.",
+    "checkedAt": "2026-12-02T16:33:00Z",
+    "evidence": "https://www.csgb.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozluuygulamali-sinav-tarihlerine-iliskin-duyuru-2/"
   },
   "https://www.csgb.gov.tr/duyurular/sozlesmeli-bilisim-personeli-basvuru-sonuclarina-iliskin-duyuru-1/": {
     "status": "closed",
@@ -4175,25 +4173,23 @@
     "checkedAt": "2026-11-19T12:12:08Z"
   },
   "https://www.csgb.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozluuygulamali-sinav-tarihlerine-iliskin-duyuru-1/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.csgb.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozluuygulamali-sinav-tarihlerine-iliskin-duyuru-1/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "18 Haziran 2026, Perşembe tarihli duyuru sınav veya yerleştirme aşamasıyla ilgili. Yeni başvuru alınmıyor.",
+    "checkedAt": "2026-12-02T16:33:00Z",
+    "evidence": "https://www.csgb.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozluuygulamali-sinav-tarihlerine-iliskin-duyuru-1/"
   },
   "https://www.csgb.gov.tr/duyurular/sozlesmeli-bilisim-personeli-basvuru-sonuclarina-iliskin-duyuru/": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-02T16:33:00Z",
     "evidence": "https://www.csgb.gov.tr/duyurular/sozlesmeli-bilisim-personeli-basvuru-sonuclarina-iliskin-duyuru/",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "Bu kontrolde güncel bir P94 başvurusu doğrulanamadı."
   },
   "https://www.csgb.gov.tr/duyurular/2026-yili-icin-kamu-kurum-ve-kuruluslarina-bildirilecek-sozlesmeli-erbas-ve-erler-belirlendi/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.csgb.gov.tr/duyurular/2026-yili-icin-kamu-kurum-ve-kuruluslarina-bildirilecek-sozlesmeli-erbas-ve-erler-belirlendi/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "30 Nisan 2026, Perşembe tarihli duyuru sınav veya yerleştirme aşamasıyla ilgili. Yeni başvuru alınmıyor.",
+    "checkedAt": "2026-12-02T16:33:00Z",
+    "evidence": "https://www.csgb.gov.tr/duyurular/2026-yili-icin-kamu-kurum-ve-kuruluslarina-bildirilecek-sozlesmeli-erbas-ve-erler-belirlendi/"
   },
   "https://www.csgb.gov.tr/duyurular/calisma-uzman-yardimciligi-giris-sinavi-sonuclarina-gore-atanmaya-hak-kazanan-adaylara-iliskin-duyuru/": {
     "status": "closed",
@@ -4244,11 +4240,10 @@
     "checkedAt": "2026-11-19T12:12:08Z"
   },
   "https://www.csgb.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozluuygulamali-sinav-tarihlerine-iliskin-duyuru/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.csgb.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozluuygulamali-sinav-tarihlerine-iliskin-duyuru/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "05 Aralık 2025, Cuma tarihli duyuru sınav veya yerleştirme aşamasıyla ilgili. Yeni başvuru alınmıyor.",
+    "checkedAt": "2026-12-02T16:33:00Z",
+    "evidence": "https://www.csgb.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozluuygulamali-sinav-tarihlerine-iliskin-duyuru/"
   },
   "https://www.csgb.gov.tr/duyurular/27112025/": {
     "status": "closed",
@@ -4268,11 +4263,10 @@
     "checkedAt": "2026-11-19T12:12:08Z"
   },
   "https://www.csgb.gov.tr/duyurular/09072025/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.csgb.gov.tr/duyurular/09072025/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "09 Temmuz 2025, Çarşamba tarihli duyuru sınav veya yerleştirme aşamasıyla ilgili. Yeni başvuru alınmıyor.",
+    "checkedAt": "2026-12-02T16:33:00Z",
+    "evidence": "https://www.csgb.gov.tr/duyurular/09072025/"
   },
   "https://www.csgb.gov.tr/duyurular/18062025/": {
     "status": "closed",
@@ -4282,16 +4276,15 @@
   "https://www.csgb.gov.tr/duyurular/09052025/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-02T16:33:00Z",
     "evidence": "https://www.csgb.gov.tr/duyurular/09052025/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Bu kontrolde güncel bir P94 başvurusu doğrulanamadı."
   },
   "https://www.csgb.gov.tr/duyurular/30042025/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.csgb.gov.tr/duyurular/30042025/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "30 Nisan 2025, Çarşamba tarihli duyuru sınav veya yerleştirme aşamasıyla ilgili. Yeni başvuru alınmıyor.",
+    "checkedAt": "2026-12-02T16:33:00Z",
+    "evidence": "https://www.csgb.gov.tr/duyurular/30042025/"
   },
   "https://www.csgb.gov.tr/duyurular/12-11-2024/": {
     "status": "closed",
@@ -4299,25 +4292,23 @@
     "checkedAt": "2026-11-19T12:12:08Z"
   },
   "https://www.csgb.gov.tr/duyurular/11-10-2024/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.csgb.gov.tr/duyurular/11-10-2024/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "11 Ekim 2024, Cuma tarihli duyuru sınav veya yerleştirme aşamasıyla ilgili. Yeni başvuru alınmıyor.",
+    "checkedAt": "2026-12-02T16:33:00Z",
+    "evidence": "https://www.csgb.gov.tr/duyurular/11-10-2024/"
   },
   "https://www.csgb.gov.tr/duyurular/11-09-2024/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-02T16:33:00Z",
     "evidence": "https://www.csgb.gov.tr/duyurular/11-09-2024/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Bu kontrolde güncel bir P94 başvurusu doğrulanamadı."
   },
   "https://www.csgb.gov.tr/duyurular/30-04-2024/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.csgb.gov.tr/duyurular/30-04-2024/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "30 Nisan 2024, Salı tarihli duyuru sınav veya yerleştirme aşamasıyla ilgili. Yeni başvuru alınmıyor.",
+    "checkedAt": "2026-12-02T16:33:00Z",
+    "evidence": "https://www.csgb.gov.tr/duyurular/30-04-2024/"
   },
   "https://www.csgb.gov.tr/duyurular/27-02-2024/": {
     "status": "closed",
@@ -4325,18 +4316,17 @@
     "checkedAt": "2026-11-19T12:12:08Z"
   },
   "https://www.csgb.gov.tr/duyurular/09-02-2024/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.csgb.gov.tr/duyurular/09-02-2024/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "09 Şubat 2024, Cuma tarihli duyuru sınav veya yerleştirme aşamasıyla ilgili. Yeni başvuru alınmıyor.",
+    "checkedAt": "2026-12-02T16:33:00Z",
+    "evidence": "https://www.csgb.gov.tr/duyurular/09-02-2024/"
   },
   "https://www.csgb.gov.tr/duyurular/24-01-2024/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-02T16:33:00Z",
     "evidence": "https://www.csgb.gov.tr/duyurular/24-01-2024/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Bu kontrolde güncel bir P94 başvurusu doğrulanamadı."
   },
   "https://www.csgb.gov.tr/duyurular/15-12-2023/": {
     "status": "pending",
@@ -4353,16 +4343,15 @@
   "https://www.csgb.gov.tr/duyurular/11-12-2023/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-02T16:33:00Z",
     "evidence": "https://www.csgb.gov.tr/duyurular/11-12-2023/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Bu kontrolde güncel bir P94 başvurusu doğrulanamadı."
   },
   "https://www.csgb.gov.tr/duyurular/05-12-2023/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.csgb.gov.tr/duyurular/05-12-2023/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "05 Aralık 2023, Salı tarihli duyuru sınav veya yerleştirme aşamasıyla ilgili. Yeni başvuru alınmıyor.",
+    "checkedAt": "2026-12-02T16:33:00Z",
+    "evidence": "https://www.csgb.gov.tr/duyurular/05-12-2023/"
   },
   "https://www.csgb.gov.tr/duyurular/28-11-2023/": {
     "status": "closed",
@@ -4434,11 +4423,10 @@
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://www.canakkale-cardak.bel.tr/HOME/INDEX/HABER/DUYURULAR/8161": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.canakkale-cardak.bel.tr/HOME/INDEX/HABER/DUYURULAR/8161",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "cancelled",
+    "reason": "Çardak Belediyesi, 4110.03 meslek koduyla duyurulan iki büro memuru alımını 3 Haziran 2025’te iptal etti.",
+    "checkedAt": "2026-12-02T16:33:00Z",
+    "evidence": "https://www.canakkale-cardak.bel.tr/HOME/INDEX/HABER/DUYURULAR/8161"
   },
   "https://www.kepez.bel.tr/baskan-vekilleri-ve-katip-uyeler/": {
     "status": "ineligible",
@@ -4545,16 +4533,16 @@
   "https://www.cide.bel.tr/ilan/kurum-disi-kamu-isci-alimi-beden-iscisi.html": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-02T16:33:00Z",
     "evidence": "https://www.cide.bel.tr/ilan/kurum-disi-kamu-isci-alimi-beden-iscisi.html",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Bu kontrolde güncel bir P94 başvurusu doğrulanamadı."
   },
   "https://www.cide.bel.tr/ilan/kurum-disi-kamu-isci-alimi-buro-iscisi.html": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-02T16:33:00Z",
     "evidence": "https://www.cide.bel.tr/ilan/kurum-disi-kamu-isci-alimi-buro-iscisi.html",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Bu kontrolde güncel bir P94 başvurusu doğrulanamadı."
   },
   "https://www.cide.bel.tr/ilan/kurum-disi-kamu-isci-alimi-veteriner-teknikeri.html": {
     "status": "pending",
@@ -19955,11 +19943,10 @@
     "lastAttempt": "Beş TÜBA uzmanı kadrosunun tamamı doktora veya tezli yüksek lisans ve alan deneyimi gerektiriyor."
   },
   "https://www.tbb.gov.tr/tr/duyurular/turkiye-belediyeler-birligi-personel-alim-ilani": {
-    "status": "ineligible",
-    "reason": "Proje yöneticisi ve proje finans uzmanı ilan formlarının her ikisi de dört yıllık lisans mezuniyeti gerektiriyor.",
+    "status": "closed",
+    "reason": "Proje personeli için başvuru 2 Aralık 2026 saat 18.00’de sona erdi.",
     "evidence": "https://www.tbb.gov.tr/tr/duyurular/turkiye-belediyeler-birligi-personel-alim-ilani",
-    "lastAttempt": "Proje yöneticisi ve proje finans uzmanı ilan formlarının her ikisi de dört yıllık lisans mezuniyeti gerektiriyor.",
-    "checkedAt": "2026-12-02T13:24:26Z"
+    "checkedAt": "2026-12-02T16:33:00Z"
   },
   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202.pdf#page=179": {
     "status": "ineligible",
@@ -20002,5 +19989,11 @@
     "evidence": "https://www.esk.gov.tr/upload/Node/17485/files/SUREKLI_ISCI_STATUSUNDE_ENGELLI_ESKI_HUKUMLU_VE_TERORLE_MUCADELEDE_MALUL_SAYILMAYACAK_SEKILDE_YARALANAN_PERSONEL_ALIMI_NITELIK_NICELIK_TABLOSU.pdf",
     "checkedAt": "2026-12-02T14:20:25Z",
     "lastAttempt": "2 Aralık tarihli dört kişilik özel statülü sürekli işçi alımında nitelik tablosu ortaöğretim kabul ediyor. İŞKUR talebinde P94 koşulu doğrulanamadı."
+  },
+  "https://omerhalisdemir.edu.tr/personel/personel/duyuru/97027": {
+    "status": "closed",
+    "reason": "20 destek personeli ve 9 sağlık teknikeri için başvurular 9 Ekim 2026’da sona erdi.",
+    "evidence": "https://omerhalisdemir.edu.tr/personel/personel/duyuru/97027",
+    "checkedAt": "2026-12-02T16:33:00Z"
   }
 }
