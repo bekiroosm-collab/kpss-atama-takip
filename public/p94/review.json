@@ -5056,9 +5056,10 @@
   },
   "https://ula.bel.tr/media/docs/duyuru/zabita-memuru-alim-ilani-2026.pdf": {
     "status": "ineligible",
-    "reason": "Dört zabıta memurunun tamamı için ön lisans ve 2026 P93 türünde en az 70 puan gerekiyor.",
-    "checkedAt": "2026-11-21T03:15:09Z",
-    "evidence": "https://ula.bel.tr/media/docs/duyuru/zabita-memuru-alim-ilani-2026.pdf"
+    "reason": "Dört zabıta memuru kadrosunda ön lisans ve en az 70 KPSS P93 gerekiyor.",
+    "checkedAt": "2026-12-02T08:40:27Z",
+    "evidence": "https://ula.bel.tr/media/docs/duyuru/zabita-memuru-alim-ilani-2026.pdf",
+    "lastAttempt": "Dört zabıta memuru kadrosunda ön lisans ve en az 70 KPSS P93 gerekiyor."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261116-4-4.pdf": {
     "status": "ineligible",
@@ -8797,11 +8798,11 @@
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://www.kop.gov.tr/haber/mevlana-kalkinma-ajansi-mevka-personel-alim-ilani": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "closed",
+    "reason": "Süre uzatımı duyurusunda son başvuru 8 Nisan 2026 olarak güncellendi.",
+    "checkedAt": "2026-12-02T08:40:27Z",
     "evidence": "https://www.kop.gov.tr/haber/mevlana-kalkinma-ajansi-mevka-personel-alim-ilani",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Süre uzatımı duyurusunda son başvuru 8 Nisan 2026 olarak güncellendi."
   },
   "https://www.kop.gov.tr/haber/dogu-marmara-kalkinma-ajansi-marka-personel-alim-ilani": {
     "status": "pending",
@@ -8811,11 +8812,11 @@
     "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
   },
   "https://www.kop.gov.tr/haber/dogu-akdeniz-kalkinma-ajansi-personel-alim-ilani": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "closed",
+    "reason": "Kurum duyurusunda başvuru dönemi 19 Ocak–1 Şubat 2026.",
+    "checkedAt": "2026-12-02T08:40:27Z",
     "evidence": "https://www.kop.gov.tr/haber/dogu-akdeniz-kalkinma-ajansi-personel-alim-ilani",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Kurum duyurusunda başvuru dönemi 19 Ocak–1 Şubat 2026."
   },
   "https://www.kop.gov.tr/haber/bursa-eskisehir-bilecik-kalkinma-ajansi-personel-alim-ilani": {
     "status": "pending",
@@ -8830,11 +8831,11 @@
     "checkedAt": "2026-11-21T01:52:24Z"
   },
   "https://www.koski.gov.tr/duyuru/konya-buyuksehir-belediyesi-koski-genel-mudurlugu-memur-alimi-sozlu-sinav-giris-belgesi-2023-01-06-34": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "Mevcut adaylara yönelik sözlü sınav giriş belgesi duyurusu.",
+    "checkedAt": "2026-12-02T08:40:27Z",
     "evidence": "https://www.koski.gov.tr/duyuru/konya-buyuksehir-belediyesi-koski-genel-mudurlugu-memur-alimi-sozlu-sinav-giris-belgesi-2023-01-06-34",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Mevcut adaylara yönelik sözlü sınav giriş belgesi duyurusu."
   },
   "https://www.koski.gov.tr/duyuru/konya-buyuksehir-belediyesi-koski-genel-mudurlugu-memur-alimi-sozlu-sinava-hak-kazananlarin-listesi-2023-01-06-26": {
     "status": "closed",
@@ -9207,11 +9208,11 @@
     "lastAttempt": "23–27 Kasım tarihleri daha önce başvurmuş bilişim adaylarının sözlü sınavına ait."
   },
   "https://www.ktb.gov.tr/TR-132815/personel-alimlari-ve-ozluk-haklariyla-ilgili-sikca-sorulan-sorular.html": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "Bakanlığın personel işlemleri hakkında sıkça sorulan sorular sayfası.",
+    "checkedAt": "2026-12-02T08:40:27Z",
     "evidence": "https://www.ktb.gov.tr/TR-132815/personel-alimlari-ve-ozluk-haklariyla-ilgili-sikca-sorulan-sorular.html",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Bakanlığın personel işlemleri hakkında sıkça sorulan sorular sayfası."
   },
   "https://www.ktb.gov.tr/TR-476293/162-sozlesmeli-kutuphaneci-alimi-hakkinda-duyuru-23102026.html": {
     "status": "ineligible",
@@ -9606,11 +9607,11 @@
     "checkedAt": "2026-11-20T19:16:11Z"
   },
   "https://www.mu.edu.tr/tr/duyuru/iskur-isgucu-uyum-programi-iup-personel-alim-basvurulari-devam-ediyor-75097": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "17651 numaralı İşgücü Uyum Programı duyurusu. İlan program katılımcılarına yönelik.",
+    "checkedAt": "2026-12-02T08:40:27Z",
     "evidence": "https://www.mu.edu.tr/tr/duyuru/iskur-isgucu-uyum-programi-iup-personel-alim-basvurulari-devam-ediyor-75097",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "17651 numaralı İşgücü Uyum Programı duyurusu. İlan program katılımcılarına yönelik."
   },
   "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20023975&MevzuatTur=21&MevzuatTertip=5": {
     "status": "pending",
@@ -10298,10 +10299,10 @@
   },
   "https://www.palu.bel.tr/duyuru/memur-alimi-muracaat-belgeleri": {
     "status": "pending",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "checkedAt": "2026-12-02T08:40:27Z",
+    "reason": "Belediyenin ilan sayfasından bu kontrolde güncel başvuru tarihleri ve kadro tablosu okunamadı.",
     "evidence": "https://www.palu.bel.tr/duyuru/memur-alimi-muracaat-belgeleri",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Belediyenin ilan sayfasından bu kontrolde güncel başvuru tarihleri ve kadro tablosu okunamadı."
   },
   "https://www.payas.bel.tr/sayfa.php?idno=12": {
     "status": "pending",
@@ -10387,10 +10388,10 @@
   },
   "https://www.reyhanli.bel.tr/ilan/reyhanli-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani": {
     "status": "pending",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
+    "checkedAt": "2026-12-02T08:40:27Z",
+    "reason": "Belediyenin ilan sayfasından bu kontrolde güncel başvuru tarihleri ve kadro tablosu okunamadı.",
     "evidence": "https://www.reyhanli.bel.tr/ilan/reyhanli-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "Belediyenin ilan sayfasından bu kontrolde güncel başvuru tarihleri ve kadro tablosu okunamadı."
   },
   "https://www.reyhanli.bel.tr/ilan/reyhanli-belediye-baskanligi-ilk-defa-atanmak-uzere-memur-alimi-yazili-sinav-kesin-sonuc-ilani": {
     "status": "pending",
@@ -10401,10 +10402,10 @@
   },
   "https://www.reyhanli.bel.tr/ilan/reyhanli-belediye-baskanligi-ilk-defa-atanmak-uzere-memur-alim-ilani": {
     "status": "pending",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
+    "checkedAt": "2026-12-02T08:40:27Z",
+    "reason": "Belediyenin ilan sayfasından bu kontrolde güncel başvuru tarihleri ve kadro tablosu okunamadı.",
     "evidence": "https://www.reyhanli.bel.tr/ilan/reyhanli-belediye-baskanligi-ilk-defa-atanmak-uzere-memur-alim-ilani",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "Belediyenin ilan sayfasından bu kontrolde güncel başvuru tarihleri ve kadro tablosu okunamadı."
   },
   "https://www.reyhanli.bel.tr/ilan/reyhanli-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-veteriner-hekim-alim-ilani": {
     "status": "pending",
@@ -10415,10 +10416,10 @@
   },
   "https://www.reyhanli.bel.tr/ilan/memur-alimi": {
     "status": "pending",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "checkedAt": "2026-12-02T08:40:27Z",
+    "reason": "Belediyenin ilan sayfasından bu kontrolde güncel başvuru tarihleri ve kadro tablosu okunamadı.",
     "evidence": "https://www.reyhanli.bel.tr/ilan/memur-alimi",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Belediyenin ilan sayfasından bu kontrolde güncel başvuru tarihleri ve kadro tablosu okunamadı."
   },
   "https://www.reyhanli.bel.tr/duyuru/duyuru/reyhanli-belediye-baskanligi-ilk-defa-atanmak-uzere-sozlesmeli-personel-alimi-kesin-sinav-sonuc-ilani": {
     "status": "pending",
@@ -19952,5 +19953,12 @@
     "evidence": "https://www.tbb.gov.tr/tr/duyurular/turkiye-belediyeler-birligi-personel-alim-ilani",
     "lastAttempt": "Proje yöneticisi ve proje finans uzmanı ilan formları dört yıllık lisans mezuniyeti istiyor.",
     "checkedAt": "2026-12-02T07:23:00Z"
+  },
+  "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202.pdf#page=179": {
+    "status": "ineligible",
+    "reason": "YTB’nin 2–25 Aralık 2026 tarihli en fazla 11 alan uzmanı başvurusu için lisans mezuniyeti zorunlu.",
+    "checkedAt": "2026-12-02T08:40:27Z",
+    "lastAttempt": "YTB’nin 2–25 Aralık 2026 tarihli en fazla 11 alan uzmanı başvurusu için lisans mezuniyeti zorunlu.",
+    "evidence": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202.pdf#page=179"
   }
 }
