@@ -123,9 +123,9 @@
   },
   "https://kariyerkapisi.gov.tr/IlanDetay?i=9ff8772a-9434-42fb-84ad-f8080f79640d": {
     "status": "pending",
-    "reason": "Kariyer Kapısı ayrıntı sayfasında başvuru ve şart alanları boş. Kurum ilanı ve kadro tablosu yeniden aranacak.",
+    "reason": "Kariyer Kapısı ayrıntı alanları boş. Karabağlar duyurusunun aslı ve öğrenim tablosu yeniden aranacak.",
     "evidence": "https://kariyerkapisi.gov.tr/IlanDetay?i=9ff8772a-9434-42fb-84ad-f8080f79640d",
-    "checkedAt": "2026-12-02T16:33:00Z"
+    "checkedAt": "2026-12-02T18:26:42Z"
   },
   "https://kariyerkapisi.gov.tr/IlanDetay?i=35749108-46fb-4b62-bc89-3700f1525802": {
     "status": "ineligible",
@@ -4528,10 +4528,9 @@
   },
   "https://www.cide.bel.tr/ilan/kurum-disi-kamu-isci-alimi-veteriner-teknikeri.html": {
     "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.cide.bel.tr/ilan/kurum-disi-kamu-isci-alimi-veteriner-teknikeri.html",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
+    "checkedAt": "2026-12-02T18:26:42Z",
+    "evidence": "https://www.cide.bel.tr/ilan/kurum-disi-kamu-isci-alimi-veteriner-teknikeri.html"
   },
   "https://www.cide.bel.tr/ilan/cide-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-veteriner-hekim-ve-veteriner-saglik-teknikeri-alim-ilani.html": {
     "status": "ineligible",
@@ -4556,10 +4555,9 @@
   },
   "https://www.cifteler.bel.tr/HOME/INDEX/HABER/DUYURULAR/5634": {
     "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.cifteler.bel.tr/HOME/INDEX/HABER/DUYURULAR/5634",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
+    "checkedAt": "2026-12-02T18:26:42Z",
+    "evidence": "https://www.cifteler.bel.tr/HOME/INDEX/HABER/DUYURULAR/5634"
   },
   "https://www.cifteler.bel.tr/HOME/INDEX/HABER/DUYURULAR/5625": {
     "status": "closed",
@@ -4593,10 +4591,9 @@
   },
   "https://www.cilimli.bel.tr/detay/78/zabita-hizmetleri": {
     "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.cilimli.bel.tr/detay/78/zabita-hizmetleri",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
+    "checkedAt": "2026-12-02T18:26:42Z",
+    "evidence": "https://www.cilimli.bel.tr/detay/78/zabita-hizmetleri"
   },
   "https://www.cine.bel.tr/icerik/zabita-mudurlugu-emir-ve-yasaklar-uygulama-yonetmeligi": {
     "status": "ineligible",
@@ -4610,17 +4607,15 @@
   },
   "https://www.cine.bel.tr/duyuru/icerik/zabita-mudurlugu-emir-ve-yasaklar-uygulama-yonetmeligi": {
     "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.cine.bel.tr/duyuru/icerik/zabita-mudurlugu-emir-ve-yasaklar-uygulama-yonetmeligi",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
+    "checkedAt": "2026-12-02T18:26:42Z",
+    "evidence": "https://www.cine.bel.tr/duyuru/icerik/zabita-mudurlugu-emir-ve-yasaklar-uygulama-yonetmeligi"
   },
   "https://www.cine.bel.tr/duyuru/birim/zabita-amirligi": {
     "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.cine.bel.tr/duyuru/birim/zabita-amirligi",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
+    "checkedAt": "2026-12-02T18:26:42Z",
+    "evidence": "https://www.cine.bel.tr/duyuru/birim/zabita-amirligi"
   },
   "https://www.corlu.bel.tr/duyuru/1/387/mahalli-idare-birlikleri-ve-zabita-personeline-yonelik--2026-yili-gorevde-yukselme-ve-unvan-degisikligi-sozlu-sinavina---iliskin-duyuru.aspx": {
     "status": "ineligible",
@@ -4644,24 +4639,21 @@
   },
   "https://cukurova.bel.tr/ihale/42.html": {
     "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://cukurova.bel.tr/ihale/42.html",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
+    "checkedAt": "2026-12-02T18:26:42Z",
+    "evidence": "https://cukurova.bel.tr/ihale/42.html"
   },
   "https://www.cu.edu.tr/arges-duyurular/22-06-2026-tarihli-doktora-sonrasi-sozlesmeli-arastirmaci-cagrisi-sonuc-duyurusu/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.cu.edu.tr/arges-duyurular/22-06-2026-tarihli-doktora-sonrasi-sozlesmeli-arastirmaci-cagrisi-sonuc-duyurusu/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Doktora sonrası araştırmacılar için yayımlanmış duyuru.",
+    "checkedAt": "2026-12-02T18:26:42Z",
+    "evidence": "https://www.cu.edu.tr/arges-duyurular/22-06-2026-tarihli-doktora-sonrasi-sozlesmeli-arastirmaci-cagrisi-sonuc-duyurusu/"
   },
   "https://www.cu.edu.tr/arges-duyurular/ek-madde-34-doktora-sonrasi-sozlesmeli-arastirmaci-2026-yili-2-cagrisi-22-06-2026/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.cu.edu.tr/arges-duyurular/ek-madde-34-doktora-sonrasi-sozlesmeli-arastirmaci-2026-yili-2-cagrisi-22-06-2026/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Doktora sonrası araştırmacılar için yayımlanmış duyuru.",
+    "checkedAt": "2026-12-02T18:26:42Z",
+    "evidence": "https://www.cu.edu.tr/arges-duyurular/ek-madde-34-doktora-sonrasi-sozlesmeli-arastirmaci-2026-yili-2-cagrisi-22-06-2026/"
   },
   "https://personel.cu.edu.tr/haber-detay/377/cukurova-uni-versi-te-rektorlugunden-657-4-b-sozlesmeli-personel-alim-21-yedek-i-lani": {
     "status": "closed",
@@ -4670,10 +4662,9 @@
   },
   "https://www.cumayeri.bel.tr/detay/29/zabita-hizmetleri": {
     "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.cumayeri.bel.tr/detay/29/zabita-hizmetleri",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
+    "checkedAt": "2026-12-02T18:26:42Z",
+    "evidence": "https://www.cumayeri.bel.tr/detay/29/zabita-hizmetleri"
   },
   "http://www.datca.bel.tr/duyurular/ilk-defa-atanmak-uzere-veteriner-hekim-alimi-sinav-sonuclari": {
     "status": "closed",
@@ -4743,17 +4734,15 @@
   },
   "https://www.devletarsivleri.gov.tr/Sayfalar/Haberler/Duyuru.aspx?ID=6350": {
     "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.devletarsivleri.gov.tr/Sayfalar/Haberler/Duyuru.aspx?ID=6350",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
+    "checkedAt": "2026-12-02T18:26:42Z",
+    "evidence": "https://www.devletarsivleri.gov.tr/Sayfalar/Haberler/Duyuru.aspx?ID=6350"
   },
   "https://www.devletarsivleri.gov.tr/Sayfalar/Haberler/Duyuru.aspx?ID=6348": {
     "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.devletarsivleri.gov.tr/Sayfalar/Haberler/Duyuru.aspx?ID=6348",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
+    "checkedAt": "2026-12-02T18:26:42Z",
+    "evidence": "https://www.devletarsivleri.gov.tr/Sayfalar/Haberler/Duyuru.aspx?ID=6348"
   },
   "https://www.devletarsivleri.gov.tr/Sayfalar/Haberler/Duyuru.aspx?ID=6347": {
     "status": "ineligible",
@@ -4814,11 +4803,10 @@
     "lastAttempt": "Kurum bağlantısının içeriği bu kontrolde okunamadı."
   },
   "https://disiliskiler.diyanet.gov.tr/Detay/650": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://disiliskiler.diyanet.gov.tr/Detay/650",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Daha önce başvuranlara yönelik sınav veya kura aşaması.",
+    "checkedAt": "2026-12-02T18:26:42Z",
+    "evidence": "https://disiliskiler.diyanet.gov.tr/Detay/650"
   },
   "https://www.diyarbakir.bel.tr/hizmetler/zabita-hizmetleri": {
     "status": "ineligible",
@@ -5234,11 +5222,10 @@
     "lastAttempt": "Kurumun bu adresteki metnine erişilemedi. Sonraki kontrolde yeniden denenecek."
   },
   "https://personel.deu.edu.tr/duyurular/sozlesmeli-statuden-kadroya-gecis-hakkinda-duyuru/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://personel.deu.edu.tr/duyurular/sozlesmeli-statuden-kadroya-gecis-hakkinda-duyuru/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Sözleşmeli çalışanların kadroya geçiş duyurusu.",
+    "checkedAt": "2026-12-02T18:26:42Z",
+    "evidence": "https://personel.deu.edu.tr/duyurular/sozlesmeli-statuden-kadroya-gecis-hakkinda-duyuru/"
   },
   "https://personel.deu.edu.tr/duyurular/sozlesmeli-personel-alim-ilani/": {
     "status": "pending",
@@ -5256,17 +5243,15 @@
   },
   "https://www.dortyol.bel.tr/kurum-disi-isci-alimi-sozlu-mulakat-tarih-ve-saati-duyurusu": {
     "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.dortyol.bel.tr/kurum-disi-isci-alimi-sozlu-mulakat-tarih-ve-saati-duyurusu",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
+    "checkedAt": "2026-12-02T18:26:42Z",
+    "evidence": "https://www.dortyol.bel.tr/kurum-disi-isci-alimi-sozlu-mulakat-tarih-ve-saati-duyurusu"
   },
   "https://www.dortyol.bel.tr/dortyol-belediye-baskanligi-istiraki-belde-hizmetleri-imar-ticaret-ve-taahhut-limited-sirketi-mudurlugu-bunyesinde-calistirilmak-uzere-kurum-disi-isci-alimi-yapilacaktir": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.dortyol.bel.tr/dortyol-belediye-baskanligi-istiraki-belde-hizmetleri-imar-ticaret-ve-taahhut-limited-sirketi-mudurlugu-bunyesinde-calistirilmak-uzere-kurum-disi-isci-alimi-yapilacaktir",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "closed",
+    "reason": "Dörtyol Belediyesi başvuruları 10–11 Eylül 2026 tarihlerinde aldı.",
+    "checkedAt": "2026-12-02T18:26:42Z",
+    "evidence": "https://www.dortyol.bel.tr/dortyol-belediye-baskanligi-istiraki-belde-hizmetleri-imar-ticaret-ve-taahhut-limited-sirketi-mudurlugu-bunyesinde-calistirilmak-uzere-kurum-disi-isci-alimi-yapilacaktir"
   },
   "https://haber.duzce.edu.tr/duyuru/c130/20263-sozlesmel-personel-alm-lan-nha-kesnlesen-sonuclar": {
     "status": "closed",
@@ -5281,17 +5266,15 @@
   },
   "http://www.elbistan.bel.tr/duyuru/elbistan-belediye-baskanligi-sozlesmeli-mimar-alimi-mulakat-sonucu-1115.html": {
     "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "http://www.elbistan.bel.tr/duyuru/elbistan-belediye-baskanligi-sozlesmeli-mimar-alimi-mulakat-sonucu-1115.html",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
+    "checkedAt": "2026-12-02T18:26:42Z",
+    "evidence": "http://www.elbistan.bel.tr/duyuru/elbistan-belediye-baskanligi-sozlesmeli-mimar-alimi-mulakat-sonucu-1115.html"
   },
   "http://www.elbistan.bel.tr/duyuru/elbistan-belediyesi-sozlesmeli-mimar-kadrosu-icin-mulakata-hak-kazanan-aday-listesi-1084.html": {
     "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "http://www.elbistan.bel.tr/duyuru/elbistan-belediyesi-sozlesmeli-mimar-kadrosu-icin-mulakata-hak-kazanan-aday-listesi-1084.html",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
+    "checkedAt": "2026-12-02T18:26:42Z",
+    "evidence": "http://www.elbistan.bel.tr/duyuru/elbistan-belediyesi-sozlesmeli-mimar-kadrosu-icin-mulakata-hak-kazanan-aday-listesi-1084.html"
   },
   "http://www.elbistan.bel.tr/duyuru/elbistan-belediye-baskanligi-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani-1015.html": {
     "status": "closed",
@@ -5314,18 +5297,16 @@
     "evidence": "https://www.euas.gov.tr/haberler/7-engelli-15-eski-hukumlutmy-daimi-isci-personel-alimi-sozlu-mulakat-sinavi-sonuclari-ile-ilgili-duyuru"
   },
   "https://www.euas.gov.tr/haberler/7-engelli-ve-15-eski-hukumlutmy-daimi-isci-alimina-iliskin-sozlu-mulakat-sinavina-ilskin-duyuru": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.euas.gov.tr/haberler/7-engelli-ve-15-eski-hukumlutmy-daimi-isci-alimina-iliskin-sozlu-mulakat-sinavina-ilskin-duyuru",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "status": "ineligible",
+    "reason": "Daha önce başvuranlara yönelik sınav veya kura aşaması.",
+    "checkedAt": "2026-12-02T18:26:42Z",
+    "evidence": "https://www.euas.gov.tr/haberler/7-engelli-ve-15-eski-hukumlutmy-daimi-isci-alimina-iliskin-sozlu-mulakat-sinavina-ilskin-duyuru"
   },
   "https://www.euas.gov.tr/haberler/7-engelli-ve-15-eski-hukumlutmy-daimi-isci-alimina-iliskin-kura-duyurusu": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.euas.gov.tr/haberler/7-engelli-ve-15-eski-hukumlutmy-daimi-isci-alimina-iliskin-kura-duyurusu",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "status": "ineligible",
+    "reason": "Daha önce başvuranlara yönelik sınav veya kura aşaması.",
+    "checkedAt": "2026-12-02T18:26:42Z",
+    "evidence": "https://www.euas.gov.tr/haberler/7-engelli-ve-15-eski-hukumlutmy-daimi-isci-alimina-iliskin-kura-duyurusu"
   },
   "https://www.euas.gov.tr/duyurular/7-engelli-15-eski-hukumlutmy-daimi-isci-personel-alimi-sozlu-mulakat-sinavi-sonuclari-ile-ilgili-duyuru": {
     "status": "closed",
@@ -14808,10 +14789,9 @@
   },
   "https://elmali.adalet.gov.tr/5766_sonuc": {
     "status": "ineligible",
-    "reason": "20 Kasım duyurusu haziran alımının sözlü sınav sonuçlarını açıklıyor. 7 Aralık yalnızca kazananların evrak teslim süresi.",
+    "reason": "Elmalı Adliyesi, haziranda duyurulan cezaevi kâtibi, infaz ve koruma memuru ve şoför alımının sözlü sınav sonuçlarını yayımladı.",
     "evidence": "https://elmali.adalet.gov.tr/5766_sonuc",
-    "checkedAt": "2026-11-21T20:19:06Z",
-    "lastAttempt": "20 Kasım duyurusu haziran alımının sözlü sınav sonuçlarını açıklıyor. 7 Aralık yalnızca kazananların evrak teslim süresi."
+    "checkedAt": "2026-12-02T18:26:42Z"
   },
   "https://depo.btu.edu.tr/img/duyurular/1794553413_6464fbe90e7ae3487e87.pdf": {
     "status": "ineligible",
@@ -19186,10 +19166,9 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261127-4-2.pdf": {
     "status": "cancelled",
-    "reason": "Bozköy Belediyesinin 8 Kasım 2026 tarihli itfaiye eri alımını iptal ettiği 27 Kasım Resmî Gazete ilanında doğrulandı.",
+    "reason": "Bozköy Belediyesi 8 Kasım tarihli itfaiye eri alımını 27 Kasım 2026’da iptal etti.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261127-4-2.pdf",
-    "checkedAt": "2026-11-27T07:47:51Z",
-    "lastAttempt": "Bozköy Belediyesinin 8 Kasım 2026 tarihli itfaiye eri alımını iptal ettiği 27 Kasım Resmî Gazete ilanında doğrulandı."
+    "checkedAt": "2026-12-02T18:26:42Z"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261127-4-9.pdf": {
     "status": "ineligible",
