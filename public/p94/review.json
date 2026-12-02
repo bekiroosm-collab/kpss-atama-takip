@@ -2910,10 +2910,9 @@
   },
   "https://www.bakirkoy.bel.tr/storage/app/media/duyurular/G%C3%B6revde%20y%C3%BCkselme%20ve%20unvan%20de%C4%9Fi%C5%9Fikli%C4%9Fi%20s%C4%B1nav%C4%B1/zabita-komiseri-kadrosu-gorevde-yukselme-sonucu.pdf": {
     "status": "pending",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "evidence": "https://www.bakirkoy.bel.tr/storage/app/media/duyurular/G%C3%B6revde%20y%C3%BCkselme%20ve%20unvan%20de%C4%9Fi%C5%9Fikli%C4%9Fi%20s%C4%B1nav%C4%B1/zabita-komiseri-kadrosu-gorevde-yukselme-sonucu.pdf",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-02T16:50:15Z",
+    "reason": "Kurum sayfası okunamadı. Yeniden kontrol edilecek.",
+    "evidence": "https://www.bakirkoy.bel.tr/storage/app/media/duyurular/G%C3%B6revde%20y%C3%BCkselme%20ve%20unvan%20de%C4%9Fi%C5%9Fikli%C4%9Fi%20s%C4%B1nav%C4%B1/zabita-komiseri-kadrosu-gorevde-yukselme-sonucu.pdf"
   },
   "https://personel.balikesir.edu.tr/duyurular/balikesir-universitesi-rektorlugunun-03-08-2026-tarihli-sozlesmeli-4-b-personel-alim-ilani-yedek-kazanan-adaylarin-sonuclari-202610261145": {
     "status": "ineligible",
@@ -3022,10 +3021,9 @@
   },
   "https://www.aziziye.bel.tr/duyuru/birim/zabıta-müdürlüğü.html": {
     "status": "pending",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "evidence": "https://www.aziziye.bel.tr/duyuru/birim/zabıta-müdürlüğü.html",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-02T16:50:15Z",
+    "reason": "Kurum sayfası okunamadı. Yeniden kontrol edilecek.",
+    "evidence": "https://www.aziziye.bel.tr/duyuru/birim/zabıta-müdürlüğü.html"
   },
   "https://www.bafra.bel.tr/Sayfa/6a313ca9fdcac12a1c454245/BAFRA-BELEDIYESINE-ILK-DEFA-ATANMAK-UZERE-5-ADET-MEMUR-ALIM-ILANI---Basvuru-Formu-ve-Ekleri": {
     "status": "closed",
@@ -4011,10 +4009,9 @@
   },
   "https://www.boyabat.bel.tr/haber/birim/zabita-amirligi": {
     "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.boyabat.bel.tr/haber/birim/zabita-amirligi",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "reason": "Kurum sayfası okunamadı. Yeniden kontrol edilecek.",
+    "checkedAt": "2026-12-02T16:50:15Z",
+    "evidence": "https://www.boyabat.bel.tr/haber/birim/zabita-amirligi"
   },
   "https://bozdogan.bel.tr/sayfa/zabita-hizmetleri": {
     "status": "ineligible",
@@ -4053,11 +4050,10 @@
     "lastAttempt": "27 Haziran 2025 tarihli mimar kadrosunun arşiv ilanı."
   },
   "https://www.bozuyuk.bel.tr/haber/baskan-bakkalcioglu-ndan-zabita-mudurlugu-ne-zabita-haftasi-ziyareti": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.bozuyuk.bel.tr/haber/baskan-bakkalcioglu-ndan-zabita-mudurlugu-ne-zabita-haftasi-ziyareti",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Belediyenin kurumsal bilgi veya haber sayfası. Dışarıdan personel başvurusu almıyor.",
+    "checkedAt": "2026-12-02T16:50:15Z",
+    "evidence": "https://www.bozuyuk.bel.tr/haber/baskan-bakkalcioglu-ndan-zabita-mudurlugu-ne-zabita-haftasi-ziyareti"
   },
   "https://www.bozyazi.bel.tr/kurumsal/zabita-mudurlugu/22/": {
     "status": "ineligible",
@@ -4070,11 +4066,10 @@
     "checkedAt": "2026-11-19T12:12:08Z"
   },
   "http://www.buca.bel.tr/tr/meclis-baskan-vekili-ve-meclis-katip-uyeleri": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "http://www.buca.bel.tr/tr/meclis-baskan-vekili-ve-meclis-katip-uyeleri",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Belediyenin kurumsal bilgi veya haber sayfası. Dışarıdan personel başvurusu almıyor.",
+    "checkedAt": "2026-12-02T16:50:15Z",
+    "evidence": "http://www.buca.bel.tr/tr/meclis-baskan-vekili-ve-meclis-katip-uyeleri"
   },
   "https://www.mehmetakif.edu.tr/content/13636/1/sozlesmeli-bilisim-personeli-ilan-sonuclari": {
     "status": "closed",
@@ -4093,10 +4088,9 @@
   },
   "https://isgkatip.csgb.gov.tr/": {
     "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://isgkatip.csgb.gov.tr/",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "reason": "Kurum sayfası okunamadı. Yeniden kontrol edilecek.",
+    "checkedAt": "2026-12-02T16:50:15Z",
+    "evidence": "https://isgkatip.csgb.gov.tr/"
   },
   "https://bursa-yenisehir.bel.tr/birimler/zabita": {
     "status": "ineligible",
@@ -4161,11 +4155,10 @@
     "checkedAt": "2026-11-19T12:12:08Z"
   },
   "https://www.csgb.gov.tr/duyurular/11082026/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.csgb.gov.tr/duyurular/11082026/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Kurumun daha önceki sınavının takvim, aşama veya sonuç duyurusu. Yeni başvuru ilanı içermiyor.",
+    "checkedAt": "2026-12-02T16:50:15Z",
+    "evidence": "https://www.csgb.gov.tr/duyurular/11082026/"
   },
   "https://www.csgb.gov.tr/duyurular/24062026/": {
     "status": "closed",
@@ -4209,18 +4202,16 @@
     "lastAttempt": "Bu kontrolde güncel başvuru dönemi ve P94 şartını birlikte gösteren resmî metin doğrulanamadı."
   },
   "https://www.csgb.gov.tr/duyurular/calisma-uzman-yardimciligi-giris-sinavi-sinav-tarihi-ve-yeri/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.csgb.gov.tr/duyurular/calisma-uzman-yardimciligi-giris-sinavi-sinav-tarihi-ve-yeri/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Kurumun daha önceki sınavının takvim, aşama veya sonuç duyurusu. Yeni başvuru ilanı içermiyor.",
+    "checkedAt": "2026-12-02T16:50:15Z",
+    "evidence": "https://www.csgb.gov.tr/duyurular/calisma-uzman-yardimciligi-giris-sinavi-sinav-tarihi-ve-yeri/"
   },
   "https://www.csgb.gov.tr/duyurular/11032026/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.csgb.gov.tr/duyurular/11032026/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Kurumun daha önceki sınavının takvim, aşama veya sonuç duyurusu. Yeni başvuru ilanı içermiyor.",
+    "checkedAt": "2026-12-02T16:50:15Z",
+    "evidence": "https://www.csgb.gov.tr/duyurular/11032026/"
   },
   "https://www.csgb.gov.tr/duyurular/calisma-uzman-yardimciligi-giris-sinavi-basvuru-degerlendirme-sonuclari/": {
     "status": "closed",
@@ -4229,10 +4220,9 @@
   },
   "https://www.csgb.gov.tr/duyurular/26122025/": {
     "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.csgb.gov.tr/duyurular/26122025/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "reason": "Arşivdeki sınav ilanı açıldı. Başvuru takvimi ve koşulları ek belgede yeniden kontrol edilecek.",
+    "checkedAt": "2026-12-02T16:50:15Z",
+    "evidence": "https://www.csgb.gov.tr/duyurular/26122025/"
   },
   "https://www.csgb.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sinav-sonuc-ilani/": {
     "status": "closed",
@@ -4329,11 +4319,10 @@
     "lastAttempt": "Bu kontrolde güncel bir P94 başvurusu doğrulanamadı."
   },
   "https://www.csgb.gov.tr/duyurular/15-12-2023/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.csgb.gov.tr/duyurular/15-12-2023/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Kurumun daha önceki sınavının takvim, aşama veya sonuç duyurusu. Yeni başvuru ilanı içermiyor.",
+    "checkedAt": "2026-12-02T16:50:15Z",
+    "evidence": "https://www.csgb.gov.tr/duyurular/15-12-2023/"
   },
   "https://www.csgb.gov.tr/duyurular/12-12-2023/": {
     "status": "closed",
@@ -4366,11 +4355,10 @@
     "lastAttempt": "Bu kontrolde güncel başvuru dönemi ve P94 şartını birlikte gösteren resmî metin doğrulanamadı."
   },
   "https://www.csgb.gov.tr/duyurular/16-10-2023/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.csgb.gov.tr/duyurular/16-10-2023/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Kurumun daha önceki sınavının takvim, aşama veya sonuç duyurusu. Yeni başvuru ilanı içermiyor.",
+    "checkedAt": "2026-12-02T16:50:15Z",
+    "evidence": "https://www.csgb.gov.tr/duyurular/16-10-2023/"
   },
   "https://www.csgb.gov.tr/duyurular/05-10-2023/": {
     "status": "pending",
@@ -4380,18 +4368,16 @@
     "lastAttempt": "Resmî bağlantı yeniden denendi. İlanın güncel başvuru şartları doğrulanamadı."
   },
   "https://www.csgb.gov.tr/duyurular/25-07-2023/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.csgb.gov.tr/duyurular/25-07-2023/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Kurumun daha önceki sınavının takvim, aşama veya sonuç duyurusu. Yeni başvuru ilanı içermiyor.",
+    "checkedAt": "2026-12-02T16:50:15Z",
+    "evidence": "https://www.csgb.gov.tr/duyurular/25-07-2023/"
   },
   "https://www.csgb.gov.tr/duyurular/09-06-2023/": {
     "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.csgb.gov.tr/duyurular/09-06-2023/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "reason": "Arşivdeki sınav ilanı açıldı. Başvuru takvimi ve koşulları ek belgede yeniden kontrol edilecek.",
+    "checkedAt": "2026-12-02T16:50:15Z",
+    "evidence": "https://www.csgb.gov.tr/duyurular/09-06-2023/"
   },
   "https://www.csgb.gov.tr/duyurular/11-04-2023/": {
     "status": "closed",
@@ -4404,11 +4390,10 @@
     "checkedAt": "2026-11-19T12:12:08Z"
   },
   "https://www.csgb.gov.tr/duyurular/08-03-2023/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.csgb.gov.tr/duyurular/08-03-2023/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Kurumun daha önceki sınavının takvim, aşama veya sonuç duyurusu. Yeni başvuru ilanı içermiyor.",
+    "checkedAt": "2026-12-02T16:50:15Z",
+    "evidence": "https://www.csgb.gov.tr/duyurular/08-03-2023/"
   },
   "https://www.csgb.gov.tr/duyurular/17-02-2023/": {
     "status": "closed",
@@ -4416,11 +4401,10 @@
     "checkedAt": "2026-11-19T12:12:08Z"
   },
   "https://www.csgb.gov.tr/duyurular/15-02-2023/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.csgb.gov.tr/duyurular/15-02-2023/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Kurumun daha önceki sınavının takvim, aşama veya sonuç duyurusu. Yeni başvuru ilanı içermiyor.",
+    "checkedAt": "2026-12-02T16:50:15Z",
+    "evidence": "https://www.csgb.gov.tr/duyurular/15-02-2023/"
   },
   "https://www.canakkale-cardak.bel.tr/HOME/INDEX/HABER/DUYURULAR/8161": {
     "status": "cancelled",
@@ -4444,11 +4428,10 @@
     "checkedAt": "2026-11-19T12:12:08Z"
   },
   "https://www.cankaya.bel.tr/rehber/zabita-merkezleri": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.cankaya.bel.tr/rehber/zabita-merkezleri",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Belediyenin kurumsal bilgi veya haber sayfası. Dışarıdan personel başvurusu almıyor.",
+    "checkedAt": "2026-12-02T16:50:15Z",
+    "evidence": "https://www.cankaya.bel.tr/rehber/zabita-merkezleri"
   },
   "https://www.cankaya.bel.tr/hizmetler/zabita-islemleri": {
     "status": "ineligible",
@@ -4488,11 +4471,10 @@
     "checkedAt": "2026-11-19T12:12:08Z"
   },
   "https://cerkezkoy.bel.tr/haber-detay/naim": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://cerkezkoy.bel.tr/haber-detay/naim",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Belediyenin kurumsal bilgi veya haber sayfası. Dışarıdan personel başvurusu almıyor.",
+    "checkedAt": "2026-12-02T16:50:15Z",
+    "evidence": "https://cerkezkoy.bel.tr/haber-detay/naim"
   },
   "https://www.cesme.bel.tr/haberler/cesme-belediyesi-zabita-ekiplerinden-market-ve-okul-kantinlerine-siki-denetim": {
     "status": "ineligible",
@@ -5009,9 +4991,9 @@
     "evidence": "https://kmu.edu.tr/personel/duyuru/49848/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr"
   },
   "https://pdb.marmara.edu.tr/notice/universitemiz-sozlesmeli-personel-alimi-1": {
-    "status": "ineligible",
-    "reason": "İlanın M01 ve M02 kadroları lisans, T01 ve T02 kadroları ön lisans düzeyinde.",
-    "checkedAt": "2026-11-20T22:34:03Z",
+    "status": "closed",
+    "reason": "6 Kasım tarihli duyurunun ekinde başvuru süresi Resmî Gazete’de yayımından itibaren 15 gün.",
+    "checkedAt": "2026-12-02T16:50:15Z",
     "evidence": "https://pdb.marmara.edu.tr/dosya/pdb/ilanlar/%C4%B0lan%20Metni_2026-2.pdf"
   },
   "https://bursaism.saglik.gov.tr/TR-397318/eski-hukumlutmy-kapsaminda-alinacak-personel-duyurusu.html": {
@@ -19966,8 +19948,7 @@
     "status": "ineligible",
     "reason": "90 zabıta kadrosunun 60’ı lisans, 30’u ön lisans mezunlarına ayrılmış.",
     "evidence": "https://izmir.bel.tr/tr/Haberler/izmir-de-zabita-alimi-icin-basvurular-basladi/59934/156",
-    "checkedAt": "2026-12-02T11:52:19Z",
-    "lastAttempt": "90 zabıta kadrosunun 60’ı lisans, 30’u ön lisans mezunlarına ayrılmış."
+    "checkedAt": "2026-12-02T16:50:15Z"
   },
   "https://demoapi.karsiyaka.bel.tr/ilan-metni531374101.pdf": {
     "status": "ineligible",
@@ -19995,5 +19976,11 @@
     "reason": "20 destek personeli ve 9 sağlık teknikeri için başvurular 9 Ekim 2026’da sona erdi.",
     "evidence": "https://omerhalisdemir.edu.tr/personel/personel/duyuru/97027",
     "checkedAt": "2026-12-02T16:33:00Z"
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261129-4-7.pdf": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-02T16:50:15Z",
+    "reason": "Bursa zabıta alımında 45 kadro P93 ve 45 kadro P3 gerektiriyor.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261129-4-7.pdf"
   }
 }
