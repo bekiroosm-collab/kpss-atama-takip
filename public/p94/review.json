@@ -125,7 +125,7 @@
     "status": "pending",
     "reason": "Ayrıntı alanları boş ve belediye metniyle şartlar doğrulanamadı.",
     "evidence": "https://kariyerkapisi.gov.tr/IlanDetay?i=9ff8772a-9434-42fb-84ad-f8080f79640d",
-    "checkedAt": "2026-12-03T04:52:42Z",
+    "checkedAt": "2026-12-03T07:14:10Z",
     "lastAttempt": "Resmî adreste açık başvurunun şartları ve tarihleri birlikte doğrulanamadı."
   },
   "https://kariyerkapisi.gov.tr/IlanDetay?i=35749108-46fb-4b62-bc89-3700f1525802": {
@@ -10081,8 +10081,8 @@
   },
   "https://pdb.tibu.edu.tr/sozlesmeli-personel-alim-ilani-2026-03/": {
     "status": "closed",
-    "checkedAt": "2026-11-20T20:46:57Z",
-    "reason": "Başvuru ekranı 12 Ekim 2026 saat 13.00’te kapandı.",
+    "checkedAt": "2026-12-03T07:14:10Z",
+    "reason": "Elektronik başvurular 12 Ekim 2026 saat 13.00’te kapandı.",
     "evidence": "https://pdb.tibu.edu.tr/sozlesmeli-personel-alim-ilani-2026-03/"
   },
   "https://www.ogm.gov.tr/trabzonobm/duyurular/trabzon-orman-bolge-mudurlugu-gecici-isci-alim-ilani": {
@@ -11107,7 +11107,7 @@
   },
   "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-alimi-giris-sinavi-d6sILE": {
     "status": "pending",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-03T07:14:10Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-alimi-giris-sinavi-d6sILE",
     "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
@@ -11241,14 +11241,14 @@
   },
   "https://www.serka.gov.tr/duyuru/duyurular-bursa-eskisehir-bilecik-kalkinma-ajansi-personel-alim-ilani/2965": {
     "status": "pending",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-03T07:14:10Z",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
     "evidence": "https://www.serka.gov.tr/duyuru/duyurular-bursa-eskisehir-bilecik-kalkinma-ajansi-personel-alim-ilani/2965",
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://www.serka.gov.tr/duyuru/duyurular-t-c-kuzey-anadolu-kalkinma-ajansi-personel-alim-ilani/2961": {
     "status": "pending",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-03T07:14:10Z",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
     "evidence": "https://www.serka.gov.tr/duyuru/duyurular-t-c-kuzey-anadolu-kalkinma-ajansi-personel-alim-ilani/2961",
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
@@ -11342,11 +11342,11 @@
     "reason": "Duyuru, daha önce başvurmuş adayların sınav, değerlendirme veya yerleştirme aşamasına ilişkin."
   },
   "https://pdb.sinop.edu.tr/personel-alim-ilanlari/": {
-    "status": "pending",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "checkedAt": "2026-12-03T07:14:10Z",
+    "reason": "Sinop Üniversitesi personel ilan arşividir. Sayfa 2025 ve önceki yılların ilanlarını listeliyor.",
     "evidence": "https://pdb.sinop.edu.tr/personel-alim-ilanlari/",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Sinop Üniversitesi personel ilan arşividir. Sayfa 2025 ve önceki yılların ilanlarını listeliyor."
   },
   "https://pdb.sinop.edu.tr/sozlesmeli-personel-alim-ilani-degerlendirme-sonuclari-4/": {
     "status": "closed",
@@ -11397,7 +11397,7 @@
   },
   "https://personel.sivas.edu.tr/sayfa/yabanci-uyruklu-personel-alimi-ile-ilgili-esaslar-ve-yok-yazilari-51a8d369d9c00c19": {
     "status": "pending",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-03T07:14:10Z",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
     "evidence": "https://personel.sivas.edu.tr/sayfa/yabanci-uyruklu-personel-alimi-ile-ilgili-esaslar-ve-yok-yazilari-51a8d369d9c00c19",
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
@@ -11926,35 +11926,35 @@
   "https://web.shgm.gov.tr/tr/genel-duyurular/7705-sozlesmeli-personel-alimi-sozlu-degerlendirmeye-katilmaya-hak-kazanan-adaylar-hakkinda": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-03T07:14:10Z",
     "evidence": "https://web.shgm.gov.tr/tr/genel-duyurular/7705-sozlesmeli-personel-alimi-sozlu-degerlendirmeye-katilmaya-hak-kazanan-adaylar-hakkinda",
     "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
   },
   "https://web.shgm.gov.tr/tr/genel-duyurular/7683-sozlesmeli-personel-alimi-yazili-sinava-katilmaya-hak-kazanan-adaylar-hakkinda": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-03T07:14:10Z",
     "evidence": "https://web.shgm.gov.tr/tr/genel-duyurular/7683-sozlesmeli-personel-alimi-yazili-sinava-katilmaya-hak-kazanan-adaylar-hakkinda",
     "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
   },
   "https://web.shgm.gov.tr/tr/tr/genel-duyurular/7705-sozlesmeli-personel-alimi-sozlu-degerlendirmeye-katilmaya-hak-kazanan-adaylar-hakkinda": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-03T07:14:10Z",
     "evidence": "https://web.shgm.gov.tr/tr/tr/genel-duyurular/7705-sozlesmeli-personel-alimi-sozlu-degerlendirmeye-katilmaya-hak-kazanan-adaylar-hakkinda",
     "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
   },
   "https://web.shgm.gov.tr/tr/tr/genel-duyurular/7683-sozlesmeli-personel-alimi-yazili-sinava-katilmaya-hak-kazanan-adaylar-hakkinda": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-03T07:14:10Z",
     "evidence": "https://web.shgm.gov.tr/tr/tr/genel-duyurular/7683-sozlesmeli-personel-alimi-yazili-sinava-katilmaya-hak-kazanan-adaylar-hakkinda",
     "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
   },
   "https://web.shgm.gov.tr/tr/tr/genel-duyurular/7664-sivil-havacilik-genel-mudurlugu-sozlesmeli-personel-alim-ilani": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-03T07:14:10Z",
     "evidence": "https://web.shgm.gov.tr/tr/tr/genel-duyurular/7664-sivil-havacilik-genel-mudurlugu-sozlesmeli-personel-alim-ilani",
     "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
   },
@@ -12353,14 +12353,14 @@
   "https://personel.tarsus.edu.tr/tr/page/yabanci-uyruklu-personel-aliminda-istenen-evraklar/7867": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-03T07:14:10Z",
     "evidence": "https://personel.tarsus.edu.tr/tr/page/yabanci-uyruklu-personel-aliminda-istenen-evraklar/7867",
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://personel.tarsus.edu.tr/tr/page/yabanci-uyruklu-personel-alimi-ile-ilgili-esaslar-ve-yok-yazilari/7866": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-03T07:14:10Z",
     "evidence": "https://personel.tarsus.edu.tr/tr/page/yabanci-uyruklu-personel-alimi-ile-ilgili-esaslar-ve-yok-yazilari/7866",
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
@@ -12745,21 +12745,21 @@
   "https://www.trabzon.bel.tr:443/Web/Icerik/trabzon-ulasim-a-s-personel-alimi-basvuru-sorgulama": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-03T07:14:10Z",
     "evidence": "https://www.trabzon.bel.tr:443/Web/Icerik/trabzon-ulasim-a-s-personel-alimi-basvuru-sorgulama",
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://www.trabzon.bel.tr:443/Web/Icerik/itfaiye-personel-alimi-basvurularimiz-basladi-": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "closed",
+    "reason": "Trabzon Büyükşehir Belediyesi itfaiye başvurularını 3–7 Mart 2025 tarihlerinde aldı.",
+    "checkedAt": "2026-12-03T07:14:10Z",
     "evidence": "https://www.trabzon.bel.tr:443/Web/Icerik/itfaiye-personel-alimi-basvurularimiz-basladi-",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Trabzon Büyükşehir Belediyesi itfaiye başvurularını 3–7 Mart 2025 tarihlerinde aldı."
   },
   "https://www.trabzon.bel.tr:443/Web/Icerik/trabzon-buyuksehir-belediyesi-trabzon-ulasim-a-s-personel-alim-ilani": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-03T07:14:10Z",
     "evidence": "https://www.trabzon.bel.tr:443/Web/Icerik/trabzon-buyuksehir-belediyesi-trabzon-ulasim-a-s-personel-alim-ilani",
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
@@ -13088,7 +13088,7 @@
   "https://www.tedas.gov.tr/tr/1/personel-alim-sureci/Page/63edcc402e5b26dc7fc907d4": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-03T07:14:10Z",
     "evidence": "https://www.tedas.gov.tr/tr/1/personel-alim-sureci/Page/63edcc402e5b26dc7fc907d4",
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
@@ -13109,7 +13109,7 @@
   "https://www.tenmak.gov.tr/duyurular/sesame-personel-alimi-ilani-1zhu": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-03T07:14:10Z",
     "evidence": "https://www.tenmak.gov.tr/duyurular/sesame-personel-alimi-ilani-1zhu",
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
@@ -13275,7 +13275,7 @@
   "https://www.suen.gov.tr/duyurular/sozlesmeli-personel-alimi-ilani-1": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-03T07:14:10Z",
     "evidence": "https://www.suen.gov.tr/duyurular/sozlesmeli-personel-alimi-ilani-1",
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
@@ -19870,17 +19870,17 @@
   },
   "https://www.esk.gov.tr/tr/17484/Yeni-4857-Sayili-Kanuna-T-bi-Surekli-Isci-Alimi-Hakkinda-Duyuru": {
     "status": "pending",
-    "reason": "2 Aralık tarihli 11 sürekli işçi alımında lise mezuniyetini kabul eden kadrolar var. Tabloda P94 şartı belirtilmiyor. İŞKUR talep kaydında seçim yöntemi ve son tarih araştırılacak.",
-    "evidence": "https://www.esk.gov.tr/upload/Node/17484/files/SUREKLI_ISCI_ALIMI_NITELIK_NICELIK_TABLOSU.pdf",
-    "checkedAt": "2026-12-03T05:43:51Z",
-    "lastAttempt": "Kurum duyurusu ve işgücü tablosu yeniden okundu. İŞKUR üzerinden P94 koşulu doğrulanamadı."
+    "reason": "İki duyuru kapsamında altı İŞKUR talebinde kura usulü doğrulandı. Diğer talepler için seçim yöntemi ayrı ayrı kontrol edilecek.",
+    "evidence": "https://www.esk.gov.tr/tr/17484/Yeni-4857-Sayili-Kanuna-T-bi-Surekli-Isci-Alimi-Hakkinda-Duyuru",
+    "checkedAt": "2026-12-03T07:14:10Z",
+    "lastAttempt": "İki duyuru kapsamında altı İŞKUR talebinde kura usulü doğrulandı. Diğer talepler için seçim yöntemi ayrı ayrı kontrol edilecek."
   },
   "https://www.esk.gov.tr/tr/17485/Yeni-4857-Sayili-Kanuna-T-bi-Surekli-Isci-Statusunde-Engelli-Eski-Hukumlu-ve-Terorle-Mucadelede-Malul-Sayilmayacak-Sekilde-Yaralanan-Niteliklerini-Haiz-Personel-Alimi-Hakkinda-Duyuru": {
     "status": "pending",
-    "reason": "Özel statülü işçi kadrolarının ek tablosu okundu. İŞKUR talebinde P94 ile başvuru ve son tarih doğrulanamadı.",
-    "evidence": "https://www.esk.gov.tr/upload/Node/17485/files/SUREKLI_ISCI_STATUSUNDE_ENGELLI_ESKI_HUKUMLU_VE_TERORLE_MUCADELEDE_MALUL_SAYILMAYACAK_SEKILDE_YARALANAN_PERSONEL_ALIMI_NITELIK_NICELIK_TABLOSU.pdf",
-    "checkedAt": "2026-12-03T05:43:51Z",
-    "lastAttempt": "Kurum duyurusu ve işgücü tablosu yeniden okundu. İŞKUR üzerinden P94 koşulu doğrulanamadı."
+    "reason": "İki duyuru kapsamında altı İŞKUR talebinde kura usulü doğrulandı. Diğer talepler için seçim yöntemi ayrı ayrı kontrol edilecek.",
+    "evidence": "https://www.esk.gov.tr/tr/17485/Yeni-4857-Sayili-Kanuna-T-bi-Surekli-Isci-Statusunde-Engelli-Eski-Hukumlu-ve-Terorle-Mucadelede-Malul-Sayilmayacak-Sekilde-Yaralanan-Niteliklerini-Haiz-Personel-Alimi-Hakkinda-Duyuru",
+    "checkedAt": "2026-12-03T07:14:10Z",
+    "lastAttempt": "İki duyuru kapsamında altı İŞKUR talebinde kura usulü doğrulandı. Diğer talepler için seçim yöntemi ayrı ayrı kontrol edilecek."
   },
   "https://omerhalisdemir.edu.tr/personel/personel/duyuru/97027": {
     "status": "closed",
@@ -19969,9 +19969,9 @@
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-10.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-14.pdf": {
-    "status": "pending",
-    "checkedAt": "2026-12-03T05:43:51Z",
-    "reason": "3 Aralık tarihli resmî ek okunamadı. İkincil kaynak 18–20 Ocak 2027 başvurulu lisans P3 kadrosu bildiriyor. Resmî tablo tekrar aranacak.",
+    "status": "ineligible",
+    "checkedAt": "2026-12-03T07:14:10Z",
+    "reason": "Mucur’un tek memur kadrosunda işletme, istatistik veya iktisat lisansı, en az B ehliyet ve P3 türünde 55 puan aranıyor.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-14.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261108-4-8.pdf": {
@@ -19997,5 +19997,53 @@
     "status": "ineligible",
     "reason": "Jandarma Genel Komutanlığının ilanı ihalelere katılmaktan yasaklama kararıdır.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-4.pdf"
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-8.pdf": {
+    "checkedAt": "2026-12-03T07:14:10Z",
+    "status": "ineligible",
+    "reason": "Karayolları Genel Müdürlüğünün 14 sözleşmeli pozisyonunda 2026 lisans P3 ve ön lisans P93 puanları esas alınıyor.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-8.pdf"
+  },
+  "https://d.pau.edu.tr/08ca6bb5": {
+    "checkedAt": "2026-12-03T07:14:10Z",
+    "status": "closed",
+    "reason": "3 Aralık tarihi, listede yedek olarak belirtilen adayların evrak teslimine ait.",
+    "evidence": "https://d.pau.edu.tr/08ca6bb5"
+  },
+  "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?isyeriTuru=Kamu&uiID=00009920636": {
+    "checkedAt": "2026-12-03T07:14:10Z",
+    "status": "ineligible",
+    "reason": "Et ve Süt Kurumunun bu işgücü talebinde geçerli başvuru sayısı kontenjanın dört katını aşarsa noter kurası uygulanır. Sonraki aşama kurum sınavıdır.",
+    "evidence": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?isyeriTuru=Kamu&uiID=00009920636"
+  },
+  "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?isyeriTuru=Kamu&uiID=00009920404": {
+    "checkedAt": "2026-12-03T07:14:10Z",
+    "status": "ineligible",
+    "reason": "Et ve Süt Kurumunun bu işgücü talebinde geçerli başvuru sayısı kontenjanın dört katını aşarsa noter kurası uygulanır. Sonraki aşama kurum sınavıdır.",
+    "evidence": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?isyeriTuru=Kamu&uiID=00009920404"
+  },
+  "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?isyeriTuru=Kamu&uiID=00009920627": {
+    "checkedAt": "2026-12-03T07:14:10Z",
+    "status": "ineligible",
+    "reason": "Et ve Süt Kurumunun bu işgücü talebinde geçerli başvuru sayısı kontenjanın dört katını aşarsa noter kurası uygulanır. Sonraki aşama kurum sınavıdır.",
+    "evidence": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?isyeriTuru=Kamu&uiID=00009920627"
+  },
+  "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?isyeriTuru=Kamu&uiID=00009920833": {
+    "checkedAt": "2026-12-03T07:14:10Z",
+    "status": "ineligible",
+    "reason": "Et ve Süt Kurumunun bu işgücü talebinde geçerli başvuru sayısı kontenjanın dört katını aşarsa noter kurası uygulanır. Sonraki aşama kurum sınavıdır.",
+    "evidence": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?isyeriTuru=Kamu&uiID=00009920833"
+  },
+  "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?isyeriTuru=Kamu&uiID=00009920414": {
+    "checkedAt": "2026-12-03T07:14:10Z",
+    "status": "ineligible",
+    "reason": "Et ve Süt Kurumunun bu işgücü talebinde geçerli başvuru sayısı kontenjanın dört katını aşarsa noter kurası uygulanır. Sonraki aşama kurum sınavıdır.",
+    "evidence": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?isyeriTuru=Kamu&uiID=00009920414"
+  },
+  "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?isyeriTuru=Kamu&uiID=00009920662": {
+    "checkedAt": "2026-12-03T07:14:10Z",
+    "status": "ineligible",
+    "reason": "Et ve Süt Kurumunun bu işgücü talebinde geçerli başvuru sayısı kontenjanın dört katını aşarsa noter kurası uygulanır. Sonraki aşama kurum sınavıdır.",
+    "evidence": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?isyeriTuru=Kamu&uiID=00009920662"
   }
 }
