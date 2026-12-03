@@ -2363,10 +2363,10 @@
   },
   "https://pdb.alanya.edu.tr/idari-personel/atama-islemleri/sozlesmeli-personel/": {
     "status": "pending",
-    "checkedAt": "2026-11-28T03:24:51Z",
+    "checkedAt": "2026-12-03T23:46:54Z",
     "reason": "Bu turda resmî sayfa içeriğine erişilemedi. Bağlantı yeniden kontrol edilecek.",
     "evidence": "https://pdb.alanya.edu.tr/idari-personel/atama-islemleri/sozlesmeli-personel/",
-    "lastAttempt": "Bu turda resmî sayfa içeriğine erişilemedi. Bağlantı yeniden kontrol edilecek."
+    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
   },
   "https://pdb.alanya.edu.tr/duyuru/alanya-alaaddin-keykubat-universitesi-4b-sozlesmeli-personel-alimi-yedek-yerlestirme-sonuclari-ile-ilgili-duyuru-6/": {
     "status": "closed",
@@ -2397,18 +2397,18 @@
     "lastAttempt": "Başvurular 3–17 Nisan 2026 tarihinde alındı."
   },
   "https://pdb.alanya.edu.tr/duyuru/alanya-alaaddin-keykubat-universitesi-kpss-2025-2-4-b-sozlesmeli-personel-alimi-yerlestirme-sonuclari-ile-ilgili-duyuru/": {
-    "status": "pending",
-    "checkedAt": "2026-11-28T03:24:51Z",
-    "reason": "Bu turda resmî sayfa içeriğine erişilemedi. Bağlantı yeniden kontrol edilecek.",
-    "evidence": "https://pdb.alanya.edu.tr/duyuru/alanya-alaaddin-keykubat-universitesi-kpss-2025-2-4-b-sozlesmeli-personel-alimi-yerlestirme-sonuclari-ile-ilgili-duyuru/",
+    "status": "closed",
+    "checkedAt": "2026-12-03T23:46:54Z",
+    "reason": "Personel Daire Başkanlığı duyuruyu KPSS-2025/2 yerleştirme sonucu olarak listeliyor.",
+    "evidence": "https://pdb.alanya.edu.tr/duyuru/",
     "lastAttempt": "Bu turda resmî sayfa içeriğine erişilemedi. Bağlantı yeniden kontrol edilecek."
   },
   "https://pdb.alanya.edu.tr/duyuru/alanya-alaaddin-keykubat-universitesi-4-b-sozlesmeli-personel-alimi-yedek-yerlestirme-sonuclari-ile-ilgili-duyuru-1/": {
     "status": "pending",
-    "checkedAt": "2026-11-28T03:24:51Z",
+    "checkedAt": "2026-12-03T23:46:54Z",
     "reason": "Bu turda resmî sayfa içeriğine erişilemedi. Bağlantı yeniden kontrol edilecek.",
     "evidence": "https://pdb.alanya.edu.tr/duyuru/alanya-alaaddin-keykubat-universitesi-4-b-sozlesmeli-personel-alimi-yedek-yerlestirme-sonuclari-ile-ilgili-duyuru-1/",
-    "lastAttempt": "Bu turda resmî sayfa içeriğine erişilemedi. Bağlantı yeniden kontrol edilecek."
+    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
   },
   "https://www.aliaga.bel.tr/kurumsal/mudurlukler/zabita-mudurlugu": {
     "status": "ineligible",
@@ -2522,17 +2522,17 @@
   },
   "https://pdb.amasya.edu.tr/4b-sozlesmeli-personel-alim-ilani-sonuclari.aspx": {
     "status": "pending",
-    "checkedAt": "2026-11-28T03:41:29Z",
+    "checkedAt": "2026-12-03T23:46:54Z",
     "reason": "Bu kontrolde açık bir P94 kadrosu ile başvuru süresi birlikte doğrulanamadı.",
     "evidence": "https://pdb.amasya.edu.tr/4b-sozlesmeli-personel-alim-ilani-sonuclari.aspx",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ile başvuru süresi birlikte doğrulanamadı."
+    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
   },
   "https://pdb.amasya.edu.tr/amasya-üniversitesi-4b-sozlesmeli-personel-alim-ilani.aspx": {
     "status": "pending",
-    "checkedAt": "2026-12-03T23:24:43Z",
+    "checkedAt": "2026-12-03T23:46:54Z",
     "reason": "Bu kontrolde açık bir P94 kadrosu ile başvuru süresi birlikte doğrulanamadı.",
     "evidence": "https://pdb.amasya.edu.tr/amasya-üniversitesi-4b-sozlesmeli-personel-alim-ilani.aspx",
-    "lastAttempt": "Bağlantı Kariyer Kapısı giriş ekranına yönlendirdi."
+    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
   },
   "https://ankarabilim.edu.tr/duyuru/ankara-bilim-universitesi-akademik-personel-alim-ilani": {
     "status": "ineligible",
@@ -3523,10 +3523,10 @@
     "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ile başvuru süresi birlikte doğrulanamadı."
   },
   "https://batman.edu.tr/duyurular/sozlesmeli-personel-alim-ilani---on-degerlendirme-sonuclari-2026-1/19877": {
-    "status": "pending",
-    "checkedAt": "2026-11-28T01:50:59Z",
-    "reason": "Bu kontrolde güncel başvuru dönemi ve P94 şartını birlikte gösteren resmî metin doğrulanamadı.",
-    "evidence": "https://batman.edu.tr/duyurular/sozlesmeli-personel-alim-ilani---on-degerlendirme-sonuclari-2026-1/19877",
+    "status": "closed",
+    "checkedAt": "2026-12-03T23:46:54Z",
+    "reason": "10 Kasım tarihli 2026-1 duyurusu, önceki başvurularda yedi unvan için asıl ve yedek listeleri açıklıyor.",
+    "evidence": "https://batman.edu.tr/Birimler/personel/duyurular/sozlesmeli-personel-alim-ilani---on-degerlendirme-sonuclari-2026-1/19877",
     "lastAttempt": "Bu kontrolde güncel başvuru dönemi ve P94 şartını birlikte gösteren resmî metin doğrulanamadı."
   },
   "https://www.bayburt.bel.tr/duyurular/kuzeydogu-anadolu-kalkinma-ajansi-personel-alim-ilani": {
@@ -5218,9 +5218,9 @@
   "https://www.deu.edu.tr/duyurular/sozlesmeli-personel-alimi-ilani-4/": {
     "status": "pending",
     "reason": "Kurumun bu adresteki metnine erişilemedi. Sonraki kontrolde yeniden denenecek.",
-    "checkedAt": "2026-11-28T06:29:41Z",
+    "checkedAt": "2026-12-03T23:46:54Z",
     "evidence": "https://www.deu.edu.tr/duyurular/sozlesmeli-personel-alimi-ilani-4/",
-    "lastAttempt": "Kurumun bu adresteki metnine erişilemedi. Sonraki kontrolde yeniden denenecek."
+    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
   },
   "https://personel.deu.edu.tr/duyurular/sozlesmeli-statuden-kadroya-gecis-hakkinda-duyuru/": {
     "status": "ineligible",
@@ -20096,21 +20096,24 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-2.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T23:24:43Z",
+    "checkedAt": "2026-12-03T23:46:54Z",
     "reason": "Bu ekin metnine doğrudan erişilemedi.",
-    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-2.pdf"
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-2.pdf",
+    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-3.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T23:24:43Z",
+    "checkedAt": "2026-12-03T23:46:54Z",
     "reason": "Bu ekin metnine doğrudan erişilemedi.",
-    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-3.pdf"
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-3.pdf",
+    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-5.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T23:24:43Z",
+    "checkedAt": "2026-12-03T23:46:54Z",
     "reason": "Bu ekin metnine doğrudan erişilemedi.",
-    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-5.pdf"
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-5.pdf",
+    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-7.pdf": {
     "status": "ineligible",
@@ -20120,15 +20123,17 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-9.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T23:24:43Z",
+    "checkedAt": "2026-12-03T23:46:54Z",
     "reason": "Bu ekin metnine doğrudan erişilemedi.",
-    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-9.pdf"
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-9.pdf",
+    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-12.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T23:24:43Z",
+    "checkedAt": "2026-12-03T23:46:54Z",
     "reason": "Bu ekin metnine doğrudan erişilemedi.",
-    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-12.pdf"
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-12.pdf",
+    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-13.pdf": {
     "status": "ineligible",
@@ -20144,9 +20149,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-16.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T23:24:43Z",
+    "checkedAt": "2026-12-03T23:46:54Z",
     "reason": "Bu ekin metnine doğrudan erişilemedi.",
-    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-16.pdf"
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-16.pdf",
+    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-17.pdf": {
     "status": "ineligible",
@@ -20162,15 +20168,17 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-19.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T23:24:43Z",
+    "checkedAt": "2026-12-03T23:46:54Z",
     "reason": "Bu ekin metnine doğrudan erişilemedi.",
-    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-19.pdf"
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-19.pdf",
+    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-20.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T23:24:43Z",
+    "checkedAt": "2026-12-03T23:46:54Z",
     "reason": "Bu ekin metnine doğrudan erişilemedi.",
-    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-20.pdf"
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-20.pdf",
+    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
   },
   "https://igdir.adalet.gov.tr/amp/sozlesmeli-teknisyen-ziraat-sozlu-mulakat-sinavina-iliskin-duyuru": {
     "status": "closed",
@@ -20228,15 +20236,17 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4.htm": {
     "status": "pending",
-    "checkedAt": "2026-12-03T23:24:43Z",
+    "checkedAt": "2026-12-03T23:46:54Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4.htm",
-    "reason": "Tam dizin veya toplu sayı okunamadı. 16 numaralı personel alım eki ayrıca doğrulandı."
+    "reason": "Tam dizin veya toplu sayı okunamadı. 16 numaralı personel alım eki ayrıca doğrulandı.",
+    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T23:24:43Z",
+    "checkedAt": "2026-12-03T23:46:54Z",
     "evidence": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204.pdf",
-    "reason": "Tam dizin veya toplu sayı okunamadı. 16 numaralı personel alım eki ayrıca doğrulandı."
+    "reason": "Tam dizin veya toplu sayı okunamadı. 16 numaralı personel alım eki ayrıca doğrulandı.",
+    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
   },
   "https://www.dap.gov.tr/duyuru/dicle-kalkinma-ajansi-personel-alim-ilani-4027/": {
     "checkedAt": "2026-12-03T22:03:13Z",
@@ -20291,5 +20301,17 @@
     "checkedAt": "2026-12-03T23:24:43Z",
     "reason": "4–13 Aralık başvuru tarihleri, özel şartlar ve merkez/taşra dağılım tabloları okundu. 2026 P94 en az 50 isteyen 18 merkez ve 186 taşra kontenjanı akışta. Orman muhafaza memuru ön lisans gerektiriyor.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-16.pdf"
+  },
+  "https://www.19mayis.bel.tr/duyuru/19-mayis-belediyesi-gecici-isci-alim-ilani": {
+    "status": "ineligible",
+    "reason": "Samsun 19 Mayıs Belediyesinin 7 Aralık’a kadar başvuru alan beş geçici işçi kadrosunda P94 şartı yok. Belediye başvuru sayısına göre noter kurası veya mülakat uyguluyor.",
+    "evidence": "https://www.19mayis.bel.tr/duyuru/19-mayis-belediyesi-gecici-isci-alim-ilani",
+    "checkedAt": "2026-12-03T23:46:54Z"
+  },
+  "https://akademi.meb.gov.tr/www/milli-egitim-akademisi-sozlesmeli-egitim-personeli-alim-kilavuzu/icerik/269": {
+    "status": "ineligible",
+    "reason": "450 eğitim personeli için öğretim üyeliği, Bakanlıkta doktora veya üstü akademik unvan, uzman öğretmenlik veya başöğretmenlik şartlarından biri aranıyor.",
+    "evidence": "https://www.meb.gov.tr/milli-egitim-akademisine-sozlesmeli-egitim-personeli-alimi-icin-kilavuz-yayimlandi/haber/42719/tr",
+    "checkedAt": "2026-12-03T23:46:54Z"
   }
 }
