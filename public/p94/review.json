@@ -10081,8 +10081,8 @@
   },
   "https://pdb.tibu.edu.tr/sozlesmeli-personel-alim-ilani-2026-03/": {
     "status": "closed",
-    "checkedAt": "2026-12-03T07:14:10Z",
-    "reason": "Elektronik başvurular 12 Ekim 2026 saat 13.00’te kapandı.",
+    "checkedAt": "2026-12-03T12:18:50Z",
+    "reason": "2026-03 ilanında elektronik başvuru 12 Ekim 2026 saat 13.00’te sona erdi.",
     "evidence": "https://pdb.tibu.edu.tr/sozlesmeli-personel-alim-ilani-2026-03/"
   },
   "https://www.ogm.gov.tr/trabzonobm/duyurular/trabzon-orman-bolge-mudurlugu-gecici-isci-alim-ilani": {
@@ -14072,10 +14072,10 @@
   },
   "https://www.uskudar.bel.tr/tr/main/announcement/istanbul-ili-uskudar-belediye-baskanligina-il/1298": {
     "status": "cancelled",
-    "reason": "Üsküdar Belediyesi 14 Ağustos tarihli memur ve zabıta memuru alımını 15 Eylül duyurusuyla iptal etmiş.",
-    "checkedAt": "2026-11-21T17:10:15Z",
+    "reason": "Üsküdar Belediyesi 14 Ağustos 2026 tarihli memur ve zabıta memuru alımını 15 Eylül 2026 tarihli duyuruyla iptal etti.",
+    "checkedAt": "2026-12-03T12:18:50Z",
     "evidence": "https://www.uskudar.bel.tr/tr/main/announcement/istanbul-ili-uskudar-belediye-baskanligina-il/1298",
-    "lastAttempt": "Resmî sayfa incelendi."
+    "lastAttempt": "Üsküdar Belediyesi 14 Ağustos 2026 tarihli memur ve zabıta memuru alımını 15 Eylül 2026 tarihli duyuruyla iptal etti."
   },
   "https://www.uzundere.bel.tr/duyuru/2026-sozlesmeli-muhendis-alimi-mulakata-girmeyi-hak-kazananlar-listesi-aciklandi-70": {
     "status": "pending",
@@ -18587,9 +18587,9 @@
   },
   "https://www.ktu.edu.tr/personel/duyuru/04092026-tarihli-alim-ilani-neticesinde-goreve-baslatilacak-4-b-sozlesmeli-personel-duyurusu": {
     "status": "closed",
-    "reason": "Eylül alımında yerleşen adaylara 7 Aralık göreve başlama tarihi bildiriliyor.",
-    "checkedAt": "2026-11-27T07:47:51Z",
-    "lastAttempt": "Eylül alımında yerleşen adaylara 7 Aralık göreve başlama tarihi bildiriliyor.",
+    "reason": "7 Aralık, 4 Eylül tarihli alımla yerleşen adayların göreve başlama günüdür.",
+    "checkedAt": "2026-12-03T12:18:50Z",
+    "lastAttempt": "7 Aralık, 4 Eylül tarihli alımla yerleşen adayların göreve başlama günüdür.",
     "evidence": "https://www.ktu.edu.tr/personel/duyuru/04092026-tarihli-alim-ilani-neticesinde-goreve-baslatilacak-4-b-sozlesmeli-personel-duyurusu"
   },
   "https://www.ktu.edu.tr/personel/duyuru/04092026-tarihli-4-b-sozlesmeli-personel-alim-ilanina-iliskin-yedek-adaylara-duyuru-H8": {
@@ -19827,10 +19827,10 @@
   },
   "https://www.bursa.bel.tr/duyuru/bursa-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-90-adet-zabita-memuru-alim-ilani": {
     "status": "ineligible",
-    "reason": "90 zabıta memuru kadrosu için ön lisans veya lisans gerekiyor.",
-    "checkedAt": "2026-12-02T07:23:00Z",
+    "reason": "90 zabıta kadrosunun 45’i ön lisans P93, 45’i lisans P3 istiyor. Her iki grubun tabanı 70.",
+    "checkedAt": "2026-12-03T12:18:50Z",
     "evidence": "https://www.bursa.bel.tr/duyuru/bursa-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-90-adet-zabita-memuru-alim-ilani",
-    "lastAttempt": "90 zabıta memuru kadrosu için ön lisans veya lisans gerekiyor."
+    "lastAttempt": "90 zabıta kadrosunun 45’i ön lisans P93, 45’i lisans P3 istiyor. Her iki grubun tabanı 70."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261129-4-8.pdf": {
     "status": "ineligible",
@@ -20076,20 +20076,20 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-2.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T09:44:31Z",
-    "reason": "3 Aralık çeşitli ilanlar dizinindeki bu PDF doğrudan ve sayfa bağlantısıyla denendi. Ek metni okunamadı.",
+    "checkedAt": "2026-12-03T12:18:50Z",
+    "reason": "3 Aralık çeşitli ilanlar ekinin PDF metnine bu kontrolde erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-2.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-3.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T09:44:31Z",
-    "reason": "3 Aralık çeşitli ilanlar dizinindeki bu PDF doğrudan ve sayfa bağlantısıyla denendi. Ek metni okunamadı.",
+    "checkedAt": "2026-12-03T12:18:50Z",
+    "reason": "3 Aralık çeşitli ilanlar ekinin PDF metnine bu kontrolde erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-3.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-5.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T09:44:31Z",
-    "reason": "3 Aralık çeşitli ilanlar dizinindeki bu PDF doğrudan ve sayfa bağlantısıyla denendi. Ek metni okunamadı.",
+    "checkedAt": "2026-12-03T12:18:50Z",
+    "reason": "3 Aralık çeşitli ilanlar ekinin PDF metnine bu kontrolde erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-5.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-7.pdf": {
@@ -20100,14 +20100,14 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-9.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T09:44:31Z",
-    "reason": "3 Aralık çeşitli ilanlar dizinindeki bu PDF doğrudan ve sayfa bağlantısıyla denendi. Ek metni okunamadı.",
+    "checkedAt": "2026-12-03T12:18:50Z",
+    "reason": "3 Aralık çeşitli ilanlar ekinin PDF metnine bu kontrolde erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-9.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-12.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T09:44:31Z",
-    "reason": "3 Aralık çeşitli ilanlar dizinindeki bu PDF doğrudan ve sayfa bağlantısıyla denendi. Ek metni okunamadı.",
+    "checkedAt": "2026-12-03T12:18:50Z",
+    "reason": "3 Aralık çeşitli ilanlar ekinin PDF metnine bu kontrolde erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-12.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-13.pdf": {
@@ -20124,8 +20124,8 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-16.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T09:44:31Z",
-    "reason": "3 Aralık çeşitli ilanlar dizinindeki bu PDF doğrudan ve sayfa bağlantısıyla denendi. Ek metni okunamadı.",
+    "checkedAt": "2026-12-03T12:18:50Z",
+    "reason": "3 Aralık çeşitli ilanlar ekinin PDF metnine bu kontrolde erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-16.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-17.pdf": {
@@ -20142,14 +20142,14 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-19.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T09:44:31Z",
-    "reason": "3 Aralık çeşitli ilanlar dizinindeki bu PDF doğrudan ve sayfa bağlantısıyla denendi. Ek metni okunamadı.",
+    "checkedAt": "2026-12-03T12:18:50Z",
+    "reason": "3 Aralık çeşitli ilanlar ekinin PDF metnine bu kontrolde erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-19.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-20.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T09:44:31Z",
-    "reason": "3 Aralık çeşitli ilanlar dizinindeki bu PDF doğrudan ve sayfa bağlantısıyla denendi. Ek metni okunamadı.",
+    "checkedAt": "2026-12-03T12:18:50Z",
+    "reason": "3 Aralık çeşitli ilanlar ekinin PDF metnine bu kontrolde erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-20.pdf"
   },
   "https://igdir.adalet.gov.tr/amp/sozlesmeli-teknisyen-ziraat-sozlu-mulakat-sinavina-iliskin-duyuru": {
@@ -20157,5 +20157,17 @@
     "checkedAt": "2026-12-03T09:44:31Z",
     "reason": "Haziranda açılan ziraat teknisyeni alımının sözlü sınavı sonuçlanmış. 7 Aralık son tarihi kazanan adayların evrak teslimi için.",
     "evidence": "https://igdir.adalet.gov.tr/amp/sozlesmeli-teknisyen-ziraat-sozlu-mulakat-sinavina-iliskin-duyuru"
+  },
+  "https://yazilim.cumhuriyet.edu.tr/personel/duyuru/37347-sozlesmeli-personel-alim-ilani": {
+    "status": "closed",
+    "reason": "Resmî ilanda P94 kabul eden destek personeli pozisyonlarının son başvurusu 11 Eylül 2026.",
+    "evidence": "https://yazilim.cumhuriyet.edu.tr/personel/duyuru/37347-sozlesmeli-personel-alim-ilani",
+    "checkedAt": "2026-12-03T12:18:50Z"
+  },
+  "https://bahsili.bel.tr/Yuklemeler/Dosyalar/5V06JOPbasvuru_rehberi.pdf": {
+    "status": "closed",
+    "reason": "Kimya teknisyeni için P94 alt sınırı 55. Başvuru dönemi 29 Eylül–2 Ekim 2026 idi.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/08/20260828-4-11.pdf",
+    "checkedAt": "2026-12-03T12:18:50Z"
   }
 }
