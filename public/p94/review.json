@@ -125,8 +125,8 @@
     "status": "pending",
     "reason": "Ayrıntı alanları boş ve belediye metniyle şartlar doğrulanamadı.",
     "evidence": "https://kariyerkapisi.gov.tr/IlanDetay?i=9ff8772a-9434-42fb-84ad-f8080f79640d",
-    "checkedAt": "2026-12-03T00:07:40Z",
-    "lastAttempt": "Bu kontrolde ilgili kurum adresinden açık P94 kadrosu ve başvuru şartları birlikte doğrulanamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "lastAttempt": "Bu kontrolde başvuruya açık bir P94 kadrosu, koşulları ve tarihleri birlikte doğrulanamadı."
   },
   "https://kariyerkapisi.gov.tr/IlanDetay?i=35749108-46fb-4b62-bc89-3700f1525802": {
     "status": "ineligible",
@@ -6715,9 +6715,9 @@
   "https://yerelyonetimler.csb.gov.tr/tokat-ili-tanoba-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-478728": {
     "status": "pending",
     "reason": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek.",
-    "checkedAt": "2026-12-03T00:07:40Z",
+    "checkedAt": "2026-12-03T01:27:34Z",
     "evidence": "https://yerelyonetimler.csb.gov.tr/tokat-ili-tanoba-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-478728",
-    "lastAttempt": "Bu kontrolde ilgili kurum adresinden açık P94 kadrosu ve başvuru şartları birlikte doğrulanamadı."
+    "lastAttempt": "Bu kontrolde başvuruya açık bir P94 kadrosu, koşulları ve tarihleri birlikte doğrulanamadı."
   },
   "https://yerelyonetimler.csb.gov.tr/mugla-ili-ula-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alimi-ilani-duyuru-478727": {
     "status": "ineligible",
@@ -17871,16 +17871,16 @@
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://www.seydiler.bel.tr/personel-alim-ilani/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "status": "ineligible",
+    "reason": "Seydiler OSB için yayımlanan ilan mühendis alımına ait. Başvurular 22 Ekim 2024’te sona erdi.",
+    "evidence": "https://www.seydiler.bel.tr/personel-alim-ilani/"
   },
   "https://silopi.bel.tr/ilk-defa-atanmak-uzere-memur-alimi-sozlu-sinav-sonuclari/": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "lastAttempt": "Bu kontrolde başvuruya açık bir P94 kadrosu, koşulları ve tarihleri birlikte doğrulanamadı."
   },
   "https://silopi.bel.tr/silopi-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alimi-ilani-basvuru-degerlendirme-sonuclari/": {
     "status": "closed",
@@ -17972,20 +17972,20 @@
   "https://www.suruc.bel.tr/duyuru/tema/genel/uploads/duyurular/dosyalar/BELEDİYE-ZABITA-PERSONELİ-GOREVDE-YUKSELME-SINAV-KONULARI.docx": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "lastAttempt": "Bu kontrolde başvuruya açık bir P94 kadrosu, koşulları ve tarihleri birlikte doğrulanamadı."
   },
   "https://www.suruc.bel.tr/duyuru/tema/genel/uploads/duyurular/dosyalar/BELEDİYE-VE-BAĞLI-KURULUŞLARI-İLE-MAHALLİ-İDARE-BİRLİKLERİ-PERSONELİ-ZABITA-VE-İTFAİYE-PERSONELİ-HARİC.docx": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "lastAttempt": "Bu kontrolde başvuruya açık bir P94 kadrosu, koşulları ve tarihleri birlikte doğrulanamadı."
   },
   "https://taskent.bel.tr/haberler.php?seo=memur-alim-ilan-iptali": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-27T05:23:38Z",
-    "lastAttempt": "İptalin hangi kadroya ait olduğu belirlenemedi."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "lastAttempt": "Bu kontrolde başvuruya açık bir P94 kadrosu, koşulları ve tarihleri birlikte doğrulanamadı."
   },
   "https://www.tavas.bel.tr/birim/zabita-mudurlugu": {
     "status": "ineligible",
@@ -18001,10 +18001,10 @@
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://www.tefenni.bel.tr/tefenni-belediyesi-surekli-isci-alim-sinavina-katilacak-adaylarin-ilani-2026_11_20/496/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-27T03:31:13Z",
-    "lastAttempt": "Belge tekrar açıldı. Alım ve P94 şartları doğrulanamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "status": "ineligible",
+    "reason": "20 Kasım duyurusu sürekli işçi alım sınavına katılacak adayları bildiriyor.",
+    "evidence": "https://www.tefenni.bel.tr/tefenni-belediyesi-surekli-isci-alim-sinavina-katilacak-adaylarin-ilani-2026_11_20/496/"
   },
   "https://www.tekkekoy.bel.tr/birim/9/zabita-mudurlugu": {
     "status": "pending",
@@ -18013,10 +18013,10 @@
     "lastAttempt": "Resmî sayfanın içeriğine erişilemedi."
   },
   "https://www.tekkekoy.bel.tr/haber/289/ilk-defa-atanmak-uzere-memur-alimi-ilaninin-iptali": {
-    "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-27T05:23:38Z",
-    "lastAttempt": "Resmî sayfa veya ek bu kontrolde okunamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "status": "cancelled",
+    "reason": "Samsun Tekkeköy Belediyesi bilgisayar işletmeni alımını 27 Ağustos 2026 tarihli duyuruyla iptal etti.",
+    "evidence": "https://tekkekoy.bel.tr/haber/289/ilk-defa-atanmak-uzere-memur-alimi-ilaninin-iptali"
   },
   "https://www.tercan.bel.tr/haberler/denetleme": {
     "status": "pending",
@@ -18055,76 +18055,76 @@
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://www.trabzon.bel.tr/Web/Icerik/turkuaz-a-s-itfaiye-diger-personel-alim-sonuclari-aciklandi-": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "status": "ineligible",
+    "reason": "Turkuaz A.Ş. itfaiye personeli alım sonuçları açıklandı.",
+    "evidence": "https://www.trabzon.bel.tr/Web/Icerik/turkuaz-a-s-itfaiye-diger-personel-alim-sonuclari-aciklandi-"
   },
   "https://www.trabzon.bel.tr/Web/Icerik/turkuaz-a-s-itfaiye-diger-personeli-alimi-sozlu-sinav-ve-aday-degerlendirme-tarihleri-aciklandi-": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "status": "ineligible",
+    "reason": "Duyuru, başvurusu alınmış kişilerin sözlü sınav ve değerlendirme tarihleriyle ilgili.",
+    "evidence": "https://www.trabzon.bel.tr/Web/Icerik/turkuaz-a-s-itfaiye-diger-personeli-alimi-sozlu-sinav-ve-aday-degerlendirme-tarihleri-aciklandi-"
   },
   "https://www.trabzon.bel.tr/Web/Icerik/turkuaz-a-s-itfaiye-diger-personeli-alimi-basvuru-sonucu": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "status": "ineligible",
+    "reason": "Turkuaz A.Ş. itfaiye personeli alımında başvuru sonucu duyurusu.",
+    "evidence": "https://www.trabzon.bel.tr/Web/Icerik/turkuaz-a-s-itfaiye-diger-personeli-alimi-basvuru-sonucu"
   },
   "https://www.trabzon.bel.tr/Web/Icerik/trabzon-ulasim-a-s-personel-alimi-basvuru-sorgulama": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "status": "ineligible",
+    "reason": "Trabzon Ulaşım A.Ş. için başvuru sonucu sorgulama sayfası.",
+    "evidence": "https://www.trabzon.bel.tr/Web/Icerik/trabzon-ulasim-a-s-personel-alimi-basvuru-sorgulama"
   },
   "https://www.trabzon.bel.tr/Web/Icerik/itfaiye-personel-alimi-basvurularimiz-basladi-": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "lastAttempt": "Bu kontrolde başvuruya açık bir P94 kadrosu, koşulları ve tarihleri birlikte doğrulanamadı."
   },
   "https://www.trabzon.bel.tr/Web/Icerik/trabzon-buyuksehir-belediyesi-trabzon-ulasim-a-s-personel-alim-ilani": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "lastAttempt": "Bu kontrolde başvuruya açık bir P94 kadrosu, koşulları ve tarihleri birlikte doğrulanamadı."
   },
   "https://tunceliovacik.bel.tr/zabita-kabahatler-talimatnamesi/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "status": "ineligible",
+    "reason": "Belediyenin zabıta kabahatler talimatnamesi.",
+    "evidence": "https://tunceliovacik.bel.tr/zabita-kabahatler-talimatnamesi/"
   },
   "https://tunceliovacik.bel.tr/personel-alimi-sonuclari/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "status": "ineligible",
+    "reason": "İnşaat mühendisi ve harita mühendisi/teknikeri alımındaki mülakat sonuçlarını bildiriyor.",
+    "evidence": "https://tunceliovacik.bel.tr/personel-alimi-sonuclari/"
   },
   "https://tunceliovacik.bel.tr/personel-alim-duyurulari/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "lastAttempt": "Bu kontrolde başvuruya açık bir P94 kadrosu, koşulları ve tarihleri birlikte doğrulanamadı."
   },
   "https://turkeli.bel.tr/?p=4705": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "status": "cancelled",
+    "reason": "Türkeli Belediyesi, 475841 numaralı mühendis alımını 5 Ağustos 2026 tarihinde iptal etti.",
+    "evidence": "https://turkeli.bel.tr/?p=4705"
   },
   "https://turkeli.bel.tr/?p=4696": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "status": "ineligible",
+    "reason": "7 Temmuz 2026 tarihli geçici işçi sözlü sınav sonuçları.",
+    "evidence": "https://turkeli.bel.tr/?p=4696"
   },
   "https://turkeli.bel.tr/?p=4690": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "status": "ineligible",
+    "reason": "Başvurusu kabul edilen mevsimlik işçi adaylarının sözlü sınavına ilişkin 30 Haziran 2026 duyurusu.",
+    "evidence": "https://turkeli.bel.tr/?p=4690"
   },
   "http://turkeli.bel.tr/wp-content/uploads/2022/10/zabıta-teknik-şartname.docx": {
     "status": "pending",
@@ -18135,14 +18135,14 @@
   "https://turkeli.bel.tr/?p=4684": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "lastAttempt": "Bu kontrolde başvuruya açık bir P94 kadrosu, koşulları ve tarihleri birlikte doğrulanamadı."
   },
   "http://turkeli.bel.tr/wp-content/uploads/2026/06/Sinop-İli-Türkeli-Belediye-Başkanlığına-İlk-Defa-Atanmak-Üzere-Memur-Alım-İlanı.docx": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "lastAttempt": "Bu kontrolde başvuruya açık bir P94 kadrosu, koşulları ve tarihleri birlikte doğrulanamadı."
   },
   "https://www.tuzluca.bel.tr/birim/zabita-amirligi": {
     "status": "ineligible",
@@ -18158,10 +18158,10 @@
     "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
   },
   "https://www.uluborlu.bel.tr/duyuru/iskur-iup-personel-alim-ilani": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "status": "ineligible",
+    "reason": "4 Mayıs 2026 tarihli İŞKUR İşgücü Uyum Programı çağrısı.",
+    "evidence": "https://www.uluborlu.bel.tr/duyuru/iskur-iup-personel-alim-ilani"
   },
   "https://www.uluborlu.bel.tr/birim/zabita-amirligi": {
     "status": "pending",
@@ -18176,10 +18176,10 @@
     "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
   },
   "https://www.uluborlu.bel.tr/duyuru/duyuru/iskur-iup-personel-alim-ilani": {
-    "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "status": "ineligible",
+    "reason": "4 Mayıs 2026 tarihli İŞKUR İşgücü Uyum Programı çağrısının ikinci adresi.",
+    "evidence": "https://www.uluborlu.bel.tr/duyuru/iskur-iup-personel-alim-ilani"
   },
   "https://www.uluborlu.bel.tr/duyuru/birim/zabita-amirligi": {
     "status": "pending",
@@ -18217,8 +18217,8 @@
   "https://www.usak.bel.tr/duyuru/belediyemiz-sosyal-tesisler-part-time-personel-alimi-sozlu-mulakat-sonuclari-09-06-2026": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "lastAttempt": "Bu kontrolde başvuruya açık bir P94 kadrosu, koşulları ve tarihleri birlikte doğrulanamadı."
   },
   "https://vize.bel.tr/duyurular/sahiplendirme-ilani": {
     "status": "pending",
@@ -18229,8 +18229,8 @@
   "https://vize.bel.tr/duyurular/kurum-disi-kamu-isci-alimi-ilan-formu-2": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "lastAttempt": "Bu kontrolde başvuruya açık bir P94 kadrosu, koşulları ve tarihleri birlikte doğrulanamadı."
   },
   "https://vize.bel.tr/duyurular/kurum-disi-kamu-isci-alimi-ilan-formu": {
     "status": "pending",
@@ -19884,15 +19884,15 @@
     "status": "pending",
     "reason": "2 Aralık tarihli 11 sürekli işçi alımında lise mezuniyetini kabul eden kadrolar var. Tabloda P94 şartı belirtilmiyor. İŞKUR talep kaydında seçim yöntemi ve son tarih araştırılacak.",
     "evidence": "https://www.esk.gov.tr/upload/Node/17484/files/SUREKLI_ISCI_ALIMI_NITELIK_NICELIK_TABLOSU.pdf",
-    "checkedAt": "2026-12-03T00:07:40Z",
-    "lastAttempt": "Bu kontrolde ilgili kurum adresinden açık P94 kadrosu ve başvuru şartları birlikte doğrulanamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "lastAttempt": "Bu kontrolde başvuruya açık bir P94 kadrosu, koşulları ve tarihleri birlikte doğrulanamadı."
   },
   "https://www.esk.gov.tr/tr/17485/Yeni-4857-Sayili-Kanuna-T-bi-Surekli-Isci-Statusunde-Engelli-Eski-Hukumlu-ve-Terorle-Mucadelede-Malul-Sayilmayacak-Sekilde-Yaralanan-Niteliklerini-Haiz-Personel-Alimi-Hakkinda-Duyuru": {
     "status": "pending",
     "reason": "Özel statülü işçi kadrolarının ek tablosu okundu. İŞKUR talebinde P94 ile başvuru ve son tarih doğrulanamadı.",
     "evidence": "https://www.esk.gov.tr/upload/Node/17485/files/SUREKLI_ISCI_STATUSUNDE_ENGELLI_ESKI_HUKUMLU_VE_TERORLE_MUCADELEDE_MALUL_SAYILMAYACAK_SEKILDE_YARALANAN_PERSONEL_ALIMI_NITELIK_NICELIK_TABLOSU.pdf",
-    "checkedAt": "2026-12-03T00:07:40Z",
-    "lastAttempt": "Bu kontrolde ilgili kurum adresinden açık P94 kadrosu ve başvuru şartları birlikte doğrulanamadı."
+    "checkedAt": "2026-12-03T01:27:34Z",
+    "lastAttempt": "Bu kontrolde başvuruya açık bir P94 kadrosu, koşulları ve tarihleri birlikte doğrulanamadı."
   },
   "https://omerhalisdemir.edu.tr/personel/personel/duyuru/97027": {
     "status": "closed",
