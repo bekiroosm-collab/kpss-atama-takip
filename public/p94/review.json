@@ -16340,10 +16340,11 @@
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://www.dortdivan.bel.tr/haberler/dortdivan-sosyal-yardimlasma-ve-dayanisma-vakfi-kurum-disi-kamu-isci-alimi-ilani": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "closed",
+    "reason": "Dörtdivan SYDV başvuruları 7 Ekim 2026’da kapandı. İlan 2024 veya 2025 KPSS P3 türünde en az 60 puan istiyor.",
+    "checkedAt": "2026-12-03T10:52:22Z",
+    "lastAttempt": "Dörtdivan SYDV başvuruları 7 Ekim 2026’da kapandı. İlan 2024 veya 2025 KPSS P3 türünde en az 60 puan istiyor.",
+    "evidence": "https://www.dortdivan.bel.tr/arsiv/userfiles/ilan-kaymakamlk.pdf"
   },
   "https://www.dortdivan.bel.tr/haberler/dortdivan-sosyal-yardimlasma-ve-dayanisma-vakfi-na-gecici-isci-alimi-ilani-hakkinda": {
     "status": "pending",
@@ -16826,9 +16827,10 @@
   },
   "https://www.hemsin.bel.tr/haber/kurum-disi-kamu-isci-alimi-ilani.html": {
     "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "reason": "Belediyenin duyurusu 30 Mayıs 2024 tarihli. Güncel başvuru süresi teyit edilemedi.",
+    "checkedAt": "2026-12-03T10:52:22Z",
+    "lastAttempt": "Belediyenin duyurusu 30 Mayıs 2024 tarihli. Güncel başvuru süresi teyit edilemedi.",
+    "evidence": "https://www.hemsin.bel.tr/haber/kurum-disi-kamu-isci-alimi-ilani.html"
   },
   "https://www.hilvan.bel.tr/guncel/duyurular/hilvan-belediye-baskanligi-2026-yili-memur-alimi-soezlue-sinava-girmeye-hak-kazanan-aday-listesi": {
     "status": "ineligible",
@@ -17184,16 +17186,18 @@
     "lastAttempt": "Sayfa belediye hizmetini veya mevcut personelin kurum içi işlemini açıklıyor."
   },
   "https://www.karacoban.bel.tr/ilan/kurum-disi-kamu-isci-alimi-ilani": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "closed",
+    "reason": "Dört işçi için son başvuru 15 Mayıs 2023’tü.",
+    "checkedAt": "2026-12-03T10:52:22Z",
+    "lastAttempt": "Dört işçi için son başvuru 15 Mayıs 2023’tü.",
+    "evidence": "https://www.karacoban.bel.tr/ilan/kurum-disi-kamu-isci-alimi-ilani"
   },
   "https://www.karacoban.bel.tr/ilan/kurum-disi-kamu-isci-alimi-ilan-formu": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "closed",
+    "reason": "Yedi işçi için son başvuru 2 Haziran 2023’tü.",
+    "checkedAt": "2026-12-03T10:52:22Z",
+    "lastAttempt": "Yedi işçi için son başvuru 2 Haziran 2023’tü.",
+    "evidence": "https://www.karacoban.bel.tr/ilan/kurum-disi-kamu-isci-alimi-ilan-formu"
   },
   "https://www.karacoban.bel.tr/birim/zabita-amirligi": {
     "status": "ineligible",
@@ -17647,15 +17651,17 @@
   },
   "https://www.refahiye.bel.tr/duyurular/kurum-disi-kamu-isci-alim-ilani-1": {
     "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "reason": "2 Şubat 2026 tarihli belediye duyurusunun taranmış eki açıldı. Güncel bir başvuru doğrulanamadı.",
+    "checkedAt": "2026-12-03T10:52:22Z",
+    "lastAttempt": "2 Şubat 2026 tarihli belediye duyurusunun taranmış eki açıldı. Güncel bir başvuru doğrulanamadı.",
+    "evidence": "https://www.refahiye.bel.tr/upload/duyurugaleri/6JiIqyIryZoxGMr.pdf"
   },
   "https://www.refahiye.bel.tr/duyurular/kurum-disi-kamu-isci-alim-ilani": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "closed",
+    "reason": "Muhasebeci ve beden işçisi ilanında başvurular 6–9 Ocak 2026 tarihleri arasında alındı.",
+    "checkedAt": "2026-12-03T10:52:22Z",
+    "lastAttempt": "Muhasebeci ve beden işçisi ilanında başvurular 6–9 Ocak 2026 tarihleri arasında alındı.",
+    "evidence": "https://www.refahiye.bel.tr/upload/duyurugaleri/LQztYU9NrcevF18.pdf"
   },
   "https://www.saimbeyli.bel.tr/tr/2025-yili-belediyemizde-iki-adet-1-dereceli-mudur-1-adet-4-dereceli-mudur-ve-8-dereceli-zabita-komiseri-kadrosu-icin-atama-yapilacaktir-486": {
     "status": "pending",
@@ -18222,9 +18228,10 @@
   },
   "https://vize.bel.tr/duyurular/kurum-disi-kamu-isci-alimi-ilan-formu": {
     "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "reason": "11 Mayıs 2026 tarihli duyurunun ekinde güncel başvuru dönemi doğrulanamadı.",
+    "checkedAt": "2026-12-03T10:52:22Z",
+    "lastAttempt": "11 Mayıs 2026 tarihli duyurunun ekinde güncel başvuru dönemi doğrulanamadı.",
+    "evidence": "https://vize.bel.tr/upload/raporlardosyalar/8e8ZVxCjdiDxETy.pdf"
   },
   "https://www.yatagan.bel.tr/HOME/INDEX/GUNCEL/DUYURU/5410": {
     "status": "pending",
@@ -18258,21 +18265,24 @@
   },
   "https://www.yuksekova.bel.tr/memur-alimi-sinav-sonuclari": {
     "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "reason": "Belediye bağlantısından ilan metni alınamadı. Yeniden kontrol edilecek.",
+    "checkedAt": "2026-12-03T10:52:22Z",
+    "lastAttempt": "Belediye bağlantısından ilan metni alınamadı. Yeniden kontrol edilecek.",
+    "evidence": "https://www.yuksekova.bel.tr/memur-alimi-sinav-sonuclari"
   },
   "https://www.yuksekova.bel.tr/memur-alim-mulakatina-katilmaya-hak-kazananlar-listesi": {
     "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "reason": "Belediye bağlantısından ilan metni alınamadı. Yeniden kontrol edilecek.",
+    "checkedAt": "2026-12-03T10:52:22Z",
+    "lastAttempt": "Belediye bağlantısından ilan metni alınamadı. Yeniden kontrol edilecek.",
+    "evidence": "https://www.yuksekova.bel.tr/memur-alim-mulakatina-katilmaya-hak-kazananlar-listesi"
   },
   "https://www.yuksekova.bel.tr/memur-alim-basvuru-dilekcesi-ve-basvuru-formu": {
     "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "reason": "Belediye bağlantısından ilan metni alınamadı. Yeniden kontrol edilecek.",
+    "checkedAt": "2026-12-03T10:52:22Z",
+    "lastAttempt": "Belediye bağlantısından ilan metni alınamadı. Yeniden kontrol edilecek.",
+    "evidence": "https://www.yuksekova.bel.tr/memur-alim-basvuru-dilekcesi-ve-basvuru-formu"
   },
   "https://www.yuksekova.bel.tr/ilk-defa-atanmak-uzere-memur-zabita-memuru-ve-itfaiye-eri-alimi-ilani": {
     "status": "closed",
@@ -20083,9 +20093,9 @@
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-5.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-7.pdf": {
-    "status": "pending",
-    "checkedAt": "2026-12-03T09:44:31Z",
-    "reason": "3 Aralık çeşitli ilanlar dizinindeki bu PDF doğrudan ve sayfa bağlantısıyla denendi. Ek metni okunamadı.",
+    "status": "ineligible",
+    "checkedAt": "2026-12-03T10:52:22Z",
+    "reason": "Adalet Bakanlığının eki, Erzurum İcra Müdürlüğünde kayıp dosya için verilen karardır.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-7.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-9.pdf": {
@@ -20119,9 +20129,9 @@
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-16.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-17.pdf": {
-    "status": "pending",
-    "checkedAt": "2026-12-03T09:44:31Z",
-    "reason": "3 Aralık çeşitli ilanlar dizinindeki bu PDF doğrudan ve sayfa bağlantısıyla denendi. Ek metni okunamadı.",
+    "status": "ineligible",
+    "checkedAt": "2026-12-03T10:52:22Z",
+    "reason": "Bandırma Onyedi Eylül Üniversitesi ekinde öğretim üyesi ve öğretim elemanı kadroları ilan edildi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-17.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-18.pdf": {
