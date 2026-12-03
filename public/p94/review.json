@@ -125,8 +125,8 @@
     "status": "pending",
     "reason": "Ayrıntı alanları boş ve belediye metniyle şartlar doğrulanamadı.",
     "evidence": "https://kariyerkapisi.gov.tr/IlanDetay?i=9ff8772a-9434-42fb-84ad-f8080f79640d",
-    "checkedAt": "2026-12-03T01:27:34Z",
-    "lastAttempt": "Bu kontrolde başvuruya açık bir P94 kadrosu, koşulları ve tarihleri birlikte doğrulanamadı."
+    "checkedAt": "2026-12-03T02:32:37Z",
+    "lastAttempt": "Açık P94 kadrosunun başvuru koşulları ve süresi doğrulanamadı."
   },
   "https://kariyerkapisi.gov.tr/IlanDetay?i=35749108-46fb-4b62-bc89-3700f1525802": {
     "status": "ineligible",
@@ -6715,9 +6715,9 @@
   "https://yerelyonetimler.csb.gov.tr/tokat-ili-tanoba-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-478728": {
     "status": "pending",
     "reason": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek.",
-    "checkedAt": "2026-12-03T01:27:34Z",
+    "checkedAt": "2026-12-03T02:32:37Z",
     "evidence": "https://yerelyonetimler.csb.gov.tr/tokat-ili-tanoba-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-478728",
-    "lastAttempt": "Bu kontrolde başvuruya açık bir P94 kadrosu, koşulları ve tarihleri birlikte doğrulanamadı."
+    "lastAttempt": "Açık P94 kadrosunun başvuru koşulları ve süresi doğrulanamadı."
   },
   "https://yerelyonetimler.csb.gov.tr/mugla-ili-ula-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alimi-ilani-duyuru-478727": {
     "status": "ineligible",
@@ -7737,11 +7737,10 @@
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://www.ktu.edu.tr/personel/duyuru/yuksekogretim-kurumlarinda-emeklilik-yas-haddini-doldurmus-ogretim-uyelerinin-sozlesmeli-olarak-calistirilmasi": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.ktu.edu.tr/personel/duyuru/yuksekogretim-kurumlarinda-emeklilik-yas-haddini-doldurmus-ogretim-uyelerinin-sozlesmeli-olarak-calistirilmasi",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Emeklilik yaş haddine ulaşmış öğretim üyelerinin sözleşmeli çalıştırılmasına ilişkin duyuru.",
+    "checkedAt": "2026-12-03T02:32:37Z",
+    "evidence": "https://www.ktu.edu.tr/personel/duyuru/yuksekogretim-kurumlarinda-emeklilik-yas-haddini-doldurmus-ogretim-uyelerinin-sozlesmeli-olarak-calistirilmasi"
   },
   "https://kmu.edu.tr/personel/duyuru/49884/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
     "status": "closed",
@@ -8239,11 +8238,10 @@
     "checkedAt": "2026-11-21T01:52:24Z"
   },
   "https://www.kmu.edu.tr/duyuru/18466/sozlesmeli-personel-(4_b)-alim-ilani-16062021/tr": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.kmu.edu.tr/duyuru/18466/sozlesmeli-personel-(4_b)-alim-ilani-16062021/tr",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "16 Haziran 2021 tarihli arşiv ilanı.",
+    "checkedAt": "2026-12-03T02:32:37Z",
+    "evidence": "https://www.kmu.edu.tr/duyuru/18466/sozlesmeli-personel-(4_b)-alim-ilani-16062021/tr"
   },
   "https://www.kmu.edu.tr/duyuru/18452/17052021-tarihli-sozlesmeli-personel-alim-ilani-degerlendirme-sonuclari/tr": {
     "status": "closed",
@@ -8263,25 +8261,22 @@
     "checkedAt": "2026-11-21T01:52:24Z"
   },
   "https://www.kmu.edu.tr/duyuru/18408/universitemiz-surekli-isci-alimi-noter-kurasi-duyurusu/tr": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.kmu.edu.tr/duyuru/18408/universitemiz-surekli-isci-alimi-noter-kurasi-duyurusu/tr",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Sürekli işçi alımına başvuranlar için noter kurası duyurusu.",
+    "checkedAt": "2026-12-03T02:32:37Z",
+    "evidence": "https://www.kmu.edu.tr/duyuru/18408/universitemiz-surekli-isci-alimi-noter-kurasi-duyurusu/tr"
   },
   "https://www.kmu.edu.tr/duyuru/18384/universitemiz-sozlesmeli-(4_b)-alimi-ilani/tr": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.kmu.edu.tr/duyuru/18384/universitemiz-sozlesmeli-(4_b)-alimi-ilani/tr",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Üniversitenin ilanında başvurular 31 Mayıs 2021 saat 17.00’de sona eriyor.",
+    "checkedAt": "2026-12-03T02:32:37Z",
+    "evidence": "https://www.kmu.edu.tr/duyuru/18384/universitemiz-sozlesmeli-(4_b)-alimi-ilani/tr"
   },
   "https://www.kmu.edu.tr/duyuru/18368/universitemiz-surekli-isci-alim-ilani-(17-mayis-2021)/tr": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.kmu.edu.tr/duyuru/18368/universitemiz-surekli-isci-alim-ilani-(17-mayis-2021)/tr",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "17 Mayıs 2021 tarihli sürekli işçi alım ilanı.",
+    "checkedAt": "2026-12-03T02:32:37Z",
+    "evidence": "https://www.kmu.edu.tr/duyuru/18368/universitemiz-surekli-isci-alim-ilani-(17-mayis-2021)/tr"
   },
   "https://www.kmu.edu.tr/duyuru/18042/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
     "status": "closed",
@@ -8294,11 +8289,10 @@
     "checkedAt": "2026-11-21T01:52:24Z"
   },
   "https://www.kmu.edu.tr/duyuru/17977/universitemiz-birimlerine-14122020-tarihli-sozlesmeli-personel-alim-ilani/tr": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.kmu.edu.tr/duyuru/17977/universitemiz-birimlerine-14122020-tarihli-sozlesmeli-personel-alim-ilani/tr",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "14 Aralık 2020 tarihli sözleşmeli personel alımı.",
+    "checkedAt": "2026-12-03T02:32:37Z",
+    "evidence": "https://www.kmu.edu.tr/duyuru/17977/universitemiz-birimlerine-14122020-tarihli-sozlesmeli-personel-alim-ilani/tr"
   },
   "https://www.kmu.edu.tr/duyuru/17682/20202021-egitimogretim-yili-guz-yariyili-lisansustu-programlara-giris-sinavi-hakkinda/tr": {
     "status": "pending",
@@ -8325,18 +8319,16 @@
     "checkedAt": "2026-11-21T01:52:24Z"
   },
   "https://www.kmu.edu.tr/duyuru/17599/universitemiz-surekli-isci-alimi-noter-kurasi-duyurusu/tr": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.kmu.edu.tr/duyuru/17599/universitemiz-surekli-isci-alimi-noter-kurasi-duyurusu/tr",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Başvuran adaylara yönelik noter kurası duyurusu.",
+    "checkedAt": "2026-12-03T02:32:37Z",
+    "evidence": "https://www.kmu.edu.tr/duyuru/17599/universitemiz-surekli-isci-alimi-noter-kurasi-duyurusu/tr"
   },
   "https://www.kmu.edu.tr/duyuru/17585/universitemiz-surekli-isci-alim-ilani-(27-temmuz-2020)/tr": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.kmu.edu.tr/duyuru/17585/universitemiz-surekli-isci-alim-ilani-(27-temmuz-2020)/tr",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "27 Temmuz 2020 tarihli sürekli işçi ilanı.",
+    "checkedAt": "2026-12-03T02:32:37Z",
+    "evidence": "https://www.kmu.edu.tr/duyuru/17585/universitemiz-surekli-isci-alim-ilani-(27-temmuz-2020)/tr"
   },
   "https://www.kmu.edu.tr/duyuru/17002/universitemiz-surekli-isci-alimi-noter-kurasi-cekilis-sonuclari-ve-sozlu-sinav-duyurusu/tr": {
     "status": "closed",
@@ -8344,25 +8336,22 @@
     "checkedAt": "2026-11-21T01:52:24Z"
   },
   "https://www.kmu.edu.tr/duyuru/16998/universitemiz-surekli-isci-alimi-noter-kurasi-duyurusu/tr": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.kmu.edu.tr/duyuru/16998/universitemiz-surekli-isci-alimi-noter-kurasi-duyurusu/tr",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Başvuran adaylara yönelik noter kurası duyurusu.",
+    "checkedAt": "2026-12-03T02:32:37Z",
+    "evidence": "https://www.kmu.edu.tr/duyuru/16998/universitemiz-surekli-isci-alimi-noter-kurasi-duyurusu/tr"
   },
   "https://www.kmu.edu.tr/duyuru/16954/universitemiz-surekli-isci-alim-ilani/tr": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.kmu.edu.tr/duyuru/16954/universitemiz-surekli-isci-alim-ilani/tr",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "İŞKUR başvuruları 23–27 Aralık 2019 tarihleri arasında alınmış.",
+    "checkedAt": "2026-12-03T02:32:37Z",
+    "evidence": "https://www.kmu.edu.tr/duyuru/16954/universitemiz-surekli-isci-alim-ilani/tr"
   },
   "https://www.kmu.edu.tr/duyuru/15753/universitemize-typ-kapsaminda-50-isci-alimi-noter-cekilisi-21_12_2018-tarihinde-yapilacaktir/tr": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://www.kmu.edu.tr/duyuru/15753/universitemize-typ-kapsaminda-50-isci-alimi-noter-cekilisi-21_12_2018-tarihinde-yapilacaktir/tr",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "21 Aralık 2018 tarihli TYP noter çekilişi.",
+    "checkedAt": "2026-12-03T02:32:37Z",
+    "evidence": "https://www.kmu.edu.tr/duyuru/15753/universitemize-typ-kapsaminda-50-isci-alimi-noter-cekilisi-21_12_2018-tarihinde-yapilacaktir/tr"
   },
   "http://sem.kmu.edu.tr/duyuru.aspx?ayrinti=343": {
     "status": "pending",
@@ -8428,9 +8417,9 @@
   "https://www.kastamonu.bel.tr/isci-alimi-aday-degerlendirme-sonuclari/": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-03T02:32:37Z",
     "evidence": "https://www.kastamonu.bel.tr/isci-alimi-aday-degerlendirme-sonuclari/",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "Açık P94 kadrosunun başvuru koşulları ve süresi doğrulanamadı."
   },
   "https://www.kayseri.bel.tr/zabita": {
     "status": "pending",
@@ -8496,30 +8485,28 @@
   "https://kinik.bel.tr/Announcement/Detail/65": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-03T02:32:37Z",
     "evidence": "https://kinik.bel.tr/Announcement/Detail/65",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Açık P94 kadrosunun başvuru koşulları ve süresi doğrulanamadı."
   },
   "https://kinik.bel.tr/Announcement/Detail/66": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-03T02:32:37Z",
     "evidence": "https://kinik.bel.tr/Announcement/Detail/66",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Açık P94 kadrosunun başvuru koşulları ve süresi doğrulanamadı."
   },
   "https://kku.edu.tr/Anasayfa/Duyuru/Index/40065": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://kku.edu.tr/Anasayfa/Duyuru/Index/40065",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "status": "ineligible",
+    "reason": "31 Ağustos alımının ikinci yedek aday listesi 6 Kasım’da yayımlanmış.",
+    "checkedAt": "2026-12-03T02:32:37Z",
+    "evidence": "https://kku.edu.tr/Anasayfa/Duyuru/Index/40065"
   },
   "https://personel.kku.edu.tr/Idari/Duyuru/Index/40064": {
-    "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://personel.kku.edu.tr/Idari/Duyuru/Index/40064",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "status": "ineligible",
+    "reason": "6 Kasım 2026 tarihli ikinci yedek aday listesi ve belge teslimi duyurusu.",
+    "checkedAt": "2026-12-03T02:32:37Z",
+    "evidence": "https://personel.kku.edu.tr/Idari/Duyuru/Index/40064"
   },
   "https://www.kiyiemniyeti.gov.tr/AnnouncementDetail/10773/1923-EKIM-2026-TARIHLERINDE-ILAN-EDILEN-ESKI-HUKUMLU-TMY-KONTENJANINDA-BURO-PERSONELI-(MEMUR)-UNVANINDA-PERSONEL-ALIMINA-ILISKIN-SOZLU-SINAV-SONUCU-VE-ADAYLARDAN-ISTENILEN-BELGELER": {
     "status": "closed",
@@ -8634,11 +8621,10 @@
     "lastAttempt": "Sayfa belediye hizmetini veya mevcut personelin kurum içi işlemini açıklıyor."
   },
   "https://kocasinan.bel.tr/duyuru/greyder-operatoru-alimi-uygulamali-sinav-sonucu-6460": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://kocasinan.bel.tr/duyuru/greyder-operatoru-alimi-uygulamali-sinav-sonucu-6460",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Greyder operatörü uygulamalı sınavının sonucu.",
+    "checkedAt": "2026-12-03T02:32:37Z",
+    "evidence": "https://kocasinan.bel.tr/duyuru/greyder-operatoru-alimi-uygulamali-sinav-sonucu-6460"
   },
   "https://kocasinan.bel.tr/duyuru/kurum-ici-zabita-memuru-alimi-6445": {
     "status": "ineligible",
@@ -8655,11 +8641,10 @@
     "lastAttempt": "Kocasinan Belediyesi greyder operatörü alımında başvurmuş adaylara verilen belge teslim süresi 29 Ağustos 2024’te sona erdi."
   },
   "https://kocasinan.bel.tr/duyuru/greyder-operatoru-alimi-uygulamali-sinav-sonucu-5732": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "evidence": "https://kocasinan.bel.tr/duyuru/greyder-operatoru-alimi-uygulamali-sinav-sonucu-5732",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Greyder operatörü uygulamalı sınavının sonucu.",
+    "checkedAt": "2026-12-03T02:32:37Z",
+    "evidence": "https://kocasinan.bel.tr/duyuru/greyder-operatoru-alimi-uygulamali-sinav-sonucu-5732"
   },
   "https://www.nigdekonakli.bel.tr/kurumsal/zabita-amirligi/45/": {
     "status": "pending",
@@ -19884,15 +19869,15 @@
     "status": "pending",
     "reason": "2 Aralık tarihli 11 sürekli işçi alımında lise mezuniyetini kabul eden kadrolar var. Tabloda P94 şartı belirtilmiyor. İŞKUR talep kaydında seçim yöntemi ve son tarih araştırılacak.",
     "evidence": "https://www.esk.gov.tr/upload/Node/17484/files/SUREKLI_ISCI_ALIMI_NITELIK_NICELIK_TABLOSU.pdf",
-    "checkedAt": "2026-12-03T01:27:34Z",
-    "lastAttempt": "Bu kontrolde başvuruya açık bir P94 kadrosu, koşulları ve tarihleri birlikte doğrulanamadı."
+    "checkedAt": "2026-12-03T02:32:37Z",
+    "lastAttempt": "Kurum duyurusu ve işgücü tablosu tekrar okundu. İŞKUR üzerinden P94 ile başvuru koşulu doğrulanamadı."
   },
   "https://www.esk.gov.tr/tr/17485/Yeni-4857-Sayili-Kanuna-T-bi-Surekli-Isci-Statusunde-Engelli-Eski-Hukumlu-ve-Terorle-Mucadelede-Malul-Sayilmayacak-Sekilde-Yaralanan-Niteliklerini-Haiz-Personel-Alimi-Hakkinda-Duyuru": {
     "status": "pending",
     "reason": "Özel statülü işçi kadrolarının ek tablosu okundu. İŞKUR talebinde P94 ile başvuru ve son tarih doğrulanamadı.",
     "evidence": "https://www.esk.gov.tr/upload/Node/17485/files/SUREKLI_ISCI_STATUSUNDE_ENGELLI_ESKI_HUKUMLU_VE_TERORLE_MUCADELEDE_MALUL_SAYILMAYACAK_SEKILDE_YARALANAN_PERSONEL_ALIMI_NITELIK_NICELIK_TABLOSU.pdf",
-    "checkedAt": "2026-12-03T01:27:34Z",
-    "lastAttempt": "Bu kontrolde başvuruya açık bir P94 kadrosu, koşulları ve tarihleri birlikte doğrulanamadı."
+    "checkedAt": "2026-12-03T02:32:37Z",
+    "lastAttempt": "Kurum duyurusu ve işgücü tablosu tekrar okundu. İŞKUR üzerinden P94 ile başvuru koşulu doğrulanamadı."
   },
   "https://omerhalisdemir.edu.tr/personel/personel/duyuru/97027": {
     "status": "closed",
@@ -19960,5 +19945,17 @@
     "checkedAt": "2026-12-02T22:44:22Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261108-4-6.pdf",
     "reason": "8 Kasım tarihli kadro tablosunda tek mühendis kadrosu için ilgili lisans programı, B sınıfı ehliyet ve 2026 KPSS P3 en az 75 şartı var."
+  },
+  "https://bilecik.edu.tr/personel/Icerik/19-11-2026-tarihli-ve-33435-sayili-resmi-gazete-de-yayimlanan-ogretim-uyesi-disindaki-ogretim-elemani-lani": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-03T02:32:37Z",
+    "evidence": "https://bilecik.edu.tr/personel/Icerik/19-11-2026-tarihli-ve-33435-sayili-resmi-gazete-de-yayimlanan-ogretim-uyesi-disindaki-ogretim-elemani-lani",
+    "reason": "19 Kasım ilanı öğretim üyesi dışındaki öğretim elemanı kadrolarını kapsıyor."
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-11.pdf": {
+    "status": "pending",
+    "checkedAt": "2026-12-03T02:32:37Z",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-11.pdf",
+    "reason": "Uşak Üniversitesinin akademik kadro düzeltmesi olarak bildirilen ekin resmî PDF metni açılamadı."
   }
 }
