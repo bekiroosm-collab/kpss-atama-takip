@@ -12799,37 +12799,37 @@
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://personel.trabzon.edu.tr/Duyuru/12423": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "closed",
+    "reason": "Trabzon Üniversitesi Personel Daire Başkanlığı bu duyuruda önceki sözleşmeli personel alımında sırası gelen yedek adayları çağırıyor.",
+    "checkedAt": "2026-12-03T21:08:47Z",
     "evidence": "https://personel.trabzon.edu.tr/Duyuru/12423",
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://personel.trabzon.edu.tr/Duyuru/12403": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "closed",
+    "reason": "Trabzon Üniversitesi Personel Daire Başkanlığı bu duyuruda önceki sözleşmeli personel alımında sırası gelen yedek adayları çağırıyor.",
+    "checkedAt": "2026-12-03T21:08:47Z",
     "evidence": "https://personel.trabzon.edu.tr/Duyuru/12403",
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://personel.trabzon.edu.tr/Duyuru/12386": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "closed",
+    "reason": "Trabzon Üniversitesi Personel Daire Başkanlığı bu duyuruda önceki sözleşmeli personel alımında sırası gelen yedek adayları çağırıyor.",
+    "checkedAt": "2026-12-03T21:08:47Z",
     "evidence": "https://personel.trabzon.edu.tr/Duyuru/12386",
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://personel.trabzon.edu.tr/Duyuru/12373": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "closed",
+    "reason": "Trabzon Üniversitesi Personel Daire Başkanlığı bu duyuruda önceki sözleşmeli personel alımında sırası gelen yedek adayları çağırıyor.",
+    "checkedAt": "2026-12-03T21:08:47Z",
     "evidence": "https://personel.trabzon.edu.tr/Duyuru/12373",
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://personel.trabzon.edu.tr/Duyuru/12355": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "closed",
+    "reason": "Trabzon Üniversitesi Personel Daire Başkanlığı bu duyuruda önceki sözleşmeli personel alımında sırası gelen yedek adayları çağırıyor.",
+    "checkedAt": "2026-12-03T21:08:47Z",
     "evidence": "https://personel.trabzon.edu.tr/Duyuru/12355",
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
@@ -20096,20 +20096,20 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-2.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T20:13:30Z",
-    "reason": "3 Aralık çeşitli ilanlar eki ve aynı günün toplu sayısı yeniden denenirken PDF metnine erişilemedi.",
+    "checkedAt": "2026-12-03T21:08:47Z",
+    "reason": "3 Aralık ekine doğrudan ve ilk sayfa bağlantısıyla erişilemedi. Dosya adına göre aramada doğrulanabilir metin bulunamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-2.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-3.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T20:13:30Z",
-    "reason": "3 Aralık çeşitli ilanlar eki ve aynı günün toplu sayısı yeniden denenirken PDF metnine erişilemedi.",
+    "checkedAt": "2026-12-03T21:08:47Z",
+    "reason": "3 Aralık ekine doğrudan ve ilk sayfa bağlantısıyla erişilemedi. Dosya adına göre aramada doğrulanabilir metin bulunamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-3.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-5.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T20:13:30Z",
-    "reason": "3 Aralık çeşitli ilanlar eki ve aynı günün toplu sayısı yeniden denenirken PDF metnine erişilemedi.",
+    "checkedAt": "2026-12-03T21:08:47Z",
+    "reason": "3 Aralık ekine doğrudan ve ilk sayfa bağlantısıyla erişilemedi. Dosya adına göre aramada doğrulanabilir metin bulunamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-5.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-7.pdf": {
@@ -20120,14 +20120,14 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-9.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T20:13:30Z",
-    "reason": "3 Aralık çeşitli ilanlar eki ve aynı günün toplu sayısı yeniden denenirken PDF metnine erişilemedi.",
+    "checkedAt": "2026-12-03T21:08:47Z",
+    "reason": "3 Aralık ekine doğrudan ve ilk sayfa bağlantısıyla erişilemedi. Dosya adına göre aramada doğrulanabilir metin bulunamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-9.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-12.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T20:13:30Z",
-    "reason": "3 Aralık çeşitli ilanlar eki ve aynı günün toplu sayısı yeniden denenirken PDF metnine erişilemedi.",
+    "checkedAt": "2026-12-03T21:08:47Z",
+    "reason": "3 Aralık ekine doğrudan ve ilk sayfa bağlantısıyla erişilemedi. Dosya adına göre aramada doğrulanabilir metin bulunamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-12.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-13.pdf": {
@@ -20144,8 +20144,8 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-16.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T20:13:30Z",
-    "reason": "3 Aralık çeşitli ilanlar eki ve aynı günün toplu sayısı yeniden denenirken PDF metnine erişilemedi.",
+    "checkedAt": "2026-12-03T21:08:47Z",
+    "reason": "3 Aralık ekine doğrudan ve ilk sayfa bağlantısıyla erişilemedi. Dosya adına göre aramada doğrulanabilir metin bulunamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-16.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-17.pdf": {
@@ -20162,14 +20162,14 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-19.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T20:13:30Z",
-    "reason": "3 Aralık çeşitli ilanlar eki ve aynı günün toplu sayısı yeniden denenirken PDF metnine erişilemedi.",
+    "checkedAt": "2026-12-03T21:08:47Z",
+    "reason": "3 Aralık ekine doğrudan ve ilk sayfa bağlantısıyla erişilemedi. Dosya adına göre aramada doğrulanabilir metin bulunamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-19.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-20.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T20:13:30Z",
-    "reason": "3 Aralık çeşitli ilanlar eki ve aynı günün toplu sayısı yeniden denenirken PDF metnine erişilemedi.",
+    "checkedAt": "2026-12-03T21:08:47Z",
+    "reason": "3 Aralık ekine doğrudan ve ilk sayfa bağlantısıyla erişilemedi. Dosya adına göre aramada doğrulanabilir metin bulunamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-20.pdf"
   },
   "https://igdir.adalet.gov.tr/amp/sozlesmeli-teknisyen-ziraat-sozlu-mulakat-sinavina-iliskin-duyuru": {
@@ -20225,5 +20225,17 @@
     "reason": "Iğdır Adliyesinde 17 Aralık, hazirandaki zabıt kâtibi alımında başarılı olan adayların evrak teslim tarihidir.",
     "evidence": "https://igdir.adalet.gov.tr/sozlesmeli-zabit-k-tipligi-sozlu-mulakat-sinavina-iliskin-duyuru",
     "checkedAt": "2026-12-03T20:13:30Z"
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4.htm": {
+    "status": "pending",
+    "checkedAt": "2026-12-03T21:08:47Z",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4.htm",
+    "reason": "4 Aralık sayısı kontrol anında okunamadı. Yayımlanan ilanları belirlemek için yeniden kontrol edilecek."
+  },
+  "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204.pdf": {
+    "status": "pending",
+    "checkedAt": "2026-12-03T21:08:47Z",
+    "evidence": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204.pdf",
+    "reason": "4 Aralık sayısı kontrol anında okunamadı. Yayımlanan ilanları belirlemek için yeniden kontrol edilecek."
   }
 }
