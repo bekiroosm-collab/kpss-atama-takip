@@ -8782,10 +8782,10 @@
   },
   "https://cdn.bartin.edu.tr/onceinsan/fa8dc0ccaa1fa07ccf0ef519114d8f0a/ilan-metni.pdf": {
     "status": "ineligible",
-    "reason": "Büro personeli için ön lisans ve 2026 KPSS P93 aranıyor.",
+    "reason": "Bartın Üniversitesi büro personeli için büro yönetimi alanında ön lisans ve 2026 KPSS P93 istiyor.",
     "evidence": "https://cdn.bartin.edu.tr/onceinsan/fa8dc0ccaa1fa07ccf0ef519114d8f0a/ilan-metni.pdf",
-    "checkedAt": "2026-11-27T01:59:08Z",
-    "lastAttempt": "Büro personeli için ön lisans ve 2026 KPSS P93 aranıyor."
+    "checkedAt": "2026-12-03T09:11:11Z",
+    "lastAttempt": "Bartın Üniversitesi büro personeli için büro yönetimi alanında ön lisans ve 2026 KPSS P93 istiyor."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ukekI6xzn7Wt%2FPqjfwGic5MgBAU0MsktsvuWR07tuica%2BDYLUrcWhueynxqG5xBeROaDbvAAAxYt40vzkPN2kdkiaqx3fHjtriCWuyQp03lLrrlV%2BwYnDYlfut3z7F1I": {
     "status": "pending",
@@ -17526,9 +17526,9 @@
   },
   "https://www.maden.bel.tr/duyurular/sozlesmeli-personel-alimi-yapilacaktir": {
     "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "reason": "Belediye duyurusunun yayın tarihi 10 Ekim 2025. Güncel başvuru dönemi doğrulanamadı.",
+    "checkedAt": "2026-12-03T09:11:11Z",
+    "lastAttempt": "Belediye duyurusunun yayın tarihi 10 Ekim 2025. Güncel başvuru dönemi doğrulanamadı."
   },
   "https://www.melikgazi.bel.tr/tr/zabita-mudurlugu": {
     "status": "ineligible",
@@ -17583,9 +17583,9 @@
   },
   "https://www.narman.bel.tr/duyuru/ilk-defa-atanmak-uzere-memur-alimi-ilani.html": {
     "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "reason": "Belediyenin sayfasındaki ilan eki Ağustos 2025 tarihli bir dosyaya yönlendiriyor. Ek açılamadığı için başvuru tarihleri teyit edilemedi.",
+    "checkedAt": "2026-12-03T09:11:11Z",
+    "lastAttempt": "Belediyenin sayfasındaki ilan eki Ağustos 2025 tarihli bir dosyaya yönlendiriyor. Ek açılamadığı için başvuru tarihleri teyit edilemedi."
   },
   "https://oltu.bel.tr/duyuru/zabita-mudurlugu-belediye-emir-ve-yasaklari-uygulama-yonetmeliginin-ilani": {
     "status": "ineligible",
@@ -18751,10 +18751,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261127-4.htm": {
     "status": "pending",
-    "reason": "27 Kasım çeşitli ilanlar dizini açılamadı. 33443 sayılı gazetenin tekil belgeleri dizinin tamamını doğrulamıyor.",
+    "reason": "27 Kasım çeşitli ilanlar dizini okundu. Tüm eklerin kadro şartları henüz kontrol edilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261127-4.htm",
-    "checkedAt": "2026-11-27T05:23:38Z",
-    "lastAttempt": "Resmî sayfa veya ek bu kontrolde okunamadı."
+    "checkedAt": "2026-12-03T09:11:11Z",
+    "lastAttempt": "27 Kasım çeşitli ilanlar dizini okundu. Tüm eklerin kadro şartları henüz kontrol edilemedi."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261123-4-4.pdf": {
     "status": "ineligible",
@@ -19857,9 +19857,9 @@
   },
   "https://izmir.bel.tr/tr/Haberler/izmir-de-zabita-alimi-icin-basvurular-basladi/59934/156": {
     "status": "ineligible",
-    "reason": "90 zabıta kadrosunun 60’ı lisans, 30’u ön lisans mezunlarına ayrılmış.",
+    "reason": "4 Aralık saat 17.30’a kadar başvurulabilen 90 zabıta kadrosunun 60’ı lisans, 30’u ön lisans mezunlarına ayrılmış.",
     "evidence": "https://izmir.bel.tr/tr/Haberler/izmir-de-zabita-alimi-icin-basvurular-basladi/59934/156",
-    "checkedAt": "2026-12-02T22:24:56Z"
+    "checkedAt": "2026-12-03T09:11:11Z"
   },
   "https://demoapi.karsiyaka.bel.tr/ilan-metni531374101.pdf": {
     "status": "ineligible",
@@ -19999,9 +19999,9 @@
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-4.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-8.pdf": {
-    "checkedAt": "2026-12-03T07:14:10Z",
+    "checkedAt": "2026-12-03T09:11:11Z",
     "status": "ineligible",
-    "reason": "Karayolları Genel Müdürlüğünün 14 sözleşmeli pozisyonunda 2026 lisans P3 ve ön lisans P93 puanları esas alınıyor.",
+    "reason": "Karayolları Genel Müdürlüğünün 14 pozisyonu için ilan yalnızca lisans P3 ve ön lisans P93 puanlarını kabul ediyor.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-8.pdf"
   },
   "https://d.pau.edu.tr/08ca6bb5": {
