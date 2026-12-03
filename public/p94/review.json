@@ -125,8 +125,8 @@
     "status": "pending",
     "reason": "Ayrıntı alanları boş ve belediye metniyle şartlar doğrulanamadı.",
     "evidence": "https://kariyerkapisi.gov.tr/IlanDetay?i=9ff8772a-9434-42fb-84ad-f8080f79640d",
-    "checkedAt": "2026-12-02T22:44:22Z",
-    "lastAttempt": "Bağlantı tekrar kontrol edildi. Başvuru şartlarının tamamı doğrulanamadı."
+    "checkedAt": "2026-12-03T00:07:40Z",
+    "lastAttempt": "Bu kontrolde ilgili kurum adresinden açık P94 kadrosu ve başvuru şartları birlikte doğrulanamadı."
   },
   "https://kariyerkapisi.gov.tr/IlanDetay?i=35749108-46fb-4b62-bc89-3700f1525802": {
     "status": "ineligible",
@@ -6715,9 +6715,9 @@
   "https://yerelyonetimler.csb.gov.tr/tokat-ili-tanoba-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-478728": {
     "status": "pending",
     "reason": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek.",
-    "checkedAt": "2026-12-02T22:44:22Z",
+    "checkedAt": "2026-12-03T00:07:40Z",
     "evidence": "https://yerelyonetimler.csb.gov.tr/tokat-ili-tanoba-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-478728",
-    "lastAttempt": "8 Kasım çeşitli ilan dizininde Tanoba ilanı bulundu. 20261108-4-8.pdf açılamadı. Kadro tablosu yeniden kontrol edilecek."
+    "lastAttempt": "Bu kontrolde ilgili kurum adresinden açık P94 kadrosu ve başvuru şartları birlikte doğrulanamadı."
   },
   "https://yerelyonetimler.csb.gov.tr/mugla-ili-ula-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alimi-ilani-duyuru-478727": {
     "status": "ineligible",
@@ -18467,8 +18467,8 @@
   "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-27T21:14:12Z",
-    "lastAttempt": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek.",
+    "checkedAt": "2026-12-03T00:07:40Z",
+    "lastAttempt": "Bu kontrolde ilgili kurum adresinden açık P94 kadrosu ve başvuru şartları birlikte doğrulanamadı.",
     "evidence": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi"
   },
   "https://personel.ebyu.edu.tr/06-07-2026-tarihli-ve-33302-sayili-resmi-gazetede-yayimlanan-sozlesmeli-personel-15-yedek-ilani/": {
@@ -18500,25 +18500,22 @@
     "lastAttempt": "Duyuru, önceki başvuruların sonuç veya sınava çağrı aşamasına ilişkin."
   },
   "https://www.firat.edu.tr/tr/page/news/universitemizde-iup-kapsaminda-200-kisilik-personel-alimi-icin-kura-cekimi-yapildi-7675": {
-    "status": "pending",
-    "reason": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-27T21:14:12Z",
-    "lastAttempt": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek.",
+    "status": "ineligible",
+    "checkedAt": "2026-12-03T00:07:40Z",
+    "reason": "Fırat Üniversitesi 200 kişilik İşgücü Uyum Programı için kura çekimini duyuruyor.",
     "evidence": "https://www.firat.edu.tr/tr/page/news/universitemizde-iup-kapsaminda-200-kisilik-personel-alimi-icin-kura-cekimi-yapildi-7675"
   },
   "https://www.firat.edu.tr/tr/page/announcement/is-gucu-uyum-programi-iup-personel-alimi-kura-duyurusu-7673": {
-    "status": "pending",
-    "reason": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-27T21:14:12Z",
-    "lastAttempt": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek.",
+    "status": "ineligible",
+    "checkedAt": "2026-12-03T00:07:40Z",
+    "reason": "İşgücü Uyum Programı katılımcılarının kurası hakkında duyuru.",
     "evidence": "https://www.firat.edu.tr/tr/page/announcement/is-gucu-uyum-programi-iup-personel-alimi-kura-duyurusu-7673"
   },
   "https://www.firat.edu.tr/tr/page/announcement/is-gucu-uyum-programi-iup-personel-alim-ilani-7666": {
-    "status": "pending",
-    "reason": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-27T21:14:12Z",
-    "lastAttempt": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek.",
-    "evidence": "https://www.firat.edu.tr/tr/page/announcement/is-gucu-uyum-programi-iup-personel-alim-ilani-7666"
+    "status": "ineligible",
+    "checkedAt": "2026-12-03T00:07:40Z",
+    "reason": "Fırat Üniversitesindeki bu çağrı İŞKUR İşgücü Uyum Programı kapsamında. Aynı programın kurası tamamlandı.",
+    "evidence": "https://www.firat.edu.tr/tr/page/news/universitemizde-iup-kapsaminda-200-kisilik-personel-alimi-icin-kura-cekimi-yapildi-7675"
   },
   "https://www.turkiye.gov.tr/sgk-tescil-ve-hizmet-dokumu?barkodlu=BelgeOlustur": {
     "status": "ineligible",
@@ -18558,15 +18555,15 @@
   "https://www.icisleri.gov.tr/2026-yili-merkez-ve-tasra-teskilatinda-calistirilmak-uzere-4b-sozlesmeli-personel-alimina-iliskin-sozlu-sinav-duyurusu": {
     "status": "pending",
     "reason": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-27T21:14:12Z",
-    "lastAttempt": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek.",
+    "checkedAt": "2026-12-03T00:07:40Z",
+    "lastAttempt": "Bu kontrolde ilgili kurum adresinden açık P94 kadrosu ve başvuru şartları birlikte doğrulanamadı.",
     "evidence": "https://www.icisleri.gov.tr/2026-yili-merkez-ve-tasra-teskilatinda-calistirilmak-uzere-4b-sozlesmeli-personel-alimina-iliskin-sozlu-sinav-duyurusu"
   },
   "https://www.icisleri.gov.tr/personel/2026-yili-merkez-ve-tasra-teskilatinda-calistirilmak-uzere-4b-sozlesmeli-personel-alimina-iliskin-sozlu-sinav-duyurusu": {
     "status": "pending",
     "reason": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-27T21:14:12Z",
-    "lastAttempt": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek.",
+    "checkedAt": "2026-12-03T00:07:40Z",
+    "lastAttempt": "Bu kontrolde ilgili kurum adresinden açık P94 kadrosu ve başvuru şartları birlikte doğrulanamadı.",
     "evidence": "https://www.icisleri.gov.tr/personel/2026-yili-merkez-ve-tasra-teskilatinda-calistirilmak-uzere-4b-sozlesmeli-personel-alimina-iliskin-sozlu-sinav-duyurusu"
   },
   "https://ikcu.edu.tr/Haber/21253": {
@@ -19236,8 +19233,8 @@
     "status": "pending",
     "reason": "Bu bağlantıdan güncel P94 kadrosu ve başvuru tarihleri birlikte doğrulanamadı.",
     "evidence": "https://www.tbmm.gov.tr/ISAY/icerik-listesi?contentBoxName=TBMMIsciDuyurusu",
-    "checkedAt": "2026-11-27T21:14:12Z",
-    "lastAttempt": "Bu bağlantıdan güncel P94 kadrosu ve başvuru tarihleri birlikte doğrulanamadı."
+    "checkedAt": "2026-12-03T00:07:40Z",
+    "lastAttempt": "Bu kontrolde ilgili kurum adresinden açık P94 kadrosu ve başvuru şartları birlikte doğrulanamadı."
   },
   "https://www.tbmm.gov.tr/turkiye-buyuk-millet-meclisi-katip-uyeleri": {
     "status": "ineligible",
@@ -19282,11 +19279,10 @@
     "lastAttempt": "Kurumun mevcut alıma ilişkin sonuç, sınav daveti veya yedek yerleştirme duyurusu. Yeni başvuru dönemi açılmıyor."
   },
   "https://personel.gop.edu.tr:443/duyuruDetay.aspx?d=tr-TR&m=duyuru_detay&mk=36044&id=55278": {
-    "status": "pending",
-    "reason": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek.",
-    "evidence": "https://personel.gop.edu.tr:443/duyuruDetay.aspx?d=tr-TR&m=duyuru_detay&mk=36044&id=55278",
-    "checkedAt": "2026-11-27T21:14:12Z",
-    "lastAttempt": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek."
+    "status": "ineligible",
+    "checkedAt": "2026-12-03T00:07:40Z",
+    "reason": "Üniversitenin 2026/2 alımında dokuzuncu yedek yerleştirme ve evrak teslimi.",
+    "evidence": "https://personel.gop.edu.tr:443/duyuruDetay.aspx?d=tr-TR&m=duyuru_detay&mk=36044&id=55278"
   },
   "https://personel.gop.edu.tr:443/duyuruDetay.aspx?d=tr-TR&m=duyuru_detay&mk=36044&id=55136": {
     "status": "closed",
@@ -19324,11 +19320,10 @@
     "lastAttempt": "Kurumun mevcut alıma ilişkin sonuç, sınav daveti veya yedek yerleştirme duyurusu. Yeni başvuru dönemi açılmıyor."
   },
   "https://www.iskur.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozlu-uygulamali-sinava-girmeye-hak-kazananlar-hakkinda-duyuru-3/": {
-    "status": "pending",
-    "reason": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek.",
-    "evidence": "https://www.iskur.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozlu-uygulamali-sinava-girmeye-hak-kazananlar-hakkinda-duyuru-3/",
-    "checkedAt": "2026-11-27T21:14:12Z",
-    "lastAttempt": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek."
+    "status": "ineligible",
+    "checkedAt": "2026-12-03T00:07:40Z",
+    "reason": "Sözleşmeli bilişim personeli sınavına hak kazanan adaylar açıklanıyor.",
+    "evidence": "https://www.iskur.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozlu-uygulamali-sinava-girmeye-hak-kazananlar-hakkinda-duyuru-3/"
   },
   "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU%2FUNIVERSAL%2F2026%2FDuyuru_27112026_Hizmetli.pdf": {
     "status": "verified",
@@ -19478,9 +19473,9 @@
   "https://www.kocaeli.gov.tr/2026-yili-merkez-ve-tasra-teskilatinda-calistirilmak-uzere-4b-sozlesmeli-personel-alimina-iliskin-sozlu-sinav-duyurusu-merkezicerik": {
     "status": "pending",
     "reason": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek.",
-    "checkedAt": "2026-12-02T05:54:50Z",
+    "checkedAt": "2026-12-03T00:07:40Z",
     "evidence": "https://www.kocaeli.gov.tr/2026-yili-merkez-ve-tasra-teskilatinda-calistirilmak-uzere-4b-sozlesmeli-personel-alimina-iliskin-sozlu-sinav-duyurusu-merkezicerik",
-    "lastAttempt": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek."
+    "lastAttempt": "Bu kontrolde ilgili kurum adresinden açık P94 kadrosu ve başvuru şartları birlikte doğrulanamadı."
   },
   "https://eyupsultan.bel.tr/tr/main/news/eyupsultan-belediyesine-11-altin-karincada-ik/18846": {
     "status": "ineligible",
@@ -19513,9 +19508,9 @@
   "https://www.kesan.bel.tr/kesan-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-muhendis-personel-alimi-sinava-girmeye-hak-kazananlar-listesi": {
     "status": "pending",
     "reason": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek.",
-    "checkedAt": "2026-12-02T05:54:50Z",
+    "checkedAt": "2026-12-03T00:07:40Z",
     "evidence": "https://www.kesan.bel.tr/kesan-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-muhendis-personel-alimi-sinava-girmeye-hak-kazananlar-listesi",
-    "lastAttempt": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek."
+    "lastAttempt": "Bu kontrolde ilgili kurum adresinden açık P94 kadrosu ve başvuru şartları birlikte doğrulanamadı."
   },
   "https://www.kose.bel.tr/birim/zabita-amirligi": {
     "status": "ineligible",
@@ -19532,11 +19527,10 @@
     "lastAttempt": "Köse Belediyesi mimar alımının iptalini duyurdu."
   },
   "https://www.kose.bel.tr/duyuru/köse-belediyesi-memur-alım-ilan": {
-    "status": "pending",
-    "reason": "İlanın güncel başvuru süresi ve ortaöğretim şartları resmî belgelerden doğrulanamadı.",
-    "checkedAt": "2026-12-02T05:54:50Z",
-    "evidence": "https://www.kose.bel.tr/duyuru/köse-belediyesi-memur-alım-ilan",
-    "lastAttempt": "İlanın güncel başvuru süresi ve ortaöğretim şartları resmî belgelerden doğrulanamadı."
+    "status": "cancelled",
+    "checkedAt": "2026-12-03T00:07:40Z",
+    "reason": "Belediye, 475419 numaralı mimar alımını 24 Temmuz 2026 tarihinde iptal etti.",
+    "evidence": "https://kose.bel.tr/duyuru/memur-mimar-alim-ilaninin-iptaline-ili%C5%9Fkin-duyuru"
   },
   "https://www.malazgirt.bel.tr/birim/zabita-mudurlugu.html": {
     "status": "ineligible",
@@ -19714,11 +19708,10 @@
     "lastAttempt": "Önceki alıma ilişkin sonuç, atama veya yedek aday duyurusu."
   },
   "https://ayk.gov.tr/s6-haberler/c36-duyurular/sozlesmeli-personel-yedek-adaylara-iliskin-duyuru-16/": {
-    "status": "pending",
-    "reason": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek.",
-    "checkedAt": "2026-12-02T05:54:50Z",
-    "evidence": "https://ayk.gov.tr/s6-haberler/c36-duyurular/sozlesmeli-personel-yedek-adaylara-iliskin-duyuru-16/",
-    "lastAttempt": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek."
+    "status": "ineligible",
+    "checkedAt": "2026-12-03T00:07:40Z",
+    "reason": "Daha önceki sözleşmeli personel alımının yedek adaylarına duyuru.",
+    "evidence": "https://ayk.gov.tr/s6-haberler/c36-duyurular/sozlesmeli-personel-yedek-adaylara-iliskin-duyuru-16/"
   },
   "https://ayk.gov.tr/s6-haberler/c36-duyurular/sozlesmeli-personel-yedek-adaylara-iliskin-duyuru-15/": {
     "status": "closed",
@@ -19742,18 +19735,16 @@
     "lastAttempt": "Önceki alıma ilişkin sonuç, atama veya yedek aday duyurusu."
   },
   "https://ayk.gov.tr/s6-haberler/c36-duyurular/sozlesmeli-personel-yedek-adaylara-iliskin-duyuru-14/": {
-    "status": "pending",
-    "reason": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek.",
-    "checkedAt": "2026-12-02T05:54:50Z",
-    "evidence": "https://ayk.gov.tr/s6-haberler/c36-duyurular/sozlesmeli-personel-yedek-adaylara-iliskin-duyuru-14/",
-    "lastAttempt": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek."
+    "status": "ineligible",
+    "checkedAt": "2026-12-03T00:07:40Z",
+    "reason": "Daha önceki sözleşmeli personel alımının yedek adaylarına duyuru.",
+    "evidence": "https://ayk.gov.tr/s6-haberler/c36-duyurular/sozlesmeli-personel-yedek-adaylara-iliskin-duyuru-14/"
   },
   "https://ayk.gov.tr/s6-haberler/c36-duyurular/sozlesmeli-personel-atama-duyurusu-10/": {
-    "status": "pending",
-    "reason": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek.",
-    "checkedAt": "2026-12-02T05:54:50Z",
-    "evidence": "https://ayk.gov.tr/s6-haberler/c36-duyurular/sozlesmeli-personel-atama-duyurusu-10/",
-    "lastAttempt": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek."
+    "status": "ineligible",
+    "checkedAt": "2026-12-03T00:07:40Z",
+    "reason": "Sözleşmeli personelin atamasına ilişkin duyuru.",
+    "evidence": "https://ayk.gov.tr/s6-haberler/c36-duyurular/sozlesmeli-personel-atama-duyurusu-10/"
   },
   "https://ayk.gov.tr/s6-haberler/c36-duyurular/sozlesmeli-personel-atama-duyurusu-9/": {
     "status": "closed",
@@ -19763,25 +19754,22 @@
     "lastAttempt": "Önceki alıma ilişkin sonuç, atama veya yedek aday duyurusu."
   },
   "https://ayk.gov.tr/s6-haberler/c36-duyurular/sozlesmeli-personel-yedek-adaylara-iliskin-duyuru-13/": {
-    "status": "pending",
-    "reason": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek.",
-    "checkedAt": "2026-12-02T05:54:50Z",
-    "evidence": "https://ayk.gov.tr/s6-haberler/c36-duyurular/sozlesmeli-personel-yedek-adaylara-iliskin-duyuru-13/",
-    "lastAttempt": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek."
+    "status": "ineligible",
+    "checkedAt": "2026-12-03T00:07:40Z",
+    "reason": "Daha önceki sözleşmeli personel alımının yedek adaylarına duyuru.",
+    "evidence": "https://ayk.gov.tr/s6-haberler/c36-duyurular/sozlesmeli-personel-yedek-adaylara-iliskin-duyuru-13/"
   },
   "https://ayk.gov.tr/s6-haberler/c36-duyurular/sozlesmeli-personel-yedek-adaylara-iliskin-duyuru-12/": {
-    "status": "pending",
-    "reason": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek.",
-    "checkedAt": "2026-12-02T05:54:50Z",
-    "evidence": "https://ayk.gov.tr/s6-haberler/c36-duyurular/sozlesmeli-personel-yedek-adaylara-iliskin-duyuru-12/",
-    "lastAttempt": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek."
+    "status": "ineligible",
+    "checkedAt": "2026-12-03T00:07:40Z",
+    "reason": "Daha önceki sözleşmeli personel alımının yedek adaylarına duyuru.",
+    "evidence": "https://ayk.gov.tr/s6-haberler/c36-duyurular/sozlesmeli-personel-yedek-adaylara-iliskin-duyuru-12/"
   },
   "https://ayk.gov.tr/s6-haberler/c36-duyurular/sozlesmeli-bilisim-personeli-atama-duyurusu-5/": {
-    "status": "pending",
-    "reason": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek.",
-    "checkedAt": "2026-12-02T05:54:50Z",
-    "evidence": "https://ayk.gov.tr/s6-haberler/c36-duyurular/sozlesmeli-bilisim-personeli-atama-duyurusu-5/",
-    "lastAttempt": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek."
+    "status": "ineligible",
+    "checkedAt": "2026-12-03T00:07:40Z",
+    "reason": "Sözleşmeli bilişim personelinin atamasına ilişkin duyuru.",
+    "evidence": "https://ayk.gov.tr/s6-haberler/c36-duyurular/sozlesmeli-bilisim-personeli-atama-duyurusu-5/"
   },
   "https://personel.balikesir.edu.tr/duyurular/balikesir-universitesi-rektorlugunun-03-08-2026-tarihli-sozlesmeli-4-b-personel-alim-ilani-yedek-kazanan-adaylarin-sonuclari-202611261323": {
     "status": "closed",
@@ -19868,9 +19856,8 @@
   },
   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202.pdf#page=179": {
     "status": "ineligible",
-    "reason": "YTB’nin 2–25 Aralık 2026 tarihli en fazla 11 alan uzmanı başvurusu için lisans mezuniyeti zorunlu.",
-    "checkedAt": "2026-12-02T08:40:27Z",
-    "lastAttempt": "YTB’nin 2–25 Aralık 2026 tarihli en fazla 11 alan uzmanı başvurusu için lisans mezuniyeti zorunlu.",
+    "checkedAt": "2026-12-03T00:07:40Z",
+    "reason": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığının azami 11 alan uzmanı için açtığı ilanda lisans mezuniyeti şartı var.",
     "evidence": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202.pdf#page=179"
   },
   "https://www.resmigazete.gov.tr/eskiler/2026/08/20260818.pdf#page=122": {
@@ -19897,15 +19884,15 @@
     "status": "pending",
     "reason": "2 Aralık tarihli 11 sürekli işçi alımında lise mezuniyetini kabul eden kadrolar var. Tabloda P94 şartı belirtilmiyor. İŞKUR talep kaydında seçim yöntemi ve son tarih araştırılacak.",
     "evidence": "https://www.esk.gov.tr/upload/Node/17484/files/SUREKLI_ISCI_ALIMI_NITELIK_NICELIK_TABLOSU.pdf",
-    "checkedAt": "2026-12-02T22:44:22Z",
-    "lastAttempt": "Kurumun 11 işçi için yayımladığı nitelik ve sayı tablosu açıldı. Güncel İŞKUR taleplerinin seçim yöntemi belirsiz."
+    "checkedAt": "2026-12-03T00:07:40Z",
+    "lastAttempt": "Bu kontrolde ilgili kurum adresinden açık P94 kadrosu ve başvuru şartları birlikte doğrulanamadı."
   },
   "https://www.esk.gov.tr/tr/17485/Yeni-4857-Sayili-Kanuna-T-bi-Surekli-Isci-Statusunde-Engelli-Eski-Hukumlu-ve-Terorle-Mucadelede-Malul-Sayilmayacak-Sekilde-Yaralanan-Niteliklerini-Haiz-Personel-Alimi-Hakkinda-Duyuru": {
     "status": "pending",
     "reason": "Özel statülü işçi kadrolarının ek tablosu okundu. İŞKUR talebinde P94 ile başvuru ve son tarih doğrulanamadı.",
     "evidence": "https://www.esk.gov.tr/upload/Node/17485/files/SUREKLI_ISCI_STATUSUNDE_ENGELLI_ESKI_HUKUMLU_VE_TERORLE_MUCADELEDE_MALUL_SAYILMAYACAK_SEKILDE_YARALANAN_PERSONEL_ALIMI_NITELIK_NICELIK_TABLOSU.pdf",
-    "checkedAt": "2026-12-02T22:44:22Z",
-    "lastAttempt": "Bağlantı tekrar kontrol edildi. Başvuru şartlarının tamamı doğrulanamadı."
+    "checkedAt": "2026-12-03T00:07:40Z",
+    "lastAttempt": "Bu kontrolde ilgili kurum adresinden açık P94 kadrosu ve başvuru şartları birlikte doğrulanamadı."
   },
   "https://omerhalisdemir.edu.tr/personel/personel/duyuru/97027": {
     "status": "closed",
