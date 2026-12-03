@@ -4923,10 +4923,10 @@
     "evidence": "https://aydin.adalet.gov.tr/sozlesmeli-sofor-alimi-basvuru-sonuclari-ilani_138980"
   },
   "https://oka.gov.tr/duyuru/orta-karadeniz-kalkinma-ajansi-oka-personel-alimi-duyurusu": {
-    "status": "ineligible",
-    "reason": "22 Kasım kapanışlı OKA ilanında dört uzman ile bir büro görevlisinin tamamı için lisans mezuniyeti gerekiyor.",
-    "checkedAt": "2026-11-20T23:30:29Z",
-    "evidence": "https://oka.gov.tr/assets/upload/dosyalar/2026-yili-uzman-ve-destek-personeli-alim-ilani.pdf"
+    "status": "closed",
+    "reason": "İlan takvimine göre başvurular 22 Kasım 2026’da sona erdi.",
+    "checkedAt": "2026-12-03T15:37:05Z",
+    "evidence": "https://oka.gov.tr/duyuru/orta-karadeniz-kalkinma-ajansi-oka-personel-alimi-duyurusu"
   },
   "https://pdb.odu.edu.tr/Duyurular/188/26_agustos_2026_tarihli_sozlesmeli_personel_4_b_alim_ilani": {
     "status": "closed",
@@ -11424,8 +11424,8 @@
   },
   "https://www.tihek.gov.tr/turkiye-insan-haklari-ve-esitlik-kurumu-sozlesmeli-personel-alim-ilani": {
     "status": "closed",
-    "checkedAt": "2026-11-21T04:05:47Z",
-    "reason": "Kurumun asıl duyurusuna göre başvurular 14–27 Eylül 2026 tarihlerindeydi.",
+    "checkedAt": "2026-12-03T15:37:05Z",
+    "reason": "İki tekniker ve iki güvenlik görevlisi için başvurular 27 Eylül 2026’da kapandı.",
     "evidence": "https://www.tihek.gov.tr/turkiye-insan-haklari-ve-esitlik-kurumu-sozlesmeli-personel-alim-ilani"
   },
   "https://besyo.cumhuriyet.edu.tr/personel/duyuru/37347-sozlesmeli-personel-alim-ilani": {
@@ -15696,10 +15696,10 @@
     "lastAttempt": "Kurum sayfası önceki başvuruya ilişkin sınav belgesi, aday listesi veya sonuç duyurusu."
   },
   "https://beyoglu.bel.tr/duyurular/ilk-defa-atanmak-uzere-memur-ve-zabita-memuru-alim-ilani/": {
-    "status": "pending",
-    "checkedAt": "2026-12-02T14:35:59Z",
-    "reason": "25 Kasım 2025 tarihli duyuru açıldı. Ayrıntılı DOCX eki okunamadı.",
-    "evidence": "https://beyoglu.bel.tr/duyurular/ilk-defa-atanmak-uzere-memur-ve-zabita-memuru-alim-ilani/",
+    "status": "closed",
+    "checkedAt": "2026-12-03T15:37:05Z",
+    "reason": "Belediyenin kesin aday listesi, başvuruların 25–31 Aralık 2025’te alındığını doğruluyor.",
+    "evidence": "https://beyoglu.bel.tr/duyurular/memur-ve-zabita-memuru-alimi-sozlu-ve-veya-uygulamali-sinava-girmeye-hak-kazananlara-ait-kesin-aday-listesi/",
     "lastAttempt": "25 Kasım 2025 tarihli duyuru açıldı. Ayrıntılı DOCX eki okunamadı."
   },
   "https://www.birecik.bel.tr/birim/zabita-amirligi": {
@@ -16236,11 +16236,11 @@
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://dalaman.bel.tr/ilanlar/ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-03T16:28:33+03:00",
+    "status": "closed",
+    "reason": "Temmuz ilanı sonrasında belediye 2026 mühendis ve tekniker alımının nihai listesini yayımladı.",
+    "checkedAt": "2026-12-03T15:37:05Z",
     "lastAttempt": "2026-12-03T16:28:33+03:00",
-    "evidence": "https://dalaman.bel.tr/ilanlar/ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani"
+    "evidence": "https://dalaman.bel.tr/index.php?sayfa=duyurular"
   },
   "https://dalaman.bel.tr/fotograflar/zabita-mudurlugu/2": {
     "status": "pending",
@@ -16791,10 +16791,11 @@
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://www.hani.bel.tr/ilan/ilk-defa-atanmak-uzere-veteriner-hekim-alimi-iptali": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "cancelled",
+    "reason": "15 Mayıs 2026 tarihli duyuru veteriner hekim alımını iptal ediyor.",
+    "checkedAt": "2026-12-03T15:37:05Z",
+    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı.",
+    "evidence": "https://www.hani.bel.tr/ilan/ilk-defa-atanmak-uzere-veteriner-hekim-alimi-iptali"
   },
   "https://www.hanonu.bel.tr/BirimDetayi/ZABITA-KOMISERLIGI/7": {
     "status": "pending",
@@ -16846,11 +16847,11 @@
     "evidence": "https://www.hilvan.bel.tr/guncel/duyurular/hilvan-belediye-baskanligi-2026-yili-memur-alimi-soezlue-sinava-girmeye-hak-kazanan-aday-listesi"
   },
   "https://www.hilvan.bel.tr/guncel/duyurular/hilvan-belediye-baskanligina-ilk-defa-atanmak-uezere-soezlesmeli-personel-alim-ilani": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-03T16:28:33+03:00",
+    "status": "closed",
+    "reason": "15 Aralık 2025 ilanından sonraki sınav aday listesi 28 Ocak 2026 tarihinde yayımlandı.",
+    "checkedAt": "2026-12-03T15:37:05Z",
     "lastAttempt": "2026-12-03T16:28:33+03:00",
-    "evidence": "https://www.hilvan.bel.tr/guncel/duyurular/hilvan-belediye-baskanligina-ilk-defa-atanmak-uezere-soezlesmeli-personel-alim-ilani"
+    "evidence": "https://www.hilvan.bel.tr/guncel/duyurular"
   },
   "https://www.honaz.bel.tr/birim/zabita-mudurlugu": {
     "status": "ineligible",
@@ -17034,10 +17035,11 @@
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://ilic.bel.tr/ilanlar/ilic-belediye-baskanligi-ilk-defa-atanmak-uzere-sozlesmeli-personel-alimina-iliskin-sozlu-": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "closed",
+    "reason": "Ekonomist alımının 24 Kasım 2025 tarihli sözlü sınav sonucu.",
+    "checkedAt": "2026-12-03T15:37:05Z",
+    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı.",
+    "evidence": "https://ilic.bel.tr/ilanlar/ilic-belediye-baskanligi-ilk-defa-atanmak-uzere-sozlesmeli-personel-alimina-iliskin-sozlu-"
   },
   "https://www.imamoglubelediyesi.bel.tr/haber/personel-alimi/136/": {
     "status": "pending",
@@ -17595,9 +17597,10 @@
   },
   "https://www.narman.bel.tr/duyuru/ilk-defa-atanmak-uzere-memur-alimi-ilani.html": {
     "status": "pending",
-    "reason": "Belediyenin sayfasındaki ilan eki Ağustos 2025 tarihli bir dosyaya yönlendiriyor. Ek açılamadığı için başvuru tarihleri teyit edilemedi.",
-    "checkedAt": "2026-12-03T09:11:11Z",
-    "lastAttempt": "Belediyenin sayfasındaki ilan eki Ağustos 2025 tarihli bir dosyaya yönlendiriyor. Ek açılamadığı için başvuru tarihleri teyit edilemedi."
+    "reason": "İlanın DOCX eki okunamadı. Aday listesinin aynı alıma ait olduğu doğrulanamadı.",
+    "checkedAt": "2026-12-03T15:37:05Z",
+    "lastAttempt": "Belediyenin sayfasındaki ilan eki Ağustos 2025 tarihli bir dosyaya yönlendiriyor. Ek açılamadığı için başvuru tarihleri teyit edilemedi.",
+    "evidence": "https://www.narman.bel.tr/duyuru/ilk-defa-atanmak-uzere-memur-alimi-ilani.html"
   },
   "https://oltu.bel.tr/duyuru/zabita-mudurlugu-belediye-emir-ve-yasaklari-uygulama-yonetmeliginin-ilani": {
     "status": "ineligible",
@@ -17788,10 +17791,11 @@
     "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
   },
   "https://www.savur.bel.tr/duyuru/savur-belediye-baskanligi-ilk-defa-atanmak-uzere-sozlesmeli-personel-alimi-sozlu-sinava-katilmaya-hak-kazanan-adaylar": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "closed",
+    "reason": "Belediye 16 Temmuz 2026 tarihinde sözlü sınava çağrılanları, 27 Temmuz tarihinde mülakat sonuçlarını yayımladı.",
+    "checkedAt": "2026-12-03T15:37:05Z",
+    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı.",
+    "evidence": "https://www.savur.bel.tr/duyuru/savur-belediye-baskanligi-ilk-defa-atanmak-uzere-sozlesmeli-personel-alimi-sozlu-sinava-katilmaya-hak-kazanan-adaylar"
   },
   "https://www.sebinkarahisar.bel.tr/ilan/isci-alimi-ile-atanan-iscilerin-listesi.html": {
     "status": "pending",
@@ -17880,9 +17884,10 @@
   },
   "https://silopi.bel.tr/ilk-defa-atanmak-uzere-memur-alimi-sozlu-sinav-sonuclari/": {
     "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-03T01:27:34Z",
-    "lastAttempt": "Bu kontrolde başvuruya açık bir P94 kadrosu, koşulları ve tarihleri birlikte doğrulanamadı."
+    "reason": "Kurumun sonuç sayfası yeniden denendi. Metne erişilemedi.",
+    "checkedAt": "2026-12-03T15:37:05Z",
+    "lastAttempt": "Bu kontrolde başvuruya açık bir P94 kadrosu, koşulları ve tarihleri birlikte doğrulanamadı.",
+    "evidence": "https://silopi.bel.tr/ilk-defa-atanmak-uzere-memur-alimi-sozlu-sinav-sonuclari/"
   },
   "https://silopi.bel.tr/silopi-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alimi-ilani-basvuru-degerlendirme-sonuclari/": {
     "status": "closed",
@@ -19514,8 +19519,8 @@
   },
   "https://www.kesan.bel.tr/kesan-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-muhendis-personel-alimi-sinava-girmeye-hak-kazananlar-listesi": {
     "status": "pending",
-    "reason": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek.",
-    "checkedAt": "2026-12-03T00:07:40Z",
+    "reason": "Kurumun sınav adayları sayfası yeniden denendi. Metne erişilemedi.",
+    "checkedAt": "2026-12-03T15:37:05Z",
     "evidence": "https://www.kesan.bel.tr/kesan-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-muhendis-personel-alimi-sinava-girmeye-hak-kazananlar-listesi",
     "lastAttempt": "Bu kontrolde ilgili kurum adresinden açık P94 kadrosu ve başvuru şartları birlikte doğrulanamadı."
   },
@@ -20085,20 +20090,20 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-2.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T18:00:04+03:00",
-    "reason": "3 Aralık çeşitli ilanlar ekindeki PDF yeniden denendi. Metin okunamadı.",
+    "checkedAt": "2026-12-03T15:37:05Z",
+    "reason": "3 Aralık çeşitli ilanlar eki yeniden denendi. PDF metni okunamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-2.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-3.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T18:00:04+03:00",
-    "reason": "3 Aralık çeşitli ilanlar ekindeki PDF yeniden denendi. Metin okunamadı.",
+    "checkedAt": "2026-12-03T15:37:05Z",
+    "reason": "3 Aralık çeşitli ilanlar eki yeniden denendi. PDF metni okunamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-3.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-5.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T18:00:04+03:00",
-    "reason": "3 Aralık çeşitli ilanlar ekindeki PDF yeniden denendi. Metin okunamadı.",
+    "checkedAt": "2026-12-03T15:37:05Z",
+    "reason": "3 Aralık çeşitli ilanlar eki yeniden denendi. PDF metni okunamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-5.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-7.pdf": {
@@ -20109,14 +20114,14 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-9.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T18:00:04+03:00",
-    "reason": "3 Aralık çeşitli ilanlar ekindeki PDF yeniden denendi. Metin okunamadı.",
+    "checkedAt": "2026-12-03T15:37:05Z",
+    "reason": "3 Aralık çeşitli ilanlar eki yeniden denendi. PDF metni okunamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-9.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-12.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T18:00:04+03:00",
-    "reason": "3 Aralık çeşitli ilanlar ekindeki PDF yeniden denendi. Metin okunamadı.",
+    "checkedAt": "2026-12-03T15:37:05Z",
+    "reason": "3 Aralık çeşitli ilanlar eki yeniden denendi. PDF metni okunamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-12.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-13.pdf": {
@@ -20133,8 +20138,8 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-16.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T18:00:04+03:00",
-    "reason": "3 Aralık çeşitli ilanlar ekindeki PDF yeniden denendi. Metin okunamadı.",
+    "checkedAt": "2026-12-03T15:37:05Z",
+    "reason": "3 Aralık çeşitli ilanlar eki yeniden denendi. PDF metni okunamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-16.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-17.pdf": {
@@ -20151,14 +20156,14 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-19.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T18:00:04+03:00",
-    "reason": "3 Aralık çeşitli ilanlar ekindeki PDF yeniden denendi. Metin okunamadı.",
+    "checkedAt": "2026-12-03T15:37:05Z",
+    "reason": "3 Aralık çeşitli ilanlar eki yeniden denendi. PDF metni okunamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-19.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-20.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T18:00:04+03:00",
-    "reason": "3 Aralık çeşitli ilanlar ekindeki PDF yeniden denendi. Metin okunamadı.",
+    "checkedAt": "2026-12-03T15:37:05Z",
+    "reason": "3 Aralık çeşitli ilanlar eki yeniden denendi. PDF metni okunamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-20.pdf"
   },
   "https://igdir.adalet.gov.tr/amp/sozlesmeli-teknisyen-ziraat-sozlu-mulakat-sinavina-iliskin-duyuru": {
@@ -20180,9 +20185,9 @@
     "checkedAt": "2026-12-03T12:18:50Z"
   },
   "https://beykoz.bel.tr/duyurular/beykoz-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani-1": {
-    "status": "pending",
-    "reason": "Başvuru dönemi ve puan şartları resmî metinle doğrulanamadı. Yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-03T16:28:33+03:00",
+    "status": "closed",
+    "reason": "Zabıta memurluğu başvuruları 22 Mayıs 2026 saat 16.30’da kapandı.",
+    "checkedAt": "2026-12-03T15:37:05Z",
     "evidence": "https://beykoz.bel.tr/duyurular/beykoz-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani-1"
   },
   "https://bakirkoy.bel.tr/storage/app/media/duyurular/zabita_alim/bakirkoy-belediyesi-ilk-defa-atanmak-uzere-memur-ve-zabita-memuru-alim-ilani.pdf": {
