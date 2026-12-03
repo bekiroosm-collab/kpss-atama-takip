@@ -18329,10 +18329,11 @@
     "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
   },
   "https://www.ardahan.edu.tr/Home/Duyuru/7033": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "closed",
+    "reason": "Ardahan Üniversitesi bu sayfada 4/B yerleştirmesinin beşinci yedek sonuçlarını yayımladı.",
+    "checkedAt": "2026-12-03T20:13:30Z",
+    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı.",
+    "evidence": "https://www.ardahan.edu.tr/Home/Duyuru/7033"
   },
   "https://atauni.edu.tr/ataturk-universitesi-4-b-sozlesmeli-personel-alimi-yedekten-yerlesen-listesi-2026-1/": {
     "status": "closed",
@@ -19676,9 +19677,9 @@
     "lastAttempt": "Önceki alıma ilişkin sonuç, atama veya yedek aday duyurusu."
   },
   "https://www.agri.edu.tr/detail.aspx?id=66942&bid=1&tid=17": {
-    "status": "pending",
-    "reason": "İlanın güncel başvuru süresi ve ortaöğretim şartları resmî belgelerden doğrulanamadı.",
-    "checkedAt": "2026-12-02T05:54:50Z",
+    "status": "closed",
+    "reason": "Ağrı İbrahim Çeçen Üniversitesi 20 Ekim tarihli öğretim görevlisi ilanının giriş sınavı sonuçlarını ve belge teslimini duyurdu.",
+    "checkedAt": "2026-12-03T20:13:30Z",
     "evidence": "https://www.agri.edu.tr/detail.aspx?id=66942&bid=1&tid=17",
     "lastAttempt": "İlanın güncel başvuru süresi ve ortaöğretim şartları resmî belgelerden doğrulanamadı."
   },
@@ -19867,9 +19868,9 @@
   },
   "https://www.tbb.gov.tr/tr/duyurular/turkiye-belediyeler-birligi-personel-alim-ilani": {
     "status": "closed",
-    "reason": "Proje personeli için başvuru 2 Aralık 2026 saat 18.00’de sona erdi.",
+    "reason": "Proje personeli başvuruları 2 Aralık 2026 saat 18.00’de sona erdi.",
     "evidence": "https://www.tbb.gov.tr/tr/duyurular/turkiye-belediyeler-birligi-personel-alim-ilani",
-    "checkedAt": "2026-12-02T16:33:00Z"
+    "checkedAt": "2026-12-03T20:13:30Z"
   },
   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202.pdf#page=179": {
     "status": "ineligible",
@@ -19899,16 +19900,16 @@
   },
   "https://www.esk.gov.tr/tr/17484/Yeni-4857-Sayili-Kanuna-T-bi-Surekli-Isci-Alimi-Hakkinda-Duyuru": {
     "status": "pending",
-    "reason": "İki duyuru kapsamında toplam sekiz ayrı İŞKUR talebinde kura usulü doğrulandı. Kalan işgücü taleplerinin seçim usulü ayrıca kontrol edilecek.",
-    "evidence": "https://www.esk.gov.tr/tr/17484/Yeni-4857-Sayili-Kanuna-T-bi-Surekli-Isci-Alimi-Hakkinda-Duyuru",
-    "checkedAt": "2026-12-03T07:53:37Z",
+    "reason": "Kurumun 2 Aralık ilanı ve 11 kişilik nitelik tablosu okundu. Ortaöğretim kabul ediliyor. P94 şartını doğrulamak için ilgili İŞKUR talebi bekleniyor.",
+    "evidence": "https://www.esk.gov.tr/upload/Node/17484/files/SUREKLI_ISCI_ALIMI_NITELIK_NICELIK_TABLOSU.pdf",
+    "checkedAt": "2026-12-03T20:13:30Z",
     "lastAttempt": "İki duyuru kapsamında toplam sekiz ayrı İŞKUR talebinde kura usulü doğrulandı. Kalan işgücü taleplerinin seçim usulü ayrıca kontrol edilecek."
   },
   "https://www.esk.gov.tr/tr/17485/Yeni-4857-Sayili-Kanuna-T-bi-Surekli-Isci-Statusunde-Engelli-Eski-Hukumlu-ve-Terorle-Mucadelede-Malul-Sayilmayacak-Sekilde-Yaralanan-Niteliklerini-Haiz-Personel-Alimi-Hakkinda-Duyuru": {
     "status": "pending",
-    "reason": "İki duyuru kapsamında toplam sekiz ayrı İŞKUR talebinde kura usulü doğrulandı. Kalan işgücü taleplerinin seçim usulü ayrıca kontrol edilecek.",
-    "evidence": "https://www.esk.gov.tr/tr/17485/Yeni-4857-Sayili-Kanuna-T-bi-Surekli-Isci-Statusunde-Engelli-Eski-Hukumlu-ve-Terorle-Mucadelede-Malul-Sayilmayacak-Sekilde-Yaralanan-Niteliklerini-Haiz-Personel-Alimi-Hakkinda-Duyuru",
-    "checkedAt": "2026-12-03T07:53:37Z",
+    "reason": "Kurumun 2 Aralık ilanı ve 4 kişilik nitelik tablosu okundu. Ortaöğretim kabul ediliyor. P94 şartını doğrulamak için ilgili İŞKUR talebi bekleniyor.",
+    "evidence": "https://www.esk.gov.tr/upload/Node/17485/files/SUREKLI_ISCI_STATUSUNDE_ENGELLI_ESKI_HUKUMLU_VE_TERORLE_MUCADELEDE_MALUL_SAYILMAYACAK_SEKILDE_YARALANAN_PERSONEL_ALIMI_NITELIK_NICELIK_TABLOSU.pdf",
+    "checkedAt": "2026-12-03T20:13:30Z",
     "lastAttempt": "İki duyuru kapsamında toplam sekiz ayrı İŞKUR talebinde kura usulü doğrulandı. Kalan işgücü taleplerinin seçim usulü ayrıca kontrol edilecek."
   },
   "https://omerhalisdemir.edu.tr/personel/personel/duyuru/97027": {
@@ -20095,20 +20096,20 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-2.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T19:31:52Z",
-    "reason": "3 Aralık çeşitli ilanlar ekinin PDF metni yeniden denendi ve okunamadı.",
+    "checkedAt": "2026-12-03T20:13:30Z",
+    "reason": "3 Aralık çeşitli ilanlar eki ve aynı günün toplu sayısı yeniden denenirken PDF metnine erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-2.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-3.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T19:31:52Z",
-    "reason": "3 Aralık çeşitli ilanlar ekinin PDF metni yeniden denendi ve okunamadı.",
+    "checkedAt": "2026-12-03T20:13:30Z",
+    "reason": "3 Aralık çeşitli ilanlar eki ve aynı günün toplu sayısı yeniden denenirken PDF metnine erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-3.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-5.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T19:31:52Z",
-    "reason": "3 Aralık çeşitli ilanlar ekinin PDF metni yeniden denendi ve okunamadı.",
+    "checkedAt": "2026-12-03T20:13:30Z",
+    "reason": "3 Aralık çeşitli ilanlar eki ve aynı günün toplu sayısı yeniden denenirken PDF metnine erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-5.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-7.pdf": {
@@ -20119,14 +20120,14 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-9.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T19:31:52Z",
-    "reason": "3 Aralık çeşitli ilanlar ekinin PDF metni yeniden denendi ve okunamadı.",
+    "checkedAt": "2026-12-03T20:13:30Z",
+    "reason": "3 Aralık çeşitli ilanlar eki ve aynı günün toplu sayısı yeniden denenirken PDF metnine erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-9.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-12.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T19:31:52Z",
-    "reason": "3 Aralık çeşitli ilanlar ekinin PDF metni yeniden denendi ve okunamadı.",
+    "checkedAt": "2026-12-03T20:13:30Z",
+    "reason": "3 Aralık çeşitli ilanlar eki ve aynı günün toplu sayısı yeniden denenirken PDF metnine erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-12.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-13.pdf": {
@@ -20143,8 +20144,8 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-16.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T19:31:52Z",
-    "reason": "3 Aralık çeşitli ilanlar ekinin PDF metni yeniden denendi ve okunamadı.",
+    "checkedAt": "2026-12-03T20:13:30Z",
+    "reason": "3 Aralık çeşitli ilanlar eki ve aynı günün toplu sayısı yeniden denenirken PDF metnine erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-16.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-17.pdf": {
@@ -20161,14 +20162,14 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-19.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T19:31:52Z",
-    "reason": "3 Aralık çeşitli ilanlar ekinin PDF metni yeniden denendi ve okunamadı.",
+    "checkedAt": "2026-12-03T20:13:30Z",
+    "reason": "3 Aralık çeşitli ilanlar eki ve aynı günün toplu sayısı yeniden denenirken PDF metnine erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-19.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-20.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T19:31:52Z",
-    "reason": "3 Aralık çeşitli ilanlar ekinin PDF metni yeniden denendi ve okunamadı.",
+    "checkedAt": "2026-12-03T20:13:30Z",
+    "reason": "3 Aralık çeşitli ilanlar eki ve aynı günün toplu sayısı yeniden denenirken PDF metnine erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-20.pdf"
   },
   "https://igdir.adalet.gov.tr/amp/sozlesmeli-teknisyen-ziraat-sozlu-mulakat-sinavina-iliskin-duyuru": {
@@ -20218,5 +20219,11 @@
     "reason": "2 Aralık tarihli duyuru sözlü sınav sonuçlarını bildiriyor. 17 Aralık mesai bitimi, atanmaya hak kazananların belge teslim süresi.",
     "evidence": "https://cankiri.adalet.gov.tr/sozlesmeli-hizmetli-alimi-sozlu-sinav-sonuclarina-iliskin-duyuru",
     "checkedAt": "2026-12-03T17:22:54Z"
+  },
+  "https://igdir.adalet.gov.tr/sozlesmeli-zabit-k-tipligi-sozlu-mulakat-sinavina-iliskin-duyuru": {
+    "status": "closed",
+    "reason": "Iğdır Adliyesinde 17 Aralık, hazirandaki zabıt kâtibi alımında başarılı olan adayların evrak teslim tarihidir.",
+    "evidence": "https://igdir.adalet.gov.tr/sozlesmeli-zabit-k-tipligi-sozlu-mulakat-sinavina-iliskin-duyuru",
+    "checkedAt": "2026-12-03T20:13:30Z"
   }
 }
