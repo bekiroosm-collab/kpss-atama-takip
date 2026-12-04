@@ -1,7 +1,33 @@
 {
   "checkedAt": "2026-11-19T00:01:55+03:00",
-  "coverage": "4 Aralık 2026 saat 05:39 (TSİ). 19 Kasım–4 Aralık arasındaki günlük Resmî Gazete dizinleri ve başvuru süresi dolmamış ilanların sekiz kaynak adresi kontrol edildi. GİB ve Bandırma Onyedi Eylül Üniversitesi PDF’leri okunabildi. Doğa Koruma ve Millî Parklar ilanının 4–13 Aralık başvuru tarihleri Resmî Gazete metninde yeniden görüldü. Marmara Üniversitesinin 26 Ekim alımı sözlü sınav aşamasına geçti. Çankırı ve Samsun adliyeleri, belediyeler, il özel idareleri, KİT’ler ve üniversite personel duyuruları için resmî alan adları tarandı. Bu turda yeni P94 ilanı, önemli düzeltme veya iptal doğrulanamadı. ÖSYM, Kariyer Kapısı, SBB, İŞKUR, ilan.gov.tr, OGM, Nüfus, İçişleri, Adalet ve Yerel Yönetimler ana listelerinin tamamı doğrulanamadı. Günlük Resmî Gazete dizinleri, 4 Aralık tam sayısı ve 3 Aralık’tan altı ek için inceleme eksik.",
+  "coverage": "4 Aralık 2026 saat 07:21 (TSİ). Bugünkü Resmî Gazete’nin çeşitli ilanlar dizinindeki 27 eke bakıldı. Selçuk Üniversitesinin dört P94 kontenjanı (üç hizmetli, bir temizlik görevlisi) kadro tablosundan doğrulandı. TOBB ETÜ ve Mersin Üniversitesinin düzeltmeleri öğretim üyesi kadrolarıyla ilgili. On ekin içeriği veya konusu tam doğrulanamadı. 19 Kasım–4 Aralık dizinleri ve kapanmamış başvuruların sekiz kaynak adresi yeniden tarandı. Çankırı ve Samsun dâhil belediyeler, il özel idareleri, adliyeler, KİT’ler ve üniversite personel birimleri için resmî alan adlarında arama yapıldı. ÖSYM, Kariyer Kapısı, SBB, İŞKUR, ilan.gov.tr, OGM, Nüfus, İçişleri, Adalet ve Yerel Yönetimler ana listelerinin kapsamı eksik. Önceki günlük dizinlerin tamamı, 3 Aralık’tan altı ek ve 4 Aralık tam sayı PDF’si doğrulanamadı.",
   "notices": [
+    {
+      "id": "selcuk-2026-12-destek-04",
+      "title": "Destek personeli (Hizmetli, kod 04)",
+      "institution": "Selçuk Üniversitesi",
+      "city": "Konya",
+      "quota": 3,
+      "year": 2026,
+      "min": 60,
+      "conditions": "Merkez kampüste veya bağlı ilçe birimlerinde vardiyalı çalışma. Lise veya dengi okul mezuniyeti gerekir. Başvuru tarihinde 18 yaşını tamamlamış, son başvuru tarihinde 35 yaşını doldurmamış olmak gerekir. İlk başvuru tarihinde lisansüstü hariç örgün yükseköğretimde öğrenci kaydı bulunmamalıdır. Emeklilik veya yaşlılık aylığı almamak ve ilandaki 657/4-B şartlarını taşımak gerekir. Kariyer Kapısı üzerinden tek pozisyona başvurulur. Başvurular 4 Aralık saat 09.00’da başlar ve 21 Aralık saat 13.00’te biter.",
+      "start": "2026-12-04",
+      "end": "2026-12-21",
+      "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-20.pdf"
+    },
+    {
+      "id": "selcuk-2026-12-destek-05",
+      "title": "Destek personeli (Temizlik görevlisi, kod 05)",
+      "institution": "Selçuk Üniversitesi",
+      "city": "Konya",
+      "quota": 1,
+      "year": 2026,
+      "min": 60,
+      "conditions": "Tıp Fakültesi Hastanesinde vardiyalı çalışma. Lise veya dengi okul mezuniyeti gerekir. Başvuru tarihinde 18 yaşını tamamlamış, son başvuru tarihinde 35 yaşını doldurmamış olmak gerekir. İlk başvuru tarihinde lisansüstü hariç örgün yükseköğretimde öğrenci kaydı bulunmamalıdır. Emeklilik veya yaşlılık aylığı almamak ve ilandaki 657/4-B şartlarını taşımak gerekir. Kariyer Kapısı üzerinden tek pozisyona başvurulur. Başvurular 4 Aralık saat 09.00’da başlar ve 21 Aralık saat 13.00’te biter.",
+      "start": "2026-12-04",
+      "end": "2026-12-21",
+      "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-20.pdf"
+    },
     {
       "id": "dkmp-2026-12-merkez-sofor",
       "title": "Destek personeli (şoför, merkez)",
