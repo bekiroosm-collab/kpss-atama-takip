@@ -125,8 +125,8 @@
     "status": "pending",
     "reason": "Karabağlar Belediyesi ilanında ayrıntı alanları boş. Belediye ilan metni doğrulanamadı.",
     "evidence": "https://kariyerkapisi.gov.tr/IlanDetay?i=9ff8772a-9434-42fb-84ad-f8080f79640d",
-    "checkedAt": "2026-12-04T09:34:31Z",
-    "lastAttempt": "Karabağlar Belediyesi ilanında ayrıntı alanları boş. Belediye ilan metni doğrulanamadı."
+    "checkedAt": "2026-12-04T11:21:09Z",
+    "lastAttempt": "Karabağlar ilanının ayrıntıları boş. Belediyenin alan adında asıl metin bulunamadı."
   },
   "https://kariyerkapisi.gov.tr/IlanDetay?i=35749108-46fb-4b62-bc89-3700f1525802": {
     "status": "ineligible",
@@ -20103,17 +20103,17 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-3.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T09:34:31Z",
+    "checkedAt": "2026-12-04T11:21:09Z",
     "reason": "Bu kontrolde ekin tam metni doğrulanamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-3.pdf",
-    "lastAttempt": "Bu kontrolde ekin tam metni doğrulanamadı."
+    "lastAttempt": "Ekten ilan şartları doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-5.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T09:34:31Z",
+    "checkedAt": "2026-12-04T11:21:09Z",
     "reason": "Bu kontrolde ekin tam metni doğrulanamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-5.pdf",
-    "lastAttempt": "Bu kontrolde ekin tam metni doğrulanamadı."
+    "lastAttempt": "Ekten ilan şartları doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-7.pdf": {
     "status": "ineligible",
@@ -20172,10 +20172,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-20.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T09:34:31Z",
+    "checkedAt": "2026-12-04T11:21:09Z",
     "reason": "Bu kontrolde ekin tam metni doğrulanamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-20.pdf",
-    "lastAttempt": "Bu kontrolde ekin tam metni doğrulanamadı."
+    "lastAttempt": "Ekten ilan şartları doğrulanamadı."
   },
   "https://igdir.adalet.gov.tr/amp/sozlesmeli-teknisyen-ziraat-sozlu-mulakat-sinavina-iliskin-duyuru": {
     "status": "closed",
@@ -20398,10 +20398,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-12.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T09:34:31Z",
+    "checkedAt": "2026-12-04T11:21:09Z",
     "reason": "Bu kontrolde ekin tam metni doğrulanamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-12.pdf",
-    "lastAttempt": "Bu kontrolde ekin tam metni doğrulanamadı."
+    "lastAttempt": "Ekten ilan şartları doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-13.pdf": {
     "status": "ineligible",
@@ -20416,11 +20416,11 @@
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-14.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-15.pdf": {
-    "status": "pending",
-    "checkedAt": "2026-12-04T09:34:31Z",
-    "reason": "Bu kontrolde ekin tam metni doğrulanamadı.",
+    "status": "ineligible",
+    "checkedAt": "2026-12-04T11:21:09Z",
+    "reason": "Ek, doğal sit alanındaki kesin inşaat yasağının tapuya şerh edilmesine ilişkin ilanen tebliğ.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-15.pdf",
-    "lastAttempt": "Bu kontrolde ekin tam metni doğrulanamadı."
+    "lastAttempt": "Ek, doğal sit alanındaki kesin inşaat yasağının tapuya şerh edilmesine ilişkin ilanen tebliğ."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-17.pdf": {
     "status": "ineligible",
@@ -20450,10 +20450,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-21.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T09:34:31Z",
+    "checkedAt": "2026-12-04T11:21:09Z",
     "reason": "Bu kontrolde ekin tam metni doğrulanamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-21.pdf",
-    "lastAttempt": "Bu kontrolde ekin tam metni doğrulanamadı."
+    "lastAttempt": "Ekten ilan şartları doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-22.pdf": {
     "status": "ineligible",
@@ -20469,24 +20469,24 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-24.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T09:34:31Z",
+    "checkedAt": "2026-12-04T11:21:09Z",
     "reason": "Bu kontrolde ekin tam metni doğrulanamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-24.pdf",
-    "lastAttempt": "Bu kontrolde ekin tam metni doğrulanamadı."
+    "lastAttempt": "Ekten ilan şartları doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-25.pdf": {
-    "status": "pending",
-    "checkedAt": "2026-12-04T09:34:31Z",
-    "reason": "Bu kontrolde ekin tam metni doğrulanamadı.",
+    "status": "ineligible",
+    "checkedAt": "2026-12-04T11:21:09Z",
+    "reason": "Karamanoğlu Mehmetbey Üniversitesinin öğretim üyesi alımı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-25.pdf",
-    "lastAttempt": "Bu kontrolde ekin tam metni doğrulanamadı."
+    "lastAttempt": "Karamanoğlu Mehmetbey Üniversitesinin öğretim üyesi alımı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-26.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T09:34:31Z",
+    "checkedAt": "2026-12-04T11:21:09Z",
     "reason": "Bu kontrolde ekin tam metni doğrulanamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-26.pdf",
-    "lastAttempt": "Bu kontrolde ekin tam metni doğrulanamadı."
+    "lastAttempt": "Ekten ilan şartları doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-27.pdf": {
     "status": "ineligible",
@@ -21016,5 +21016,12 @@
     "checkedAt": "2026-12-04T09:34:31Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-12.pdf",
     "lastAttempt": "İhale yasaklama kararları."
+  },
+  "https://www.gumushane.edu.tr/hdetay/5835/2026-yili-1416-burslari-basvuru-ve-tercih-kilavuzu": {
+    "status": "ineligible",
+    "reason": "MEB kılavuzu, 2–22 Aralık tarihli 1416 burs başvurularını düzenliyor.",
+    "evidence": "https://yyegm.meb.gov.tr/www/2026-yili-1416-burslari-basvuru-ve-tercih-kilavuzu/icerik/1205/tr",
+    "checkedAt": "2026-12-04T11:21:09Z",
+    "lastAttempt": "MEB kılavuzu, 2–22 Aralık tarihli 1416 burs başvurularını düzenliyor."
   }
 }
