@@ -20096,24 +20096,24 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-2.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T01:40:24Z",
+    "checkedAt": "2026-12-04T02:39:18Z",
     "reason": "Bu ekin metnine doğrudan erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-2.pdf",
-    "lastAttempt": "Bağlantı yeniden açıldı. İlanın başvuru şartları okunamadı."
+    "lastAttempt": "Belgenin tam metnine bu kontrolde erişilemedi."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-3.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T01:40:24Z",
+    "checkedAt": "2026-12-04T02:39:18Z",
     "reason": "Bu ekin metnine doğrudan erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-3.pdf",
-    "lastAttempt": "Bağlantı yeniden açıldı. İlanın başvuru şartları okunamadı."
+    "lastAttempt": "Belgenin tam metnine bu kontrolde erişilemedi."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-5.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T01:40:24Z",
+    "checkedAt": "2026-12-04T02:39:18Z",
     "reason": "Bu ekin metnine doğrudan erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-5.pdf",
-    "lastAttempt": "Bağlantı yeniden açıldı. İlanın başvuru şartları okunamadı."
+    "lastAttempt": "Belgenin tam metnine bu kontrolde erişilemedi."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-7.pdf": {
     "status": "ineligible",
@@ -20147,10 +20147,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-16.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T01:40:24Z",
+    "checkedAt": "2026-12-04T02:39:18Z",
     "reason": "Bu ekin metnine doğrudan erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-16.pdf",
-    "lastAttempt": "Bağlantı yeniden açıldı. İlanın başvuru şartları okunamadı."
+    "lastAttempt": "Belgenin tam metnine bu kontrolde erişilemedi."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-17.pdf": {
     "status": "ineligible",
@@ -20166,17 +20166,17 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-19.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T01:40:24Z",
+    "checkedAt": "2026-12-04T02:39:18Z",
     "reason": "Bu ekin metnine doğrudan erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-19.pdf",
-    "lastAttempt": "Bağlantı yeniden açıldı. İlanın başvuru şartları okunamadı."
+    "lastAttempt": "Belgenin tam metnine bu kontrolde erişilemedi."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-20.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T01:40:24Z",
+    "checkedAt": "2026-12-04T02:39:18Z",
     "reason": "Bu ekin metnine doğrudan erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-20.pdf",
-    "lastAttempt": "Bağlantı yeniden açıldı. İlanın başvuru şartları okunamadı."
+    "lastAttempt": "Belgenin tam metnine bu kontrolde erişilemedi."
   },
   "https://igdir.adalet.gov.tr/amp/sozlesmeli-teknisyen-ziraat-sozlu-mulakat-sinavina-iliskin-duyuru": {
     "status": "closed",
@@ -20241,10 +20241,10 @@
   },
   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T01:06:01Z",
+    "checkedAt": "2026-12-04T02:39:18Z",
     "evidence": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204.pdf",
     "reason": "Tam dizin veya toplu sayı okunamadı. 16 numaralı personel alım eki ayrıca doğrulandı.",
-    "lastAttempt": "Bu kontrolde tam metin okunamadı."
+    "lastAttempt": "Belgenin tam metnine bu kontrolde erişilemedi."
   },
   "https://www.dap.gov.tr/duyuru/dicle-kalkinma-ajansi-personel-alim-ilani-4027/": {
     "checkedAt": "2026-12-03T22:03:13Z",
@@ -20314,14 +20314,21 @@
   },
   "https://www.kamuilantakvimi.com/ilanlar/doganyol-belediye-baskanligi-personel-ilani-iptal-duyurusu-2026-12-04": {
     "status": "pending",
-    "checkedAt": "2026-12-04T01:06:01Z",
+    "checkedAt": "2026-12-04T02:39:18Z",
     "reason": "Doğanyol Belediyesi adına aktarılan iptal haberinin resmî metni bulunamadı. Belediye duyurusu ve Resmî Gazete yeniden kontrol edilecek.",
-    "evidence": "https://www.doganyol.bel.tr/"
+    "evidence": "https://www.doganyol.bel.tr/",
+    "lastAttempt": "İkincil kaynaktaki PDF, belediyenin 21 Ekim tarihli 2676 sayılı yazısına atıf yapıyor. SBB veya belediye alan adında iptal metni doğrulanamadı."
   },
   "https://devletarsivleri.gov.tr/Sayfalar/Haberler/Duyuru.aspx?ID=6347": {
     "status": "ineligible",
     "checkedAt": "2026-12-04T01:40:24Z",
     "reason": "17 Eylül düzeltmesi arşiv uzmanı, büro personeli ve avukat için 2024 KPSSP3 yılına ilişkin.",
     "evidence": "https://devletarsivleri.gov.tr/Sayfalar/Haberler/Duyuru.aspx?ID=6347"
+  },
+  "https://pdb.marmara.edu.tr/notice/universitemiz-sozlesmeli-personel-alimi": {
+    "checkedAt": "2026-12-04T02:39:18Z",
+    "status": "closed",
+    "reason": "26 Ekim ilanının destek ve büro personeli başvuruları sözlü sınav aşamasına geçmiş. Üniversite sınavları 25 ve 26 Kasım için duyurdu.",
+    "evidence": "https://pdb.marmara.edu.tr/notice/universitemiz-26102026-tarihli-sozlesmeli-personel-alim-ilani-sozlu-sinavi-hakkinda"
   }
 }
