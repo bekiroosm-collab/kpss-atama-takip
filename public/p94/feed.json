@@ -1,7 +1,20 @@
 {
   "checkedAt": "2026-11-19T00:01:55+03:00",
-  "coverage": "4 Aralık 2026 saat 20:43 (TSİ). İncelenen kaynaklarda yeni P94 ilanı, önemli düzeltme veya iptal doğrulanamadı. Mucur Belediyesi memur kadrosunda P3, Ula Belediyesi zabıta kadrolarında P93 istiyor. Doğa Koruma ve Millî Parkların temizlik kadroları için P94 ve 140 günlük deneyim şartı resmî ekte yeniden görüldü. 19 Kasım–4 Aralık döneminden 23, 24, 25, 26, 28, 29 ve 30 Kasım ile 3 Aralık çeşitli ilanlar dizinleri okunabildi. Diğer sekiz günlük dizin ve bazı PDF ekleri eksik. Karabağlar Belediyesinin ilan tablosu doğrulanamadı. Çankırı ve Samsun adliyeleri, belediyeler, il özel idareleri, KİT ve üniversiteler için kurum alanlarında ayrıca arama yapıldı. ÖSYM, Kariyer Kapısı, SBB, İŞKUR, ilan.gov.tr, OGM, Nüfus, İçişleri, Adalet ve Yerel Yönetimler ana listelerinin dönem kapsamı eksik.",
+  "coverage": "4 Aralık 2026 saat 21:51 (TSİ). Gerede Belediyesinin bir zabıta memuru alımı belediyenin kadro tablosundan doğrulandı. Başvurular 6–8 Ocak 2027’de şahsen yapılacak. 19 Kasım–4 Aralık döneminde 19, 21, 25, 26, 28 ve 30 Kasım ile 3 ve 4 Aralık çeşitli ilanlar dizinleri bu kontrolde okunabildi. Diğer sekiz gün ve bazı PDF ekleri eksik. Karabağlar Belediyesinin kadro şartları doğrulanamadı. Çankırı ve Samsun adliyeleri, belediyeler, il özel idareleri, KİT ve üniversiteler için ayrıca resmî alan adı araması yapıldı. ÖSYM, Kariyer Kapısı, SBB, İŞKUR, ilan.gov.tr, OGM, Nüfus, İçişleri, Adalet ve Yerel Yönetimler ana listelerinin dönem kapsamı eksik.",
   "notices": [
+    {
+      "id": "gerede-2026-12-zabita-memuru",
+      "title": "Zabıta memuru",
+      "institution": "Gerede Belediyesi",
+      "city": "Bolu",
+      "quota": 1,
+      "year": 2026,
+      "min": 70,
+      "conditions": "Lisenin Halkla İlişkiler, Halkla İlişkiler ve Organizasyon Hizmetleri veya Kimya Teknolojisi alanlarından mezun olmak ve en az B sınıfı ehliyet sahibi olmak gerekir. Kadın ve erkek adaylar başvurabilir. 15 Ocak 2027’deki sınavda 30 yaşını doldurmamış olma şartı vardır. Asgari boy erkeklerde 167 cm, kadınlarda 160 cm’dir. Kilo ile boyun santimetre cinsinden 100’ü aşan kısmı arasındaki fark en fazla 10 olmalıdır. 657 sayılı Kanun’un genel şartları aranır. Başvuru ve boy-kilo ölçümü 6–8 Ocak’ta Gerede Belediyesi İnsan Kaynakları ve Eğitim Müdürlüğünde şahsen yapılır (08.30–12.30 ve 13.30–17.30).",
+      "start": "2027-01-06",
+      "end": "2027-01-08",
+      "url": "https://www.gerede.bel.tr/duyuru/1/72/2026-yili-zabita-memuru-alim-ilani"
+    },
     {
       "id": "selcuk-2026-12-destek-04",
       "title": "Destek personeli (Hizmetli, kod 04)",
