@@ -19887,9 +19887,9 @@
   },
   "https://izmir.bel.tr/tr/Haberler/izmir-de-zabita-alimi-icin-basvurular-basladi/59934/156": {
     "status": "ineligible",
-    "reason": "90 zabıta memurunun 60’ı lisans, 30’u ön lisans mezunlarına ayrılmış.",
+    "reason": "90 zabıta memuru kadrosunun 60’ı lisans, 30’u ön lisans mezunlarına ayrılmış.",
     "evidence": "https://izmir.bel.tr/tr/Haberler/izmir-de-zabita-alimi-icin-basvurular-basladi/59934/156",
-    "checkedAt": "2026-12-03T17:13:51+03:00"
+    "checkedAt": "2026-12-04T01:06:01Z"
   },
   "https://demoapi.karsiyaka.bel.tr/ilan-metni531374101.pdf": {
     "status": "ineligible",
@@ -20096,24 +20096,24 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-2.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T23:46:54Z",
+    "checkedAt": "2026-12-04T01:06:01Z",
     "reason": "Bu ekin metnine doğrudan erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-2.pdf",
-    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bu kontrolde tam metin okunamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-3.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T23:46:54Z",
+    "checkedAt": "2026-12-04T01:06:01Z",
     "reason": "Bu ekin metnine doğrudan erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-3.pdf",
-    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bu kontrolde tam metin okunamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-5.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T23:46:54Z",
+    "checkedAt": "2026-12-04T01:06:01Z",
     "reason": "Bu ekin metnine doğrudan erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-5.pdf",
-    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bu kontrolde tam metin okunamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-7.pdf": {
     "status": "ineligible",
@@ -20123,17 +20123,16 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-9.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T23:46:54Z",
+    "checkedAt": "2026-12-04T01:06:01Z",
     "reason": "Bu ekin metnine doğrudan erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-9.pdf",
-    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bu kontrolde tam metin okunamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-12.pdf": {
-    "status": "pending",
-    "checkedAt": "2026-12-03T23:46:54Z",
-    "reason": "Bu ekin metnine doğrudan erişilemedi.",
-    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-12.pdf",
-    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
+    "status": "ineligible",
+    "checkedAt": "2026-12-04T01:06:01Z",
+    "reason": "Ankara Bilim Üniversitesi 3–17 Aralık tarihli akademik personel ilanında yükseköğrenim şartı arıyor.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-12.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-13.pdf": {
     "status": "ineligible",
@@ -20149,10 +20148,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-16.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T23:46:54Z",
+    "checkedAt": "2026-12-04T01:06:01Z",
     "reason": "Bu ekin metnine doğrudan erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-16.pdf",
-    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bu kontrolde tam metin okunamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-17.pdf": {
     "status": "ineligible",
@@ -20168,17 +20167,17 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-19.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T23:46:54Z",
+    "checkedAt": "2026-12-04T01:06:01Z",
     "reason": "Bu ekin metnine doğrudan erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-19.pdf",
-    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bu kontrolde tam metin okunamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-20.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T23:46:54Z",
+    "checkedAt": "2026-12-04T01:06:01Z",
     "reason": "Bu ekin metnine doğrudan erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-20.pdf",
-    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bu kontrolde tam metin okunamadı."
   },
   "https://igdir.adalet.gov.tr/amp/sozlesmeli-teknisyen-ziraat-sozlu-mulakat-sinavina-iliskin-duyuru": {
     "status": "closed",
@@ -20236,17 +20235,17 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4.htm": {
     "status": "pending",
-    "checkedAt": "2026-12-03T23:46:54Z",
+    "checkedAt": "2026-12-04T01:06:01Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4.htm",
     "reason": "Tam dizin veya toplu sayı okunamadı. 16 numaralı personel alım eki ayrıca doğrulandı.",
-    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bu kontrolde tam metin okunamadı."
   },
   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-03T23:46:54Z",
+    "checkedAt": "2026-12-04T01:06:01Z",
     "evidence": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204.pdf",
     "reason": "Tam dizin veya toplu sayı okunamadı. 16 numaralı personel alım eki ayrıca doğrulandı.",
-    "lastAttempt": "Bu kontrolde bağlantıdan yeni bir P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bu kontrolde tam metin okunamadı."
   },
   "https://www.dap.gov.tr/duyuru/dicle-kalkinma-ajansi-personel-alim-ilani-4027/": {
     "checkedAt": "2026-12-03T22:03:13Z",
@@ -20313,5 +20312,11 @@
     "reason": "450 eğitim personeli için öğretim üyeliği, Bakanlıkta doktora veya üstü akademik unvan, uzman öğretmenlik veya başöğretmenlik şartlarından biri aranıyor.",
     "evidence": "https://www.meb.gov.tr/milli-egitim-akademisine-sozlesmeli-egitim-personeli-alimi-icin-kilavuz-yayimlandi/haber/42719/tr",
     "checkedAt": "2026-12-03T23:46:54Z"
+  },
+  "https://www.kamuilantakvimi.com/ilanlar/doganyol-belediye-baskanligi-personel-ilani-iptal-duyurusu-2026-12-04": {
+    "status": "pending",
+    "checkedAt": "2026-12-04T01:06:01Z",
+    "reason": "Doğanyol Belediyesi adına aktarılan iptal haberinin resmî metni bulunamadı. Belediye duyurusu ve Resmî Gazete yeniden kontrol edilecek.",
+    "evidence": "https://www.doganyol.bel.tr/"
   }
 }
