@@ -1337,11 +1337,11 @@
     "lastAttempt": "Bakanlığın 25 Aralık 2023 tarihli geçmiş sınav veya yerleştirme duyurusu."
   },
   "https://www.aile.gov.tr/duyurular/facility-for-refugees-in-turkey-frit-ii-projesi-danisman-personel-alim-ilani/": {
-    "status": "pending",
-    "checkedAt": "2026-11-27T18:59:52Z",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "checkedAt": "2026-12-04T22:48:47Z",
+    "reason": "Aralık 2023 tarihli FRIT II proje danışmanı ilanı.",
     "evidence": "https://www.aile.gov.tr/duyurular/facility-for-refugees-in-turkey-frit-ii-projesi-danisman-personel-alim-ilani/",
-    "lastAttempt": "Arşiv duyurusu Aralık 2023 tarihli. İlan ekindeki şartlar ayrıca incelenecek."
+    "lastAttempt": "Aralık 2023 tarihli FRIT II proje danışmanı ilanı."
   },
   "https://www.aile.gov.tr/duyurular/2431-sozlesmeli-personel-alimi-yedek-yerlestirme/": {
     "status": "closed",
@@ -1512,11 +1512,11 @@
     "lastAttempt": "Güncel başvuru ve kadro şartları bu kontrolde doğrulanamadı."
   },
   "https://www.aile.gov.tr/duyurular/aile-ve-sosyal-hizmetler-bakanligi-sozlesmeli-personel-alimi-tercih-duyurusu/": {
-    "status": "pending",
-    "checkedAt": "2026-11-27T18:59:52Z",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "status": "closed",
+    "checkedAt": "2026-12-04T22:48:47Z",
+    "reason": "Tercih süresi 27 Mayıs 2022 tarihinde sona erdi.",
     "evidence": "https://www.aile.gov.tr/duyurular/aile-ve-sosyal-hizmetler-bakanligi-sozlesmeli-personel-alimi-tercih-duyurusu/",
-    "lastAttempt": "Güncel başvuru ve kadro şartları bu kontrolde doğrulanamadı."
+    "lastAttempt": "Tercih süresi 27 Mayıs 2022 tarihinde sona erdi."
   },
   "https://www.aile.gov.tr/duyurular/sozlesmeli-personel-alimi-sozlu-sinavi-sonuc-duyurusu/": {
     "status": "closed",
@@ -3081,10 +3081,10 @@
   },
   "https://bakka.gov.tr/duyuru/dogu-karadeniz-kalkinma-ajansi-personel-alim-ilani": {
     "status": "pending",
-    "checkedAt": "2026-11-28T03:41:29Z",
+    "checkedAt": "2026-12-04T22:48:47Z",
     "reason": "Bu kontrolde açık bir P94 kadrosu ile başvuru süresi birlikte doğrulanamadı.",
     "evidence": "https://bakka.gov.tr/duyuru/dogu-karadeniz-kalkinma-ajansi-personel-alim-ilani",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ile başvuru süresi birlikte doğrulanamadı."
+    "lastAttempt": "Yeniden kontrol edildi. Hâlen açık bir P94 başvurusu doğrulanamadı."
   },
   "https://bakka.gov.tr/duyuru/zafer-kalkinma-ajansi-personel-alim-ilani": {
     "status": "ineligible",
@@ -3095,10 +3095,10 @@
   },
   "https://bakka.gov.tr/duyuru/orta-anadolu-kalkinma-ajansi-personel-alim-ilani-15246": {
     "status": "pending",
-    "checkedAt": "2026-11-28T03:41:29Z",
+    "checkedAt": "2026-12-04T22:48:47Z",
     "reason": "Bu kontrolde açık bir P94 kadrosu ile başvuru süresi birlikte doğrulanamadı.",
     "evidence": "https://bakka.gov.tr/duyuru/orta-anadolu-kalkinma-ajansi-personel-alim-ilani-15246",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ile başvuru süresi birlikte doğrulanamadı."
+    "lastAttempt": "Yeniden kontrol edildi. Hâlen açık bir P94 başvurusu doğrulanamadı."
   },
   "https://bakka.gov.tr/duyuru/istanbul-kalkinma-ajansi-personel-alim-ilani-15245": {
     "status": "closed",
@@ -3123,10 +3123,10 @@
   },
   "https://bakka.gov.tr/duyuru/bati-akdeniz-kalkinma-ajansi-personel-alimi-ilani-15234": {
     "status": "pending",
-    "checkedAt": "2026-11-28T03:41:29Z",
+    "checkedAt": "2026-12-04T22:48:47Z",
     "reason": "Bu kontrolde açık bir P94 kadrosu ile başvuru süresi birlikte doğrulanamadı.",
     "evidence": "https://bakka.gov.tr/duyuru/bati-akdeniz-kalkinma-ajansi-personel-alimi-ilani-15234",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ile başvuru süresi birlikte doğrulanamadı."
+    "lastAttempt": "Yeniden kontrol edildi. Hâlen açık bir P94 başvurusu doğrulanamadı."
   },
   "https://www.bafra.bel.tr/Sayfa/619b74dbfdcac10e2ce3973f/Bafra-Belediyesi-Muhendis-Sehir-ve-Bolge-Plancisi-Mimar-Sosyal-Hizmet-Uzmani-Memur-Tahsildar-ve-Zabita-Memuru-Sozlu-Sinava-Katilmaya-Hak-Kazananlar-Listesi": {
     "status": "ineligible",
@@ -3194,11 +3194,11 @@
     "lastAttempt": "Kurum bağlantısı açılamadı. Sonraki kontrolde yeniden incelenecek."
   },
   "https://avrasya.edu.tr/2026/09/12-09-2026-tarih-ve-33368-sayili-resmi-gazetede-yayinlanan-akademik-personel-alim-ilani-hk/": {
-    "status": "pending",
-    "checkedAt": "2026-11-28T01:50:59Z",
-    "reason": "Bu kontrolde güncel başvuru dönemi ve P94 şartını birlikte gösteren resmî metin doğrulanamadı.",
+    "status": "ineligible",
+    "checkedAt": "2026-12-04T22:48:47Z",
+    "reason": "Üniversitenin akademik personel alım duyurusu.",
     "evidence": "https://avrasya.edu.tr/2026/09/12-09-2026-tarih-ve-33368-sayili-resmi-gazetede-yayinlanan-akademik-personel-alim-ilani-hk/",
-    "lastAttempt": "Bu kontrolde güncel başvuru dönemi ve P94 şartını birlikte gösteren resmî metin doğrulanamadı."
+    "lastAttempt": "Üniversitenin akademik personel alım duyurusu."
   },
   "https://www.ab.gov.tr/54287.html": {
     "status": "ineligible",
@@ -3517,10 +3517,10 @@
   },
   "https://bakka.gov.tr/duyuru/karacag-kalkinma-ajansi-personel-alim-ilani": {
     "status": "pending",
-    "checkedAt": "2026-11-28T03:41:29Z",
+    "checkedAt": "2026-12-04T22:48:47Z",
     "reason": "Bu kontrolde açık bir P94 kadrosu ile başvuru süresi birlikte doğrulanamadı.",
     "evidence": "https://bakka.gov.tr/duyuru/karacag-kalkinma-ajansi-personel-alim-ilani",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ile başvuru süresi birlikte doğrulanamadı."
+    "lastAttempt": "Yeniden kontrol edildi. Hâlen açık bir P94 başvurusu doğrulanamadı."
   },
   "https://batman.edu.tr/duyurular/sozlesmeli-personel-alim-ilani---on-degerlendirme-sonuclari-2026-1/19877": {
     "status": "closed",
@@ -4109,9 +4109,9 @@
   "https://www.cag.edu.tr/tr/duyurular/akademik-personel-alimi-25": {
     "status": "pending",
     "reason": "Bu kontrolde güncel başvuru dönemi ve P94 şartını birlikte gösteren resmî metin doğrulanamadı.",
-    "checkedAt": "2026-11-28T01:50:59Z",
+    "checkedAt": "2026-12-04T22:48:47Z",
     "evidence": "https://www.cag.edu.tr/tr/duyurular/akademik-personel-alimi-25",
-    "lastAttempt": "Bu kontrolde güncel başvuru dönemi ve P94 şartını birlikte gösteren resmî metin doğrulanamadı."
+    "lastAttempt": "Yeniden kontrol edildi. Hâlen açık bir P94 başvurusu doğrulanamadı."
   },
   "https://www.caglayancerit.bel.tr/caglayancerit-belediyesi-memur-alimi-sonuclari": {
     "status": "closed",
@@ -5106,44 +5106,44 @@
   "https://www.dap.gov.tr/duyuru/mevlana-kalkinma-ajansi-mevka-personel-alim-ilani-4025/": {
     "status": "pending",
     "reason": "Bu adresteki resmî metin okunamadı. Bağlantı yeniden denenecek.",
-    "checkedAt": "2026-11-28T05:26:24Z",
+    "checkedAt": "2026-12-04T22:48:47Z",
     "evidence": "https://www.dap.gov.tr/duyuru/mevlana-kalkinma-ajansi-mevka-personel-alim-ilani-4025/",
-    "lastAttempt": "Bu adresteki resmî metin okunamadı. Bağlantı yeniden denenecek."
+    "lastAttempt": "Yeniden kontrol edildi. Hâlen açık bir P94 başvurusu doğrulanamadı."
   },
   "https://www.dap.gov.tr/duyuru/dogu-marmara-kalkinma-ajansi-marka-personel-alim-ilani-4024/": {
-    "status": "pending",
-    "reason": "Bu adresteki resmî metin okunamadı. Bağlantı yeniden denenecek.",
-    "checkedAt": "2026-11-28T05:26:24Z",
-    "evidence": "https://www.dap.gov.tr/duyuru/dogu-marmara-kalkinma-ajansi-marka-personel-alim-ilani-4024/",
-    "lastAttempt": "Bu adresteki resmî metin okunamadı. Bağlantı yeniden denenecek."
+    "status": "closed",
+    "reason": "Ajansın ilan ekinde son başvuru 27 Ekim 2026 saat 23.59.",
+    "checkedAt": "2026-12-04T22:48:47Z",
+    "evidence": "https://www.dap.gov.tr/Dosya/WU5X62FO_marka.pdf",
+    "lastAttempt": "Ajansın ilan ekinde son başvuru 27 Ekim 2026 saat 23.59."
   },
   "https://www.dap.gov.tr/duyuru/tc-bati-akdeniz-kalkinma-ajansi-baka-personel-alim-ilani-4023/": {
     "status": "pending",
     "reason": "Bu adresteki resmî metin okunamadı. Bağlantı yeniden denenecek.",
-    "checkedAt": "2026-11-28T05:26:24Z",
+    "checkedAt": "2026-12-04T22:48:47Z",
     "evidence": "https://www.dap.gov.tr/duyuru/tc-bati-akdeniz-kalkinma-ajansi-baka-personel-alim-ilani-4023/",
-    "lastAttempt": "Bu adresteki resmî metin okunamadı. Bağlantı yeniden denenecek."
+    "lastAttempt": "Yeniden kontrol edildi. Hâlen açık bir P94 başvurusu doğrulanamadı."
   },
   "https://www.dap.gov.tr/duyuru/bursa-eskisehir-bilecik-kalkinma-ajansi-bebka-personel-alim-ilani-3021/": {
     "status": "pending",
     "reason": "Bu adresteki resmî metin okunamadı. Bağlantı yeniden denenecek.",
-    "checkedAt": "2026-11-28T05:26:24Z",
+    "checkedAt": "2026-12-04T22:48:47Z",
     "evidence": "https://www.dap.gov.tr/duyuru/bursa-eskisehir-bilecik-kalkinma-ajansi-bebka-personel-alim-ilani-3021/",
-    "lastAttempt": "Bu adresteki resmî metin okunamadı. Bağlantı yeniden denenecek."
+    "lastAttempt": "Yeniden kontrol edildi. Hâlen açık bir P94 başvurusu doğrulanamadı."
   },
   "https://www.dap.gov.tr/duyuru/ahiler-kalkinma-ajansi-ahika-personel-alim-ilani-basvuru-suresi-uzatildi-2019/": {
-    "status": "pending",
-    "reason": "Bu adresteki resmî metin okunamadı. Bağlantı yeniden denenecek.",
-    "checkedAt": "2026-11-28T05:26:24Z",
-    "evidence": "https://www.dap.gov.tr/duyuru/ahiler-kalkinma-ajansi-ahika-personel-alim-ilani-basvuru-suresi-uzatildi-2019/",
-    "lastAttempt": "Bu adresteki resmî metin okunamadı. Bağlantı yeniden denenecek."
+    "status": "closed",
+    "reason": "Uzatma duyurusuna göre son başvuru 22 Mayıs 2026 saat 23.59.",
+    "checkedAt": "2026-12-04T22:48:47Z",
+    "evidence": "https://www.dap.gov.tr/Dosya/BR9U68UK_ahiler2.pdf",
+    "lastAttempt": "Uzatma duyurusuna göre son başvuru 22 Mayıs 2026 saat 23.59."
   },
   "https://www.dap.gov.tr/duyuru/karacadag-kalkinma-ajansi-personel-alim-ilani-2020/": {
     "status": "pending",
     "reason": "Bu adresteki resmî metin okunamadı. Bağlantı yeniden denenecek.",
-    "checkedAt": "2026-11-28T05:26:24Z",
+    "checkedAt": "2026-12-04T22:48:47Z",
     "evidence": "https://www.dap.gov.tr/duyuru/karacadag-kalkinma-ajansi-personel-alim-ilani-2020/",
-    "lastAttempt": "Bu adresteki resmî metin okunamadı. Bağlantı yeniden denenecek."
+    "lastAttempt": "Yeniden kontrol edildi. Hâlen açık bir P94 başvurusu doğrulanamadı."
   },
   "https://www.dap.gov.tr/duyuru/mevlana-kalkinma-ajansi-mevka-personel-alim-ilani-basvuru-suresi-uzatildi-2015/": {
     "status": "pending",
@@ -5155,9 +5155,9 @@
   "https://www.dap.gov.tr/duyuru/firat-kalkinma-ajansi-personel-alim-ilani-basvuru-suresi-uzatildi-2014/": {
     "status": "pending",
     "reason": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-27T21:14:12Z",
+    "checkedAt": "2026-12-04T22:48:47Z",
     "evidence": "https://www.dap.gov.tr/duyuru/firat-kalkinma-ajansi-personel-alim-ilani-basvuru-suresi-uzatildi-2014/",
-    "lastAttempt": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek."
+    "lastAttempt": "Yeniden kontrol edildi. Hâlen açık bir P94 başvurusu doğrulanamadı."
   },
   "https://www.dap.gov.tr/duyuru/bati-karadeniz-kalkinma-ajansi-bakka-personel-alim-ilani-2017/": {
     "status": "pending",
@@ -7283,10 +7283,10 @@
   },
   "https://www.karacadag.gov.tr/duyuru/27461/t-c-firat-kalkinma-ajansi-personel-alim-ilani/": {
     "status": "pending",
-    "reason": "Bu bağlantıdan güncel P94 kadrosu ve başvuru tarihleri birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-27T21:14:12Z",
+    "reason": "Asıl ilanda son başvuru 18 Mart 2026. Ayrı süre uzatımı duyurusunun son tarihi doğrulanamadı.",
+    "checkedAt": "2026-12-04T22:48:47Z",
     "evidence": "https://www.karacadag.gov.tr/duyuru/27461/t-c-firat-kalkinma-ajansi-personel-alim-ilani/",
-    "lastAttempt": "Bu bağlantıdan güncel P94 kadrosu ve başvuru tarihleri birlikte doğrulanamadı."
+    "lastAttempt": "Asıl ilanda son başvuru 18 Mart 2026. Ayrı süre uzatımı duyurusunun son tarihi doğrulanamadı."
   },
   "https://www.karacadag.gov.tr/duyuru/27460/tc-bati-akdeniz-kalkinma-ajansi-baka-personel-alim-ilani/": {
     "status": "closed",
@@ -14003,23 +14003,23 @@
   "https://www.uak.gov.tr/announcements/sozlesmeli-personel-alim-ilani-sonuclarina-iliskin-yedek-aday-duyurusu-drUJG": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-04T22:48:47Z",
     "evidence": "https://www.uak.gov.tr/announcements/sozlesmeli-personel-alim-ilani-sonuclarina-iliskin-yedek-aday-duyurusu-drUJG",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "Yeniden kontrol edildi. Hâlen açık bir P94 başvurusu doğrulanamadı."
   },
   "https://www.uak.gov.tr/announcements/sozlesmeli-personel-alim-ilani-sonuclarina-iliskin-yedek-aday-duyurusu-STsng": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-04T22:48:47Z",
     "evidence": "https://www.uak.gov.tr/announcements/sozlesmeli-personel-alim-ilani-sonuclarina-iliskin-yedek-aday-duyurusu-STsng",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "Yeniden kontrol edildi. Hâlen açık bir P94 başvurusu doğrulanamadı."
   },
   "https://www.uak.gov.tr/announcements/sozlesmeli-personel-alim-ilani-sonuclari-vPelW": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-04T22:48:47Z",
     "evidence": "https://www.uak.gov.tr/announcements/sozlesmeli-personel-alim-ilani-sonuclari-vPelW",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "Yeniden kontrol edildi. Hâlen açık bir P94 başvurusu doğrulanamadı."
   },
   "https://www.uak.gov.tr/announcements/sozlesmeli-personel-alimina-iliskin-duyuru-4COX4": {
     "status": "pending",
@@ -15396,10 +15396,10 @@
   },
   "https://www.azdavay.bel.tr/IcerikDetayi/PERSONEL-ALIMI-ILANI/1599": {
     "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "reason": "14 Ekim tarihli belediye şirketi işçi alımında P94 şartı ve güncel son başvuru tarihi doğrulanamadı.",
     "evidence": "https://www.azdavay.bel.tr/IcerikDetayi/PERSONEL-ALIMI-ILANI/1599",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-04T22:48:47Z",
+    "lastAttempt": "14 Ekim tarihli belediye şirketi işçi alımında P94 şartı ve güncel son başvuru tarihi doğrulanamadı."
   },
   "https://www.azdavay.bel.tr/IcerikDetayi/KURUM-DISI-KAMU-ISCI-ALIM-ILAN-FORMU/1594": {
     "status": "pending",
@@ -20000,10 +20000,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-14.pdf": {
     "status": "ineligible",
-    "checkedAt": "2026-12-04T17:43:39Z",
-    "reason": "Mucur Belediyesinin tek memur kadrosu için lisans mezuniyeti, B ehliyeti ve P3 türünde en az 55 puan aranıyor.",
+    "checkedAt": "2026-12-04T22:48:47Z",
+    "reason": "Mucur Belediyesinin tek memur kadrosu için işletme, istatistik veya iktisat lisans mezuniyeti, B sınıfı sürücü belgesi ve en az 55 KPSS P3 puanı gerekiyor.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-14.pdf",
-    "lastAttempt": "Mucur Belediyesinin tek memur kadrosu için lisans mezuniyeti, B ehliyeti ve P3 türünde en az 55 puan aranıyor."
+    "lastAttempt": "3 Aralık tarihli kadro tablosu yeniden okundu."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261108-4-8.pdf": {
     "checkedAt": "2026-12-03T05:43:51Z",
