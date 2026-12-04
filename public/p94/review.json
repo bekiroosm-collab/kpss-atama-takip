@@ -125,8 +125,8 @@
     "status": "pending",
     "reason": "Karabağlar Belediyesi ilanında ayrıntı alanları boş. Belediye ilan metni doğrulanamadı.",
     "evidence": "https://kariyerkapisi.gov.tr/IlanDetay?i=9ff8772a-9434-42fb-84ad-f8080f79640d",
-    "checkedAt": "2026-12-04T16:18:17Z",
-    "lastAttempt": "İlanın başvuru şartları bu turda doğrulanamadı."
+    "checkedAt": "2026-12-04T16:51:07Z",
+    "lastAttempt": "İki çevre mühendisi için Kariyer Kapısı kaydında şart alanları boş. Belediyenin eski zabıta ilanı ayrı bir alıma ait."
   },
   "https://kariyerkapisi.gov.tr/IlanDetay?i=35749108-46fb-4b62-bc89-3700f1525802": {
     "status": "ineligible",
@@ -6586,10 +6586,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261120-4-20.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T16:18:17Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261120-4-20.pdf",
-    "lastAttempt": "Ekin tam metni bu turda doğrulanamadı."
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://oka.gov.tr/tr/duyuru/orta-karadeniz-kalkinma-ajansi-oka-personel-alimi-duyurusu": {
     "status": "ineligible",
@@ -11528,9 +11528,9 @@
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261121-4-8.pdf": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-04T16:18:17Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261121-4-8.pdf",
-    "lastAttempt": "Ekin tam metni bu turda doğrulanamadı."
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261121-4-9.pdf": {
     "status": "ineligible",
@@ -11542,9 +11542,9 @@
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261121-4-10.pdf": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-04T16:18:17Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261121-4-10.pdf",
-    "lastAttempt": "Ekin tam metni bu turda doğrulanamadı."
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://www.batman.bel.tr/duyuru/batman-belediyesi-personel-a-s-kapsaminda-personel-alimi": {
     "status": "ineligible",
@@ -15454,8 +15454,8 @@
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261122-4-3.pdf",
-    "checkedAt": "2026-12-04T16:18:17Z",
-    "lastAttempt": "Dokuz sayfalık ekte yalnızca ilan numaraları metin olarak okunabildi."
+    "checkedAt": "2026-12-04T16:51:07Z",
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://www.basciftlik.bel.tr/birim/zabita-amirligi": {
     "status": "ineligible",
@@ -20104,17 +20104,17 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-3.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T16:18:17Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "reason": "Bu kontrolde ekin tam metni doğrulanamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-3.pdf",
-    "lastAttempt": "Ekin tam metni bu turda doğrulanamadı."
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-5.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T16:18:17Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "reason": "Bu kontrolde ekin tam metni doğrulanamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-5.pdf",
-    "lastAttempt": "Ekin tam metni bu turda doğrulanamadı."
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-7.pdf": {
     "status": "ineligible",
@@ -20173,10 +20173,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-20.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T16:18:17Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "reason": "Bu kontrolde ekin tam metni doğrulanamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-20.pdf",
-    "lastAttempt": "Ekin tam metni bu turda doğrulanamadı."
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://igdir.adalet.gov.tr/amp/sozlesmeli-teknisyen-ziraat-sozlu-mulakat-sinavina-iliskin-duyuru": {
     "status": "closed",
@@ -20399,10 +20399,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-12.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T16:18:17Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "reason": "Bu kontrolde ekin tam metni doğrulanamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-12.pdf",
-    "lastAttempt": "Ekin tam metni bu turda doğrulanamadı."
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-13.pdf": {
     "status": "ineligible",
@@ -20451,10 +20451,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-21.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T16:18:17Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "reason": "Bu kontrolde ekin tam metni doğrulanamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-21.pdf",
-    "lastAttempt": "Ekin tam metni bu turda doğrulanamadı."
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-22.pdf": {
     "status": "ineligible",
@@ -20469,11 +20469,11 @@
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-23.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-24.pdf": {
-    "status": "pending",
-    "checkedAt": "2026-12-04T16:18:17Z",
-    "reason": "Bu kontrolde ekin tam metni doğrulanamadı.",
+    "status": "ineligible",
+    "checkedAt": "2026-12-04T16:51:07Z",
+    "reason": "Karadeniz Teknik Üniversitesinin altı sayfalık eki öğretim üyesi alımıdır.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-24.pdf",
-    "lastAttempt": "Ekin tam metni bu turda doğrulanamadı."
+    "lastAttempt": "Karadeniz Teknik Üniversitesinin altı sayfalık eki öğretim üyesi alımıdır."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-25.pdf": {
     "status": "ineligible",
@@ -20484,10 +20484,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-26.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T16:18:17Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "reason": "Bu kontrolde ekin tam metni doğrulanamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-26.pdf",
-    "lastAttempt": "Ekin tam metni bu turda doğrulanamadı."
+    "lastAttempt": "Taranmış ekte ilan numaraları okunabiliyor. Tüm ilanların kapsamı doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-27.pdf": {
     "status": "ineligible",
@@ -20520,18 +20520,18 @@
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261123-4-9.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261126-4-6.pdf": {
-    "status": "pending",
-    "checkedAt": "2026-12-04T16:18:17Z",
-    "reason": "Dizinde kurum adı görüldü. Bağlı ilanın metni okunamadı.",
+    "status": "ineligible",
+    "checkedAt": "2026-12-04T16:51:07Z",
+    "reason": "Resmî Gazete eki ihalelere katılmaktan yasaklama kararıdır.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261126-4-6.pdf",
-    "lastAttempt": "Ekin tam metni bu turda doğrulanamadı."
+    "lastAttempt": "Resmî Gazete eki ihalelere katılmaktan yasaklama kararıdır."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261126-4-14.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T16:18:17Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "reason": "Dizinde kurum adı görüldü. Bağlı ilanın metni okunamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261126-4-14.pdf",
-    "lastAttempt": "Ekin tam metni bu turda doğrulanamadı."
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261127-4-6.pdf": {
     "status": "ineligible",
@@ -20559,28 +20559,32 @@
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261127-4-12.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261201-4-3.pdf": {
-    "status": "pending",
-    "checkedAt": "2026-12-04T05:36:21Z",
-    "reason": "Dizinde kurum adı görüldü. Bağlı ilanın metni okunamadı.",
-    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261201-4-3.pdf"
+    "status": "ineligible",
+    "checkedAt": "2026-12-04T16:51:07Z",
+    "reason": "Resmî Gazete eki ihalelere katılmaktan yasaklama kararıdır.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261201-4-3.pdf",
+    "lastAttempt": "Resmî Gazete eki ihalelere katılmaktan yasaklama kararıdır."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261201-4-7.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T05:36:21Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "reason": "Dizinde kurum adı görüldü. Bağlı ilanın metni okunamadı.",
-    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261201-4-7.pdf"
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261201-4-7.pdf",
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261201-4-9.pdf": {
-    "status": "pending",
-    "checkedAt": "2026-12-04T05:36:21Z",
-    "reason": "Dizinde kurum adı görüldü. Bağlı ilanın metni okunamadı.",
-    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261201-4-9.pdf"
+    "status": "ineligible",
+    "checkedAt": "2026-12-04T16:51:07Z",
+    "reason": "40 Devlet Gelir Uzman Yardımcısı için en az dört yıllık lisans mezuniyeti ve KPSS A grubu puanı aranıyor.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261201-4-9.pdf",
+    "lastAttempt": "40 Devlet Gelir Uzman Yardımcısı için en az dört yıllık lisans mezuniyeti ve KPSS A grubu puanı aranıyor."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261201-4-11.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T05:36:21Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "reason": "Dizinde kurum adı görüldü. Bağlı ilanın metni okunamadı.",
-    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261201-4-11.pdf"
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261201-4-11.pdf",
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-1.pdf": {
     "status": "ineligible",
@@ -20602,15 +20606,17 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-9.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T05:36:21Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "reason": "Dizinde kurum adı görüldü. Bağlı ilanın metni okunamadı.",
-    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-9.pdf"
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-9.pdf",
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-14.pdf": {
-    "status": "pending",
-    "checkedAt": "2026-12-04T05:36:21Z",
-    "reason": "Dizinde kurum adı görüldü. Bağlı ilanın metni okunamadı.",
-    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-14.pdf"
+    "status": "ineligible",
+    "checkedAt": "2026-12-04T16:51:07Z",
+    "reason": "Resmî Gazete eki ihalelere katılmaktan yasaklama kararıdır.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-14.pdf",
+    "lastAttempt": "Resmî Gazete eki ihalelere katılmaktan yasaklama kararıdır."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-16.pdf": {
     "status": "ineligible",
@@ -20620,9 +20626,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-17.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-04T05:36:21Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "reason": "Dizinde kurum adı görüldü. Bağlı ilanın metni okunamadı.",
-    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-17.pdf"
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-17.pdf",
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-18.pdf": {
     "status": "ineligible",
@@ -20631,11 +20638,11 @@
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-18.pdf"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261124-4-3.pdf": {
-    "checkedAt": "2026-12-04T16:18:17Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261124-4-3.pdf",
     "status": "pending",
     "reason": "Ekin kapsamı ve varsa kadro şartları tam metinden doğrulanamadı.",
-    "lastAttempt": "Ekin tam metni bu turda doğrulanamadı."
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261124-4-5.pdf": {
     "checkedAt": "2026-12-04T08:15:23Z",
@@ -20652,11 +20659,11 @@
     "lastAttempt": "20 uzman yardımcısı kadrosunun tamamı için en az dört yıllık lisans mezuniyeti şartı var."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261124-4-10.pdf": {
-    "checkedAt": "2026-12-04T13:37:18Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261124-4-10.pdf",
     "status": "pending",
     "reason": "Ekin kapsamı ve varsa kadro şartları tam metinden doğrulanamadı.",
-    "lastAttempt": "Taranmış ekin bütün ilanları metinden doğrulanamadı."
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261126-4-7.pdf": {
     "checkedAt": "2026-12-04T08:15:23Z",
@@ -20666,11 +20673,11 @@
     "lastAttempt": "Yapı denetim kuruluşuna ilişkin karar."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261126-4-18.pdf": {
-    "checkedAt": "2026-12-04T16:18:17Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261126-4-18.pdf",
     "status": "pending",
     "reason": "Ekin kapsamı ve varsa kadro şartları tam metinden doğrulanamadı.",
-    "lastAttempt": "Ekin tam metni bu turda doğrulanamadı."
+    "lastAttempt": "Taranmış ekte ilan numaraları okunabiliyor. Tüm ilanların kapsamı doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261127-4-1.pdf": {
     "checkedAt": "2026-12-04T13:37:18Z",
@@ -20694,18 +20701,18 @@
     "lastAttempt": "İhalelere katılmaktan yasaklama kararları."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261127-4-5.pdf": {
-    "checkedAt": "2026-12-04T13:37:18Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261127-4-5.pdf",
     "status": "pending",
     "reason": "Ekin kapsamı ve varsa kadro şartları tam metinden doğrulanamadı.",
-    "lastAttempt": "PDF bağlantısı açılamadı."
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261127-4-14.pdf": {
-    "checkedAt": "2026-12-04T13:37:18Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261127-4-14.pdf",
     "status": "pending",
     "reason": "Ekin kapsamı ve varsa kadro şartları tam metinden doğrulanamadı.",
-    "lastAttempt": "Taranmış ekin bütün ilanları metinden doğrulanamadı."
+    "lastAttempt": "Taranmış ekte ilan numaraları okunabiliyor. Tüm ilanların kapsamı doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261127-4-15.pdf": {
     "checkedAt": "2026-12-04T13:37:18Z",
@@ -20778,11 +20785,11 @@
     "lastAttempt": "55 rekabet uzman yardımcısının tamamı için dört yıllık yükseköğrenim şartı var."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261128-4-10.pdf": {
-    "checkedAt": "2026-12-04T16:18:17Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261128-4-10.pdf",
     "status": "pending",
     "reason": "Ekin kapsamı ve varsa kadro şartları tam metinden doğrulanamadı.",
-    "lastAttempt": "Ekin tam metni bu turda doğrulanamadı."
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261128-4-11.pdf": {
     "checkedAt": "2026-12-04T08:15:23Z",
@@ -20870,9 +20877,9 @@
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261125-4-11.pdf": {
     "status": "pending",
     "reason": "Ekin kapsamı tam metinden doğrulanamadı.",
-    "checkedAt": "2026-12-04T13:37:18Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261125-4-11.pdf",
-    "lastAttempt": "Taranmış ekin bütün ilanları metinden doğrulanamadı."
+    "lastAttempt": "Taranmış ekte ilan numaraları okunabiliyor. Tüm ilanların kapsamı doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-1.pdf": {
     "status": "ineligible",
@@ -20891,9 +20898,9 @@
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-3.pdf": {
     "status": "pending",
     "reason": "Ekin kapsamı tam metinden doğrulanamadı.",
-    "checkedAt": "2026-12-04T13:37:18Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-3.pdf",
-    "lastAttempt": "PDF bağlantısı açılamadı."
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-4.pdf": {
     "status": "ineligible",
@@ -20968,44 +20975,44 @@
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-4.pdf": {
     "status": "pending",
     "reason": "Ekin kapsamı tam metinden doğrulanamadı.",
-    "checkedAt": "2026-12-04T09:34:31Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-4.pdf",
-    "lastAttempt": "Ekin kapsamı tam metinden doğrulanamadı."
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-5.pdf": {
     "status": "pending",
     "reason": "Ekin kapsamı tam metinden doğrulanamadı.",
-    "checkedAt": "2026-12-04T09:34:31Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-5.pdf",
-    "lastAttempt": "Ekin kapsamı tam metinden doğrulanamadı."
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-6.pdf": {
     "status": "pending",
     "reason": "Ekin kapsamı tam metinden doğrulanamadı.",
-    "checkedAt": "2026-12-04T09:34:31Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-6.pdf",
-    "lastAttempt": "Ekin kapsamı tam metinden doğrulanamadı."
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-7.pdf": {
     "status": "pending",
     "reason": "Ekin kapsamı tam metinden doğrulanamadı.",
-    "checkedAt": "2026-12-04T09:34:31Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-7.pdf",
-    "lastAttempt": "Ekin kapsamı tam metinden doğrulanamadı."
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-8.pdf": {
     "status": "pending",
     "reason": "Ekin kapsamı tam metinden doğrulanamadı.",
-    "checkedAt": "2026-12-04T09:34:31Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-8.pdf",
-    "lastAttempt": "Ekin kapsamı tam metinden doğrulanamadı."
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-10.pdf": {
-    "status": "pending",
-    "reason": "Ekin kapsamı tam metinden doğrulanamadı.",
-    "checkedAt": "2026-12-04T09:34:31Z",
+    "status": "ineligible",
+    "reason": "Resmî Gazete eki ihalelere katılmaktan yasaklama kararıdır.",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-10.pdf",
-    "lastAttempt": "Ekin kapsamı tam metinden doğrulanamadı."
+    "lastAttempt": "Resmî Gazete eki ihalelere katılmaktan yasaklama kararıdır."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-11.pdf": {
     "status": "ineligible",
@@ -21031,9 +21038,9 @@
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261123-4-1.pdf": {
     "status": "pending",
     "reason": "Ekin içeriği bu kontrolde doğrulanamadı.",
-    "checkedAt": "2026-12-04T13:37:18Z",
+    "checkedAt": "2026-12-04T16:51:07Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261123-4-1.pdf",
-    "lastAttempt": "PDF bağlantısı açılamadı."
+    "lastAttempt": "PDF bağlantısından içerik doğrulanamadı."
   },
   "https://personel.gop.edu.tr/duyuruDetay.aspx?d=tr-TR&id=55451&m=duyuru_detay&mk=36044": {
     "status": "ineligible",
