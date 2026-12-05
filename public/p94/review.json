@@ -8296,11 +8296,11 @@
     "evidence": "https://www.kmu.edu.tr/duyuru/17977/universitemiz-birimlerine-14122020-tarihli-sozlesmeli-personel-alim-ilani/tr"
   },
   "https://www.kmu.edu.tr/duyuru/17682/20202021-egitimogretim-yili-guz-yariyili-lisansustu-programlara-giris-sinavi-hakkinda/tr": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "2020–2021 lisansüstü eğitim giriş sınavına ilişkin duyuru.",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://www.kmu.edu.tr/duyuru/17682/20202021-egitimogretim-yili-guz-yariyili-lisansustu-programlara-giris-sinavi-hakkinda/tr",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "2020–2021 lisansüstü eğitim giriş sınavına ilişkin duyuru."
   },
   "https://www.kmu.edu.tr/duyuru/17607/universitemiz-surekli-isci-alimi-yedek-listeden-yapilacak-sozlu-sinav-duyurusu/tr": {
     "status": "closed",
@@ -8357,9 +8357,9 @@
   "http://sem.kmu.edu.tr/duyuru.aspx?ayrinti=343": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "http://sem.kmu.edu.tr/duyuru.aspx?ayrinti=343",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "Bu adreste açık bir P94 alımının kadro şartları ve başvuru tarihleri birlikte doğrulanamadı."
   },
   "https://www.kmu.edu.tr/duyuru/18612/08_07_2021-tarihinde-ilan-edilen-sozlesmeli-personel-alim-ilani-basvuru-degerlendirme-sonuclari/tr": {
     "status": "closed",
@@ -8376,9 +8376,9 @@
   "https://www.karasu.bel.tr/cevre-koruma-ve-kontrol-mudurlugu": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://www.karasu.bel.tr/cevre-koruma-ve-kontrol-mudurlugu",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "Bu adreste açık bir P94 alımının kadro şartları ve başvuru tarihleri birlikte doğrulanamadı."
   },
   "http://www.karatas.bel.tr/zabita-mudurlugu.html": {
     "status": "ineligible",
@@ -8390,16 +8390,16 @@
   "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Duyurular/DuyuruDetay.aspx?Parameter=2142": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Duyurular/DuyuruDetay.aspx?Parameter=2142",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Bu adreste açık bir P94 alımının kadro şartları ve başvuru tarihleri birlikte doğrulanamadı."
   },
   "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Duyurular/DuyuruDetay.aspx?Parameter=2116": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Duyurular/DuyuruDetay.aspx?Parameter=2116",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Bu adreste açık bir P94 alımının kadro şartları ve başvuru tarihleri birlikte doğrulanamadı."
   },
   "https://www.karpuzlu.bel.tr/menu/24/zabita-amirligi": {
     "status": "pending",
@@ -8463,11 +8463,11 @@
     "checkedAt": "2026-11-21T01:52:24Z"
   },
   "https://kilimli.bel.tr/haber/ogrencilerimizin-sagligi-ve-guvenligi-icin-sahadayiz": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "Belediyenin öğrencilerin sağlığı ve güvenliği hakkındaki haberi.",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://kilimli.bel.tr/haber/ogrencilerimizin-sagligi-ve-guvenligi-icin-sahadayiz",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Belediyenin öğrencilerin sağlığı ve güvenliği hakkındaki haberi."
   },
   "https://kilimli.bel.tr/haber/birim/zabita-mudurlugu": {
     "status": "pending",
@@ -8742,18 +8742,18 @@
     "checkedAt": "2026-11-21T01:52:24Z"
   },
   "https://www.ktun.edu.tr/tr/Universite/DuyuruDetay/4_b_sOzleSmelI_personel_Ilani_yedek_aday_duyurusu_9064": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "Mevcut alımın yedek aday duyurusu.",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://www.ktun.edu.tr/tr/Universite/DuyuruDetay/4_b_sOzleSmelI_personel_Ilani_yedek_aday_duyurusu_9064",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Mevcut alımın yedek aday duyurusu."
   },
   "https://www.ktun.edu.tr/tr/Universite/DuyuruDetay/4_b_sOzleSmelI_personel_Ilani_yedek_aday_duyurusu_9031": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "Mevcut alımın yedek aday duyurusu.",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://www.ktun.edu.tr/tr/Universite/DuyuruDetay/4_b_sOzleSmelI_personel_Ilani_yedek_aday_duyurusu_9031",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Mevcut alımın yedek aday duyurusu."
   },
   "https://www.tigem.gov.tr/Duyuru/Detay/6855a894-ffb0-f111-9b13-005056011751": {
     "status": "closed",
@@ -9290,9 +9290,9 @@
   "https://www.manisa.bel.tr/Duyurular/3382_manisa-buyuksehir-belediyesi-rehberlik-ve-teftis-k.aspx": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://www.manisa.bel.tr/Duyurular/3382_manisa-buyuksehir-belediyesi-rehberlik-ve-teftis-k.aspx",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "Bu adreste açık bir P94 alımının kadro şartları ve başvuru tarihleri birlikte doğrulanamadı."
   },
   "https://www.manisa.bel.tr/Duyurular/3380_zabita-dairesi-baskanligi-ilanen-teblig-listesi.aspx": {
     "status": "pending",
@@ -9413,9 +9413,9 @@
   "https://www.millisaraylar.gov.tr/Kurumsal/PersonelAlimDuyuru": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://www.millisaraylar.gov.tr/Kurumsal/PersonelAlimDuyuru",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Bu adreste açık bir P94 alımının kadro şartları ve başvuru tarihleri birlikte doğrulanamadı."
   },
   "https://msgsu.edu.tr/genel-duyurular/sozlesmeli-canli-model-alim-ilani-2/": {
     "status": "closed",
@@ -9494,10 +9494,10 @@
   },
   "https://mudurnu.bel.tr/download_file/view/1089/622": {
     "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "reason": "Memur alımı için boş başvuru formu. Formda kadro tablosu ve tarihler bulunmuyor.",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://mudurnu.bel.tr/download_file/view/1089/622",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Memur alımı için boş başvuru formu. Formda kadro tablosu ve tarihler bulunmuyor."
   },
   "https://www.mu.edu.tr/tr/duyuru/17_08_2026-tarihli-sozlesmeli-personel-4b-alim-ilani-17_11_2026-tarihli-yedek-aday-cagri-duyurusu4-78650": {
     "status": "ineligible",
@@ -9515,30 +9515,30 @@
   "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20023975&MevzuatTur=21&MevzuatTertip=5": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20023975&MevzuatTur=21&MevzuatTertip=5",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "Bu adreste açık bir P94 alımının kadro şartları ve başvuru tarihleri birlikte doğrulanamadı."
   },
   "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=21&MevzuatNo=715754&MevzuatTertip=5": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=21&MevzuatNo=715754&MevzuatTertip=5",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "Bu adreste açık bir P94 alımının kadro şartları ve başvuru tarihleri birlikte doğrulanamadı."
   },
   "https://muweb.mu.edu.tr/Newfiles/16/16/441c6f10-7878-4653-afbc-9954d2cc5c9c.pdf": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://muweb.mu.edu.tr/Newfiles/16/16/441c6f10-7878-4653-afbc-9954d2cc5c9c.pdf",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Bu adreste açık bir P94 alımının kadro şartları ve başvuru tarihleri birlikte doğrulanamadı."
   },
   "https://www.yok.gov.tr/documents/documents/68ecae6161bdd.pdf": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://www.yok.gov.tr/documents/documents/68ecae6161bdd.pdf",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "Bu adreste açık bir P94 alımının kadro şartları ve başvuru tarihleri birlikte doğrulanamadı."
   },
   "https://personel.mu.edu.tr/tr/duyuru/17_08_2026-tarihli-sozlesmeli-personel-4b-alim-ilani-17_11_2026-tarihli-yedek-aday-cagri-duyurusu4-78650": {
     "status": "ineligible",
@@ -9547,32 +9547,32 @@
     "checkedAt": "2026-11-20T19:16:11Z"
   },
   "https://personel.mu.edu.tr/tr/duyuru/emeklilik-yas-haddini-doldurmus-universitemiz-ogretim-uyelerinin-sozlesmeli-olarak-calistirilmalarina-iliskin-belirlenen-kriterlerin-guncellenmesi-hakkinda-77562": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "Emeklilik yaş haddini dolduran personele ilişkin kriter duyurusu.",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://personel.mu.edu.tr/tr/duyuru/emeklilik-yas-haddini-doldurmus-universitemiz-ogretim-uyelerinin-sozlesmeli-olarak-calistirilmalarina-iliskin-belirlenen-kriterlerin-guncellenmesi-hakkinda-77562",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Emeklilik yaş haddini dolduran personele ilişkin kriter duyurusu."
   },
   "https://www.alparslan.edu.tr/page/announcement/2026-ales3-gorevli-tercih-islemleri-baslamistir-9631": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "ALES sınavında görevli tercihlerine ilişkin duyuru.",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://www.alparslan.edu.tr/page/announcement/2026-ales3-gorevli-tercih-islemleri-baslamistir-9631",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "ALES sınavında görevli tercihlerine ilişkin duyuru."
   },
   "https://mut.bel.tr/haberler/24-kasim-ogretmenler-gunu-programi": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "24 Kasım Öğretmenler Günü etkinlik haberi.",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://mut.bel.tr/haberler/24-kasim-ogretmenler-gunu-programi",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "24 Kasım Öğretmenler Günü etkinlik haberi."
   },
   "https://www.nallihan.bel.tr/duyurular/ba77e7e3-4d73-48cd-a658-1654c9556a31": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://www.nallihan.bel.tr/duyurular/ba77e7e3-4d73-48cd-a658-1654c9556a31",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "Bu adreste açık bir P94 alımının kadro şartları ve başvuru tarihleri birlikte doğrulanamadı."
   },
   "https://narlidere.bel.tr/DuyuruDetay/2183/memur-personelden-zabita-memurlugu-unvan-degisikligi-sinavinda-basarili-olanlarin-duyurulmasi": {
     "status": "ineligible",
@@ -9616,18 +9616,18 @@
     "checkedAt": "2026-11-20T19:16:11Z"
   },
   "https://personel.nevsehir.edu.tr/tr/sozlesmeli-yabanci-uyruklu-ogretim-elemanlari": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "Yabancı uyruklu öğretim elemanlarına ilişkin sayfa.",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://personel.nevsehir.edu.tr/tr/sozlesmeli-yabanci-uyruklu-ogretim-elemanlari",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Yabancı uyruklu öğretim elemanlarına ilişkin sayfa."
   },
   "https://personel.nevsehir.edu.tr/tr/ogretim-uyelerinin-sozlesmeli-olarak-calistirilmasina-ait-kriterler": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://personel.nevsehir.edu.tr/tr/ogretim-uyelerinin-sozlesmeli-olarak-calistirilmasina-ait-kriterler",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "Bu adreste açık bir P94 alımının kadro şartları ve başvuru tarihleri birlikte doğrulanamadı."
   },
   "https://personel.nevsehir.edu.tr/tr/57250": {
     "status": "ineligible",
@@ -9644,23 +9644,23 @@
   "https://personel.nevsehir.edu.tr/tr/56420": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://personel.nevsehir.edu.tr/tr/56420",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Bu adreste açık bir P94 alımının kadro şartları ve başvuru tarihleri birlikte doğrulanamadı."
   },
   "https://soft.ohu.edu.tr/basvuru/IstihdamBasvuruGiris": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://soft.ohu.edu.tr/basvuru/IstihdamBasvuruGiris",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "Bu adreste açık bir P94 alımının kadro şartları ve başvuru tarihleri birlikte doğrulanamadı."
   },
   "https://www.ohu.edu.tr/personel/duyuru/96837": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://www.ohu.edu.tr/personel/duyuru/96837",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Bu adreste açık bir P94 alımının kadro şartları ve başvuru tarihleri birlikte doğrulanamadı."
   },
   "https://www.ohu.edu.tr/personel/sayfa/sozlesmeli-personel-is-basvuru-formu": {
     "status": "ineligible",
@@ -9708,46 +9708,46 @@
     "checkedAt": "2026-11-20T19:16:11Z"
   },
   "https://dokuman.osym.gov.tr/web//2026/9/2026-kpss-ortaogretim-basvuru-kilavuzu-0k8595-22101148.pdf": {
-    "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "status": "ineligible",
+    "reason": "2026 KPSS Ortaöğretim sınav başvuru kılavuzu.",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://dokuman.osym.gov.tr/web//2026/9/2026-kpss-ortaogretim-basvuru-kilavuzu-0k8595-22101148.pdf",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "lastAttempt": "2026 KPSS Ortaöğretim sınav başvuru kılavuzu."
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/58": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://www.osym.gov.tr/SinavGrubu/Index/58",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Bu adreste açık bir P94 alımının kadro şartları ve başvuru tarihleri birlikte doğrulanamadı."
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/5": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://www.osym.gov.tr/SinavGrubu/Index/5",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Bu adreste açık bir P94 alımının kadro şartları ve başvuru tarihleri birlikte doğrulanamadı."
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/6": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://www.osym.gov.tr/SinavGrubu/Index/6",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Bu adreste açık bir P94 alımının kadro şartları ve başvuru tarihleri birlikte doğrulanamadı."
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/9": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://www.osym.gov.tr/SinavGrubu/Index/9",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Bu adreste açık bir P94 alımının kadro şartları ve başvuru tarihleri birlikte doğrulanamadı."
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/10": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
+    "checkedAt": "2026-12-05T00:52:45Z",
     "evidence": "https://www.osym.gov.tr/SinavGrubu/Index/10",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "lastAttempt": "Bu adreste açık bir P94 alımının kadro şartları ve başvuru tarihleri birlikte doğrulanamadı."
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/11": {
     "status": "pending",
