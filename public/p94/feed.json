@@ -1,7 +1,59 @@
 {
   "checkedAt": "2026-11-19T00:01:55+03:00",
-  "coverage": "10 Aralık 2026 saat 12.09 TSİ itibarıyla kısmi kontrol. 19 Kasım–10 Aralık tarihli Resmî Gazete çeşitli ilan dizinleri, erişilebilen ekler, açık ilanların kaynakları ve kurum duyuruları kontrol edildi. Bursa Teknik Üniversitesinin iki kişilik ilanı, rektörlük metninin PDF kopyasından okundu. Resmî Gazete bağlantısı bu kontrolde doğrudan açılamadı. Bergama düzeltmesindeki iki unvan da lisans düzeyinde. ÖSYM ve OGM duyurularına erişildi. Kariyer Kapısı, SBB, İŞKUR, ilan.gov.tr, Nüfus/İçişleri, Adalet ve Yerel Yönetimler ana listeleri ile bazı Resmî Gazete günleri ve eklerinin taraması eksik. Aday kuyruğunda yeniden incelenecek bağlantılar var.",
+  "coverage": "10 Aralık 2026 saat 17.08 TSİ itibarıyla kısmi kontrol. Sivas Bilim ve Teknoloji Üniversitesinin iki teknisyen kontenjanı kurum PDF’sinden, İstanbul Üniversitesi-Cerrahpaşanın üç ortaöğretim kontenjanı rektörlük ilanının PDF kopyasından doğrulandı. Cerrahpaşanın Resmî Gazete eki doğrudan açılamadı. 19 Kasım–10 Aralık günlük ilan dizinleri, açık ilan bağlantıları, ÖSYM, OGM, kurum duyuruları ve aday kuyruğu kontrol edildi. Kariyer Kapısı, SBB, İŞKUR, ilan.gov.tr, Nüfus/İçişleri, Adalet ve Yerel Yönetimler ana listelerinin tamamı ile bazı günlük Resmî Gazete dizinleri ve ekleri doğrulanamadı.",
   "notices": [
+    {
+      "id": "sbtu-2026-12-ts1",
+      "title": "Teknisyen (TS1)",
+      "institution": "Sivas Bilim ve Teknoloji Üniversitesi",
+      "city": "Sivas",
+      "quota": 1,
+      "year": 2026,
+      "min": 60,
+      "conditions": "Erkek adaylar için Makine Teknolojisi veya Makine ve Tasarım Teknolojisi alanında lise mezuniyeti gerekir. Son başvuru tarihinde 35 yaşını doldurmamış olmak, örgün ön lisans veya lisans programında aktif/pasif kaydı bulunmamak ve vardiyalı çalışabilmek gerekir. Yerleşenlerden tehlikeli işlerde çalışabilir sağlık kurulu raporu istenir. Kariyer Kapısı başvurusu 22 Aralık saat 13.00’te kapanır.",
+      "start": "2026-12-08",
+      "end": "2026-12-22",
+      "url": "https://personel.sivas.edu.tr/uploads/announcements/attachments/c76f7deb2625725134cdfc992a16dafc.pdf"
+    },
+    {
+      "id": "sbtu-2026-12-ts2",
+      "title": "Teknisyen (TS2)",
+      "institution": "Sivas Bilim ve Teknoloji Üniversitesi",
+      "city": "Sivas",
+      "quota": 1,
+      "year": 2026,
+      "min": 60,
+      "conditions": "Erkek adaylar için Makine Teknolojisi veya Makine ve Tasarım Teknolojisi alanında lise mezuniyeti gerekir. Son başvuru tarihinde 35 yaşını doldurmamış olmak, örgün ön lisans veya lisans programında aktif/pasif kaydı bulunmamak ve vardiyalı çalışabilmek gerekir. Yerleşenlerden tehlikeli işlerde çalışabilir sağlık kurulu raporu istenir. Lise mezuniyetinden sonra ilanda sayılan freze veya CNC mesleklerinde toplam iki yıl deneyim, barkodlu SGK hizmet dökümüyle belgelenmelidir. Kariyer Kapısı başvurusu 22 Aralık saat 13.00’te kapanır.",
+      "start": "2026-12-08",
+      "end": "2026-12-22",
+      "url": "https://personel.sivas.edu.tr/uploads/announcements/attachments/c76f7deb2625725134cdfc992a16dafc.pdf"
+    },
+    {
+      "id": "iuc-2026-12-dp-hb-h",
+      "title": "Destek personeli (hasta bakımı ve temizliği)",
+      "institution": "İstanbul Üniversitesi-Cerrahpaşa",
+      "city": "İstanbul",
+      "quota": 1,
+      "year": 2026,
+      "min": 50,
+      "conditions": "Hasta ve Yaşlı Hizmetleri alanı veya dallarından lise mezuniyeti gerekir. Ön lisans veya lisans öğrencileri ve yükseköğretim mezunları başvuramaz. Hastanelerde çalışmaya engel sağlık sorunu, kan veya yara fobisi bulunmamalıdır. Erkek adayların 22 Aralık itibarıyla askerliğini yapmış ve 35 yaşını doldurmamış olması, gece dahil vardiyalı çalışabilmesi gerekir. Kariyer Kapısı başvurusu 22 Aralık saat 13.00’te kapanır. Aday Başvuru Bilgileri belgesi 25 Aralık saat 17.00’ye kadar Personel Daire Başkanlığına şahsen teslim edilmelidir.",
+      "start": "2026-12-05",
+      "end": "2026-12-22",
+      "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-16.pdf"
+    },
+    {
+      "id": "iuc-2026-12-tn-r",
+      "title": "Teknisyen (makine bakım onarım)",
+      "institution": "İstanbul Üniversitesi-Cerrahpaşa",
+      "city": "İstanbul",
+      "quota": 2,
+      "year": 2026,
+      "min": 50,
+      "conditions": "Meslek lisesi Makine Teknolojisi alanının Makine Bakım Onarım dalından mezun olmak gerekir. Görev yeri Avcılar Yerleşkesidir. Aday yüksek katlı binalarda çalışabilmelidir. Erkek adayların 22 Aralık itibarıyla askerliğini yapmış ve 35 yaşını doldurmamış olması, gece dahil vardiyalı çalışabilmesi gerekir. Kariyer Kapısı başvurusu 22 Aralık saat 13.00’te kapanır. Aday Başvuru Bilgileri belgesi 25 Aralık saat 17.00’ye kadar Personel Daire Başkanlığına şahsen teslim edilmelidir.",
+      "start": "2026-12-05",
+      "end": "2026-12-22",
+      "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-16.pdf"
+    },
     {
       "id": "btu-2026-3-1",
       "title": "Destek personeli (kadın, 2026/3-1)",
