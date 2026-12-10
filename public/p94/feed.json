@@ -1,7 +1,20 @@
 {
   "checkedAt": "2026-11-19T00:01:55+03:00",
-  "coverage": "10 Aralık 2026 saat 11.10 TSİ itibarıyla kısmi kontrol. 19 Kasım–10 Aralık dönemi için Resmî Gazete çeşitli ilan dizinleri, erişilebilen ekler, ÖSYM ve OGM duyuruları, kurum siteleri ve aday kuyruğu tarandı. Munzur Üniversitesinin sekiz, Alanya Alaaddin Keykubat Üniversitesinin beş P94 kontenjanı doğrulandı. Kariyer Kapısı, SBB, İŞKUR, ilan.gov.tr, Nüfus/İçişleri, Adalet ve Yerel Yönetimler ana listelerinin tamamı ile Resmî Gazete’nin bazı günlük dizin ve ekleri doğrulanamadı. Açık kadrolar ve düzeltmeler için geriye dönük kontrol sürüyor.",
+  "coverage": "10 Aralık 2026 saat 12.09 TSİ itibarıyla kısmi kontrol. 19 Kasım–10 Aralık tarihli Resmî Gazete çeşitli ilan dizinleri, erişilebilen ekler, açık ilanların kaynakları ve kurum duyuruları kontrol edildi. Bursa Teknik Üniversitesinin iki kişilik ilanı, rektörlük metninin PDF kopyasından okundu. Resmî Gazete bağlantısı bu kontrolde doğrudan açılamadı. Bergama düzeltmesindeki iki unvan da lisans düzeyinde. ÖSYM ve OGM duyurularına erişildi. Kariyer Kapısı, SBB, İŞKUR, ilan.gov.tr, Nüfus/İçişleri, Adalet ve Yerel Yönetimler ana listeleri ile bazı Resmî Gazete günleri ve eklerinin taraması eksik. Aday kuyruğunda yeniden incelenecek bağlantılar var.",
   "notices": [
+    {
+      "id": "btu-2026-3-1",
+      "title": "Destek personeli (kadın, 2026/3-1)",
+      "institution": "Bursa Teknik Üniversitesi",
+      "city": "Bursa",
+      "quota": 2,
+      "year": 2026,
+      "min": 70,
+      "conditions": "Lise veya dengi okul mezunu olmak ve son başvuru tarihinde 35 yaşından gün almamış olmak gerekir. Örgün yükseköğretim programlarında aktif veya pasif kaydı bulunanlar ve bu programlardan mezun olanlar başvuramaz. Açık veya uzaktan öğretimdeki kayıt başvuruya engel değildir. Temizlik, taşıma ve çevre düzenleme görevleri için atama aşamasında tam teşekküllü sağlık kuruluşundan kurul raporu istenir. Kariyer Kapısı üzerinden başvuru 28 Aralık saat 13.00’te kapanır.",
+      "start": "2026-12-10",
+      "end": "2026-12-28",
+      "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-13.pdf"
+    },
     {
       "id": "alku-2026-12-dp01",
       "title": "Destek personeli (temizlik, kadın, DP01)",
