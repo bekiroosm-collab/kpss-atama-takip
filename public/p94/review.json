@@ -16522,14 +16522,14 @@
   "https://www.gerger.bel.tr/birim/zabita-amirligi": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.gerze.bel.tr/haber/2518/denetimler-siklasti/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.gokceada.bel.tr/zabita-amirligi/": {
     "status": "ineligible",
@@ -16541,26 +16541,26 @@
   "https://www.gokcebey.bel.tr/HOME/INDEX/KURUMSAL/ORGANIZASYON/ZABITA-KOMISERLIGI": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.gokcebey.bel.tr/HOME/INDEX/HIZMETLERIMIZ/ZABITA": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.gole.bel.tr/birim/zabita-amirligi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.golhisar.bel.tr/zabita.html": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.golpazari.bel.tr/golpazari-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alimi-ilani/": {
     "status": "ineligible",
@@ -16610,10 +16610,10 @@
     "evidence": "https://gomec.bel.tr/kurum-ici-zabita-memuru-alim-sinav-ilani/"
   },
   "https://www.goynucek.bel.tr/sozlesmeli-muhendis-alimi-sonuc-duyurusu": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Duyuru önceki alımın aday listesi veya mülakat sonucuna ilişkin.",
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Duyuru önceki alımın aday listesi veya mülakat sonucuna ilişkin."
   },
   "https://www.goynucek.bel.tr/ilk-defa-atanmak-uzere-sozlesmeli-personel-alimi-sozlu-mulakata-girmeye-hak-kazananlarin-listesi": {
     "status": "closed",
@@ -16623,10 +16623,10 @@
     "evidence": "https://www.goynucek.bel.tr/ilk-defa-atanmak-uzere-sozlesmeli-personel-alimi-sozlu-mulakata-girmeye-hak-kazananlarin-listesi"
   },
   "https://www.goynucek.bel.tr/zabita-servisi": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Belediyenin zabıta birimi veya hizmet sayfası. Personel alım ilanı içermiyor.",
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Belediyenin zabıta birimi veya hizmet sayfası. Personel alım ilanı içermiyor."
   },
   "https://www.guclukonak.bel.tr/birim/zabita-amirligi": {
     "status": "ineligible",
@@ -16636,22 +16636,22 @@
     "lastAttempt": "Sayfa belediye hizmetini veya mevcut personelin kurum içi işlemini açıklıyor."
   },
   "https://www.guclukonak.bel.tr/ilan/guclukonak-belediye-baskanligi-temizlik-hizmetleri-personel-limited-sirketi-ne-isci-alimi-sozlu-mulakat-sonuc-ilani": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Duyuru önceki alımın aday listesi veya mülakat sonucuna ilişkin.",
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Duyuru önceki alımın aday listesi veya mülakat sonucuna ilişkin."
   },
   "https://www.guclukonak.bel.tr/ilan/guclukonak-belediye-baskanligi-temizlik-hizmetleri-personel-limited-sirketi-ne-isci-alimi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.guclukonak.bel.tr/duyuru/birim/zabita-amirligi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.gulagac.bel.tr/birim/zabita-amirligi.html": {
     "status": "ineligible",
@@ -16670,20 +16670,20 @@
   "https://guneysinir.bel.tr/hizmetler/zabita.html": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.guneysu.bel.tr/Sayfa/zabita_amirligi-44.html": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.gunyuzu.bel.tr/haberDetay/1-7-EYLUL-ZABITALAR-HAFTASI-/216": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.gurgentepe.bel.tr/birim/zabita-amirligi": {
     "status": "ineligible",
@@ -16695,8 +16695,8 @@
   "https://www.gurgentepe.bel.tr/duyuru/birim/zabita-amirligi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.guroymak.bel.tr/sayfa/zabita-mudurlugu_296/": {
     "status": "ineligible",
@@ -16715,14 +16715,14 @@
   "https://hadim.bel.tr/haberler/439": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.hamamozu.bel.tr/haber/3-etap-94-adet-toki-konutu-ilcemize-hayirli-olsun.html": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://han.bel.tr/guncel/180-ilk-defa-atanacak-insaat-muehendisi-alimi-sinav-sonuc-ilani": {
     "status": "closed",
@@ -16796,8 +16796,8 @@
   "https://www.hani.bel.tr/haber/iskur-isci-alimi-ilanlari": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.hani.bel.tr/ilan/ilk-defa-atanmak-uzere-veteriner-hekim-alimi-iptali": {
     "status": "cancelled",
@@ -16809,38 +16809,38 @@
   "https://www.hanonu.bel.tr/BirimDetayi/ZABITA-KOMISERLIGI/7": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.havsa.bel.tr/HOME/INDEX/GUNCEL/HABERLER/3139": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.havsa.bel.tr/HOME/INDEX/GUNCEL/HABERLER/3111": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.haymana.bel.tr/sayfa/alo-zabita": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Belediyenin zabıta birimi veya hizmet sayfası. Personel alım ilanı içermiyor.",
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Belediyenin zabıta birimi veya hizmet sayfası. Personel alım ilanı içermiyor."
   },
   "https://www.hayrat.bel.tr/Duyuru/1/isci-alim-ilani": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.hekimhan.bel.tr/birim/zabita-amirligi": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.hemsin.bel.tr/haber/kurum-disi-kamu-isci-alimi-ilani.html": {
     "status": "pending",
@@ -16879,14 +16879,14 @@
   "https://hozat.bel.tr/birimlerimiz/zabita/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://huyuk.bel.tr/kurum-ici-zabita-memuru-alim-sinavi-basvuru-listesi/": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Kurum içi zabıta sınavının başvuru listesi.",
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Kurum içi zabıta sınavının başvuru listesi."
   },
   "https://huyuk.bel.tr/huyuk-belediyesi-sozlesmeli-insaat-muhendisi-sinavina-katilmaya-hak-kazananlar/": {
     "status": "closed",
@@ -16898,80 +16898,80 @@
   "https://www.ibradi.bel.tr/birim/zabıta-amirliği.html": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.ibradi.bel.tr/birim/zabita-amirligi.html": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.idil.bel.tr/birim/zabita-amirligi": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.idil.bel.tr/duyuru/gecici-isci-alimi-mulakat-sonucu": {
-    "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "status": "ineligible",
+    "reason": "Duyuru önceki alımın aday listesi veya mülakat sonucuna ilişkin.",
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Duyuru önceki alımın aday listesi veya mülakat sonucuna ilişkin."
   },
   "https://www.idil.bel.tr/duyuru/gecici-isci-alimi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.idil.bel.tr/duyuru/daimi-isci-alimi-mulakat-sonuclari": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Duyuru önceki alımın aday listesi veya mülakat sonucuna ilişkin.",
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Duyuru önceki alımın aday listesi veya mülakat sonucuna ilişkin."
   },
   "https://www.idil.bel.tr/duyuru/daimi-isci-alimi-mulakat-listesi": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Duyuru önceki alımın aday listesi veya mülakat sonucuna ilişkin.",
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Duyuru önceki alımın aday listesi veya mülakat sonucuna ilişkin."
   },
   "https://www.idil.bel.tr/duyuru/birim/zabita-amirligi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.idil.bel.tr/duyuru/duyuru/gecici-isci-alimi-mulakat-sonucu": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.idil.bel.tr/duyuru/duyuru/gecici-isci-alimi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.idil.bel.tr/duyuru/duyuru/daimi-isci-alimi-mulakat-sonuclari": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.idil.bel.tr/duyuru/duyuru/daimi-isci-alimi-mulakat-listesi": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.ihsaniye.bel.tr/1315/zabita-talimatnamesi": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.ikizdere.bel.tr/birim/zabita-amirligi": {
     "status": "ineligible",
@@ -17015,34 +17015,34 @@
     "evidence": "https://www.ikizdere.bel.tr/duyuru/ikizdere-belediye-baskanligi-ilk-defa-atanmak-uzere-memur-alimi-atamaya-hak-kazanan-nihai-sonuc-listesi"
   },
   "https://www.ilgaz.bel.tr/Birimler/ZabıtaAmirliği/tabid/18684/Default.aspx": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Belediyenin zabıta birimi veya hizmet sayfası. Personel alım ilanı içermiyor.",
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Belediyenin zabıta birimi veya hizmet sayfası. Personel alım ilanı içermiyor."
   },
   "https://www.ilgaz.bel.tr/Belediyemiz/Birimlerimiz/Zabıta/tabid/18684/Default.aspx": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Belediyenin zabıta birimi veya hizmet sayfası. Personel alım ilanı içermiyor.",
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Belediyenin zabıta birimi veya hizmet sayfası. Personel alım ilanı içermiyor."
   },
   "https://ilic.bel.tr/duyurular/ilic-belediye-baskanligi-tam-zamanli-sozlesmeli-ekonomist-alimi": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://ilic.bel.tr/duyurular/anagold-yetkililerinin-dikkatine": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://ilic.bel.tr/ilanlar/ilic-belediye-baskanligindan-resmi-duyuru": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://ilic.bel.tr/ilanlar/ilic-belediye-baskanligi-ilk-defa-atanmak-uzere-sozlesmeli-personel-alimina-iliskin-sozlu-": {
     "status": "closed",
@@ -17075,8 +17075,8 @@
   "https://www.inegol.bel.tr/hizmetrehberi/zabita-hizmetleri": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.iskilip.bel.tr/zabita-hizmetleri/": {
     "status": "ineligible",
@@ -17095,8 +17095,8 @@
   "https://www.islahiye.bel.tr/duyuru/birim/zabita-amirligi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://ispir.bel.tr/duyuru/memur-alim-ilani-iptali": {
     "status": "pending",
@@ -17127,8 +17127,8 @@
   "https://www.iyidere.bel.tr/Sayfa/zabita_amirligi-44.html": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.kadinhani.bel.tr/kurumsal/duyuru/18/kadinhani-belediyesi-2024-yili-memur-alim-sonuclari": {
     "status": "closed",
@@ -17196,8 +17196,8 @@
   "https://www.karacabey.bel.tr/haber/2023-yili-zabita-memuru-alimi-sinav-sonuclarina-iliskin-duyuru": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.karacoban.bel.tr/birim/zabita-mudurlugu": {
     "status": "ineligible",
@@ -17230,14 +17230,14 @@
   "https://www.karacoban.bel.tr/duyuru/birim/zabita-mudurlugu": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.karacoban.bel.tr/duyuru/birim/zabita-amirligi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.karaisali.bel.tr/?p=11144": {
     "status": "ineligible",
@@ -17249,8 +17249,8 @@
   "https://www.karaisali.bel.tr/?p=11140": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.karaisali.bel.tr/?p=11137": {
     "status": "pending",
@@ -17283,8 +17283,8 @@
   "https://www.karapinar.bel.tr/tr/divan_kâtipleri-334": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.karapurcek.bel.tr/birim/zabita-amirligi": {
     "status": "ineligible",
@@ -17296,8 +17296,8 @@
   "https://www.karapurcek.bel.tr/haber/marketlerde-fiyat-denetimi": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.karatas.bel.tr/zabita-mudurlugu.html": {
     "status": "ineligible",
@@ -17309,14 +17309,14 @@
   "https://www.kargi.bel.tr/birim/zabita-amirligi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.kargi.bel.tr/ihale/birim/zabita-amirligi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.karkamis.bel.tr/hizmet-zabita-amirligi-12.html": {
     "status": "ineligible",
@@ -17328,8 +17328,8 @@
   "https://www.kars.bel.tr/kurumlar/kars.bel.tr/YONETMELIKLER/Zabita-Tembihname.pdf": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.keles.bel.tr/birimler/zabita-amirligi": {
     "status": "ineligible",
@@ -17355,14 +17355,14 @@
   "https://www.kilimli.bel.tr/haber/ogrencilerimizin-sagligi-ve-guvenligi-icin-sahadayiz": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.kilimli.bel.tr/haber/birim/zabita-mudurlugu": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.kilis.bel.tr/index.php/category/haber/hizmet_birimleri/zabita-mudurlugu/": {
     "status": "ineligible",
@@ -17394,44 +17394,44 @@
   "https://www.kiraz.bel.tr/sayfa/zabita-islemleri": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.kiraz.bel.tr/duyuru/1-7-eylul-zabita-haftasi": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://kizilcahamam.bel.tr/BirimDetayi/ZABITA-MUDURLUGU/7": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.korgun.bel.tr/birim/zabita-amirligi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.kosk.bel.tr/haber/zabita-ekiplerimiz-ilcemizdeki-firinlari-denetledi.html": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.kosk.bel.tr/birim/zabita-mudurlugu.html": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 kadrosu ile son başvuru tarihi birlikte doğrulanamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.kosk.bel.tr/duyuru/haber/zabita-ekiplerimiz-ilcemizdeki-firinlari-denetledi.html": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "Bağlantıya yeniden erişim denendi. İncelenebilir ilan metni alınamadı."
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu ve başvuru takvimi birlikte doğrulanamadı."
   },
   "https://www.kosk.bel.tr/duyuru/birim/zabita-mudurlugu.html": {
     "status": "pending",
@@ -22037,5 +22037,17 @@
     "status": "ineligible",
     "reason": "Mersin Üniversitesi iptal ve takvim düzeltmesini öğretim üyesi ve öğretim elemanı ilanları için yayımladı.",
     "checkedAt": "2026-12-10T22:07:31Z"
+  },
+  "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209.pdf#page=70": {
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "reason": "Zeytinburnu Belediyesinin 27 erkek ve 3 kadın zabıta kadrosu için ön lisans mezuniyeti ve en az 70 P93 puanı gerekiyor.",
+    "status": "ineligible",
+    "evidence": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209.pdf#page=70"
+  },
+  "https://www.basyayla.bel.tr/tr/haber/sozlesmeli-personel-alim-ilani-70": {
+    "checkedAt": "2026-12-10T23:07:32Z",
+    "reason": "Belediyenin 23 Kasım tarihli tam zamanlı sözleşmeli personel ilanı KPSS P3 puanı gerektiriyor.",
+    "status": "ineligible",
+    "evidence": "https://www.basyayla.bel.tr/tr/haber/sozlesmeli-personel-alim-ilani-70"
   }
 }
