@@ -1,7 +1,20 @@
 {
   "checkedAt": "2026-11-19T00:01:55+03:00",
-  "coverage": "10 Aralık 2026 saat 11.10 TSİ itibarıyla kısmi kontrol. 19 Kasım–10 Aralık dönemi için Resmî Gazete çeşitli ilan dizinleri, erişilebilen ekler, ÖSYM ve OGM duyuruları, kurum siteleri ve aday kuyruğu tarandı. Munzur Üniversitesinin sekiz P94 kontenjanı doğrulandı. Kariyer Kapısı, SBB, İŞKUR, ilan.gov.tr, Nüfus/İçişleri, Adalet ve Yerel Yönetimler ana listelerinin tamamı ile Resmî Gazete’nin bazı günlük dizin ve ekleri doğrulanamadı. Açık kadrolar ve düzeltmeler için geriye dönük kontrol sürüyor.",
+  "coverage": "10 Aralık 2026 saat 11.10 TSİ itibarıyla kısmi kontrol. 19 Kasım–10 Aralık dönemi için Resmî Gazete çeşitli ilan dizinleri, erişilebilen ekler, ÖSYM ve OGM duyuruları, kurum siteleri ve aday kuyruğu tarandı. Munzur Üniversitesinin sekiz, Alanya Alaaddin Keykubat Üniversitesinin beş P94 kontenjanı doğrulandı. Kariyer Kapısı, SBB, İŞKUR, ilan.gov.tr, Nüfus/İçişleri, Adalet ve Yerel Yönetimler ana listelerinin tamamı ile Resmî Gazete’nin bazı günlük dizin ve ekleri doğrulanamadı. Açık kadrolar ve düzeltmeler için geriye dönük kontrol sürüyor.",
   "notices": [
+    {
+      "id": "alku-2026-12-dp01",
+      "title": "Destek personeli (temizlik, kadın, DP01)",
+      "institution": "Alanya Alaaddin Keykubat Üniversitesi",
+      "city": "Antalya",
+      "quota": 5,
+      "year": 2026,
+      "min": 60,
+      "conditions": "Lise mezuniyeti gerekir. Kadro tablosundaki öğrenim şartı üst öğrenim mezunu olmamak veya örgün yükseköğretimde aktif/pasif öğrenci kaydı bulunmamaktır. Temizlik, taşıma, servis ve bahçe işlerine sağlık yönünden uygun olmak ve hafta sonları dahil gece/gündüz vardiyalarında çalışabilmek gerekir. Kariyer Kapısı üzerinden tek pozisyona başvurulur. Son başvuru saati 13.00.",
+      "start": "2026-12-08",
+      "end": "2026-12-22",
+      "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-9.pdf"
+    },
     {
       "id": "munzur-2026-12-mu-2",
       "title": "Destek personeli – Şoför (erkek)",
