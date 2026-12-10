@@ -1,7 +1,72 @@
 {
   "checkedAt": "2026-11-19T00:01:55+03:00",
-  "coverage": "5 Aralık 2026 saat 06:50 (TSİ). 19 Kasım–5 Aralık döneminin Resmî Gazete çeşitli ilanlar dizinleri, bugünkü sayı ve ilan ekleri arandı. Günlük dizinler ve PDF eklerinin tamamı okunamadı. ÖSYM, Kariyer Kapısı, SBB, İŞKUR, ilan.gov.tr, OGM, Nüfus, İçişleri, Adalet ve Yerel Yönetimler ana listelerinde dönem kapsamı eksik. Çankırı, Samsun, belde belediyeleri, il özel idareleri, adliyeler, KİT’ler ve üniversite personel daireleri için resmî alan adları ayrıca arandı. Kuyrukta yeni bağlantı yoktu. Bekleyen 33 adres ve akıştaki 10 ilan adresi yeniden denendi. Samsun Salıpazarı Belediyesinin 2026 dizinindeki iki kayıt kurum içi zabıta geçiş sınavına ait. Yeni açık P94 ilanı, önemli düzeltme veya iptal doğrulanamadı.",
+  "coverage": "10 Aralık 2026 saat 11.10 TSİ itibarıyla kısmi kontrol. 19 Kasım–10 Aralık dönemi için Resmî Gazete çeşitli ilan dizinleri, erişilebilen ekler, ÖSYM ve OGM duyuruları, kurum siteleri ve aday kuyruğu tarandı. Munzur Üniversitesinin sekiz P94 kontenjanı doğrulandı. Kariyer Kapısı, SBB, İŞKUR, ilan.gov.tr, Nüfus/İçişleri, Adalet ve Yerel Yönetimler ana listelerinin tamamı ile Resmî Gazete’nin bazı günlük dizin ve ekleri doğrulanamadı. Açık kadrolar ve düzeltmeler için geriye dönük kontrol sürüyor.",
   "notices": [
+    {
+      "id": "munzur-2026-12-mu-2",
+      "title": "Destek personeli – Şoför (erkek)",
+      "institution": "Munzur Üniversitesi",
+      "city": "Tunceli",
+      "quota": 1,
+      "year": 2026,
+      "min": 60,
+      "conditions": "E ve G sınıfı sürücü belgeleri ve kepçe operatörü belgesi gerekir. Lise mezuniyeti, vardiyalı çalışmaya uygunluk ve 657/4-B şartları aranır. Örgün yükseköğretimde aktif öğrenci kaydı bulunmamalıdır. Kariyer Kapısı başvurusu 23 Aralık saat 13.00’te kapanır. Aday Başvuru Bilgileri belgesi 25 Aralık saat 17.00’ye kadar Personel Daire Başkanlığına şahsen teslim edilmelidir.",
+      "start": "2026-12-09",
+      "end": "2026-12-23",
+      "url": "https://www.munzur.edu.tr/duyurular/sozlesmeli-personel-alim-i-lani"
+    },
+    {
+      "id": "munzur-2026-12-mu-3",
+      "title": "Destek personeli – Temizlik (kadın)",
+      "institution": "Munzur Üniversitesi",
+      "city": "Tunceli",
+      "quota": 1,
+      "year": 2026,
+      "min": 60,
+      "conditions": "Temizlik, atık ayırma, taşıma ve yükleme işleri yapılır. Lise mezuniyeti, vardiyalı çalışmaya uygunluk ve 657/4-B şartları aranır. Örgün yükseköğretimde aktif öğrenci kaydı bulunmamalıdır. Kariyer Kapısı başvurusu 23 Aralık saat 13.00’te kapanır. Aday Başvuru Bilgileri belgesi 25 Aralık saat 17.00’ye kadar Personel Daire Başkanlığına şahsen teslim edilmelidir.",
+      "start": "2026-12-09",
+      "end": "2026-12-23",
+      "url": "https://www.munzur.edu.tr/duyurular/sozlesmeli-personel-alim-i-lani"
+    },
+    {
+      "id": "munzur-2026-12-mu-4",
+      "title": "Destek personeli – Temizlik (erkek)",
+      "institution": "Munzur Üniversitesi",
+      "city": "Tunceli",
+      "quota": 4,
+      "year": 2026,
+      "min": 60,
+      "conditions": "Temizlik, atık ayırma, taşıma ve yükleme işleri yapılır. Lise mezuniyeti, vardiyalı çalışmaya uygunluk ve 657/4-B şartları aranır. Örgün yükseköğretimde aktif öğrenci kaydı bulunmamalıdır. Kariyer Kapısı başvurusu 23 Aralık saat 13.00’te kapanır. Aday Başvuru Bilgileri belgesi 25 Aralık saat 17.00’ye kadar Personel Daire Başkanlığına şahsen teslim edilmelidir.",
+      "start": "2026-12-09",
+      "end": "2026-12-23",
+      "url": "https://www.munzur.edu.tr/duyurular/sozlesmeli-personel-alim-i-lani"
+    },
+    {
+      "id": "munzur-2026-12-mu-5",
+      "title": "Destek personeli – Temizlik (Isı Merkezi, erkek)",
+      "institution": "Munzur Üniversitesi",
+      "city": "Tunceli",
+      "quota": 1,
+      "year": 2026,
+      "min": 60,
+      "conditions": "MEB onaylı katı, sıvı ve doğalgaz yakıtlı kalorifer ateşçisi belgesi gerekir. Lise mezuniyeti, vardiyalı çalışmaya uygunluk ve 657/4-B şartları aranır. Pozisyon tablosunda yükseköğretimde aktif öğrenci kaydı bulunmaması şartı vardır. Kariyer Kapısı başvurusu 23 Aralık saat 13.00’te kapanır. Aday Başvuru Bilgileri belgesi 25 Aralık saat 17.00’ye kadar Personel Daire Başkanlığına şahsen teslim edilmelidir.",
+      "start": "2026-12-09",
+      "end": "2026-12-23",
+      "url": "https://www.munzur.edu.tr/duyurular/sozlesmeli-personel-alim-i-lani"
+    },
+    {
+      "id": "munzur-2026-12-mu-6",
+      "title": "Destek personeli – Aşçı (erkek)",
+      "institution": "Munzur Üniversitesi",
+      "city": "Tunceli",
+      "quota": 1,
+      "year": 2026,
+      "min": 60,
+      "conditions": "MEB onaylı aşçılık belgesi ve görevi sürekli yapmaya uygun sağlık durumu gerekir. Lise mezuniyeti, vardiyalı çalışmaya uygunluk ve 657/4-B şartları aranır. Pozisyon tablosunda yükseköğretimde aktif öğrenci kaydı bulunmaması şartı vardır. Kariyer Kapısı başvurusu 23 Aralık saat 13.00’te kapanır. Aday Başvuru Bilgileri belgesi 25 Aralık saat 17.00’ye kadar Personel Daire Başkanlığına şahsen teslim edilmelidir.",
+      "start": "2026-12-09",
+      "end": "2026-12-23",
+      "url": "https://www.munzur.edu.tr/duyurular/sozlesmeli-personel-alim-i-lani"
+    },
     {
       "id": "gerede-2026-12-zabita-memuru",
       "title": "Zabıta memuru",
