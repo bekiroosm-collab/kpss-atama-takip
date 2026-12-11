@@ -2857,17 +2857,17 @@
   },
   "https://www.ardahan.bel.tr/duyurular/duyuru-173": {
     "status": "pending",
-    "checkedAt": "2026-12-02T11:52:19Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "reason": "Kurum bağlantısı açılamadı. Sonraki kontrolde yeniden incelenecek.",
     "evidence": "https://www.ardahan.bel.tr/duyurular/duyuru-173",
-    "lastAttempt": "Kurum bağlantısı açılamadı. Sonraki kontrolde yeniden incelenecek."
+    "lastAttempt": "İlan ve başvuru şartları bu bağlantıdan okunamadı. Yeniden kontrol edilecek."
   },
   "https://www.ardahan.bel.tr/duyurular/duyuru-172": {
     "status": "pending",
-    "checkedAt": "2026-12-02T11:52:19Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "reason": "Kurum bağlantısı açılamadı. Sonraki kontrolde yeniden incelenecek.",
     "evidence": "https://www.ardahan.bel.tr/duyurular/duyuru-172",
-    "lastAttempt": "Kurum bağlantısı açılamadı. Sonraki kontrolde yeniden incelenecek."
+    "lastAttempt": "İlan ve başvuru şartları bu bağlantıdan okunamadı. Yeniden kontrol edilecek."
   },
   "https://www.ardahan.bel.tr/duyurular/duyuru-167": {
     "status": "closed",
@@ -2918,9 +2918,10 @@
   },
   "https://www.bakirkoy.bel.tr/storage/app/media/duyurular/G%C3%B6revde%20y%C3%BCkselme%20ve%20unvan%20de%C4%9Fi%C5%9Fikli%C4%9Fi%20s%C4%B1nav%C4%B1/zabita-komiseri-kadrosu-gorevde-yukselme-sonucu.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-02T16:50:15Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "reason": "Kurum sayfası okunamadı. Yeniden kontrol edilecek.",
-    "evidence": "https://www.bakirkoy.bel.tr/storage/app/media/duyurular/G%C3%B6revde%20y%C3%BCkselme%20ve%20unvan%20de%C4%9Fi%C5%9Fikli%C4%9Fi%20s%C4%B1nav%C4%B1/zabita-komiseri-kadrosu-gorevde-yukselme-sonucu.pdf"
+    "evidence": "https://www.bakirkoy.bel.tr/storage/app/media/duyurular/G%C3%B6revde%20y%C3%BCkselme%20ve%20unvan%20de%C4%9Fi%C5%9Fikli%C4%9Fi%20s%C4%B1nav%C4%B1/zabita-komiseri-kadrosu-gorevde-yukselme-sonucu.pdf",
+    "lastAttempt": "İlan ve başvuru şartları bu bağlantıdan okunamadı. Yeniden kontrol edilecek."
   },
   "https://personel.balikesir.edu.tr/duyurular/balikesir-universitesi-rektorlugunun-03-08-2026-tarihli-sozlesmeli-4-b-personel-alim-ilani-yedek-kazanan-adaylarin-sonuclari-202610261145": {
     "status": "ineligible",
@@ -3029,9 +3030,10 @@
   },
   "https://www.aziziye.bel.tr/duyuru/birim/zabıta-müdürlüğü.html": {
     "status": "pending",
-    "checkedAt": "2026-12-02T16:50:15Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "reason": "Kurum sayfası okunamadı. Yeniden kontrol edilecek.",
-    "evidence": "https://www.aziziye.bel.tr/duyuru/birim/zabıta-müdürlüğü.html"
+    "evidence": "https://www.aziziye.bel.tr/duyuru/birim/zabıta-müdürlüğü.html",
+    "lastAttempt": "İlan ve başvuru şartları bu bağlantıdan okunamadı. Yeniden kontrol edilecek."
   },
   "https://www.bafra.bel.tr/Sayfa/6a313ca9fdcac12a1c454245/BAFRA-BELEDIYESINE-ILK-DEFA-ATANMAK-UZERE-5-ADET-MEMUR-ALIM-ILANI---Basvuru-Formu-ve-Ekleri": {
     "status": "closed",
@@ -3195,10 +3197,10 @@
   },
   "https://www.avcilar.bel.tr/ihaleler/birim/zabita-mudurlugu": {
     "status": "pending",
-    "checkedAt": "2026-12-02T11:52:19Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "reason": "Kurum bağlantısı açılamadı. Sonraki kontrolde yeniden incelenecek.",
     "evidence": "https://www.avcilar.bel.tr/ihaleler/birim/zabita-mudurlugu",
-    "lastAttempt": "Kurum bağlantısı açılamadı. Sonraki kontrolde yeniden incelenecek."
+    "lastAttempt": "İlan ve başvuru şartları bu bağlantıdan okunamadı. Yeniden kontrol edilecek."
   },
   "https://avrasya.edu.tr/2026/09/12-09-2026-tarih-ve-33368-sayili-resmi-gazetede-yayinlanan-akademik-personel-alim-ilani-hk/": {
     "status": "ineligible",
@@ -3361,31 +3363,31 @@
   },
   "https://artvin.bel.tr/zabita-mudurlugu": {
     "status": "pending",
-    "checkedAt": "2026-12-02T11:52:19Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "reason": "Kurum bağlantısı açılamadı. Sonraki kontrolde yeniden incelenecek.",
     "evidence": "https://artvin.bel.tr/zabita-mudurlugu",
-    "lastAttempt": "Kurum bağlantısı açılamadı. Sonraki kontrolde yeniden incelenecek."
+    "lastAttempt": "İlan ve başvuru şartları bu bağlantıdan okunamadı. Yeniden kontrol edilecek."
   },
   "https://www.kemalpasa.bel.tr/?pnum=37&pt=ZABITA": {
     "status": "pending",
-    "checkedAt": "2026-12-02T11:52:19Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "reason": "Sayfa kontrol edildi. Güncel başvuru tarihleri ve ortaöğretim şartı teyit edilemedi.",
     "evidence": "https://www.kemalpasa.bel.tr/?pnum=37&pt=ZABITA",
-    "lastAttempt": "Sayfa kontrol edildi. Güncel başvuru tarihleri ve ortaöğretim şartı teyit edilemedi."
+    "lastAttempt": "Bağlantı açıldı. Yeni bir P94 başvuru çağrısı ve güncel şartlar birlikte doğrulanamadı."
   },
   "http://www.atakum.bel.tr/detayTesis-23": {
     "status": "pending",
-    "checkedAt": "2026-12-02T11:52:19Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "reason": "Sayfa kontrol edildi. Güncel başvuru tarihleri ve ortaöğretim şartı teyit edilemedi.",
     "evidence": "http://www.atakum.bel.tr/detayTesis-23",
-    "lastAttempt": "Sayfa kontrol edildi. Güncel başvuru tarihleri ve ortaöğretim şartı teyit edilemedi."
+    "lastAttempt": "Bağlantı açıldı. Yeni bir P94 başvuru çağrısı ve güncel şartlar birlikte doğrulanamadı."
   },
   "http://www.atakum.bel.tr/birimDetay-zabita-mudurlugu": {
     "status": "pending",
-    "checkedAt": "2026-12-02T11:52:19Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "reason": "Sayfa kontrol edildi. Güncel başvuru tarihleri ve ortaöğretim şartı teyit edilemedi.",
     "evidence": "http://www.atakum.bel.tr/birimDetay-zabita-mudurlugu",
-    "lastAttempt": "Sayfa kontrol edildi. Güncel başvuru tarihleri ve ortaöğretim şartı teyit edilemedi."
+    "lastAttempt": "Bağlantı açıldı. Yeni bir P94 başvuru çağrısı ve güncel şartlar birlikte doğrulanamadı."
   },
   "https://atauni.edu.tr/sozlesmeli-personel-alim-ilani-sonuclari-2026-1/": {
     "status": "closed",
@@ -3411,10 +3413,10 @@
   },
   "https://www.avcilar.bel.tr/duyurular/kurumumuza-muhendis-sehir-plancisi-ve-mimar-alim-alani": {
     "status": "pending",
-    "checkedAt": "2026-12-02T11:52:19Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "reason": "Sayfa kontrol edildi. Güncel başvuru tarihleri ve ortaöğretim şartı teyit edilemedi.",
     "evidence": "https://www.avcilar.bel.tr/duyurular/kurumumuza-muhendis-sehir-plancisi-ve-mimar-alim-alani",
-    "lastAttempt": "Sayfa kontrol edildi. Güncel başvuru tarihleri ve ortaöğretim şartı teyit edilemedi."
+    "lastAttempt": "Bağlantı açıldı. Yeni bir P94 başvuru çağrısı ve güncel şartlar birlikte doğrulanamadı."
   },
   "https://www.avcilar.bel.tr/duyurular/ilk-defa-atanmak-uzere-zabita-memuru-ve-memur-veznedar-tahsildar-alimi-sinav-sonuclari": {
     "status": "ineligible",
@@ -3571,10 +3573,10 @@
   },
   "https://sogut.bel.tr/itea-seramik-is-ilani/": {
     "status": "pending",
-    "checkedAt": "2026-12-02T16:33:00Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
     "evidence": "https://sogut.bel.tr/itea-seramik-is-ilani/",
-    "lastAttempt": "Bu kontrolde güncel bir P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bağlantı açıldı. Yeni bir P94 başvuru çağrısı ve güncel şartlar birlikte doğrulanamadı."
   },
   "https://pdb.bingol.edu.tr/duyurular/sozlesmeli-personelin-kadroya-gecirilmesine-iliskin-duyuru/": {
     "status": "ineligible",
@@ -3752,10 +3754,10 @@
   },
   "https://kamuilan.sbb.gov.tr/": {
     "status": "pending",
-    "checkedAt": "2026-12-02T14:20:25Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "reason": "Resmî bağlantı yeniden denendi. İlanın güncel başvuru şartları doğrulanamadı.",
     "evidence": "https://kamuilan.sbb.gov.tr/",
-    "lastAttempt": "Resmî bağlantı yeniden denendi. İlanın güncel başvuru şartları doğrulanamadı."
+    "lastAttempt": "İlan ve başvuru şartları bu bağlantıdan okunamadı. Yeniden kontrol edilecek."
   },
   "https://www.bolu.bel.tr/zabita/": {
     "status": "ineligible",
@@ -4019,8 +4021,9 @@
   "https://www.boyabat.bel.tr/haber/birim/zabita-amirligi": {
     "status": "pending",
     "reason": "Kurum sayfası okunamadı. Yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-02T16:50:15Z",
-    "evidence": "https://www.boyabat.bel.tr/haber/birim/zabita-amirligi"
+    "checkedAt": "2026-12-11T04:07:33Z",
+    "evidence": "https://www.boyabat.bel.tr/haber/birim/zabita-amirligi",
+    "lastAttempt": "İlan ve başvuru şartları bu bağlantıdan okunamadı. Yeniden kontrol edilecek."
   },
   "https://bozdogan.bel.tr/sayfa/zabita-hizmetleri": {
     "status": "ineligible",
@@ -4038,11 +4041,11 @@
     "checkedAt": "2026-11-19T12:12:08Z"
   },
   "https://www.bozkir.bel.tr/ilan/memur-mimar-alim-sonuc-ilani": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-02T16:33:00Z",
+    "status": "ineligible",
+    "reason": "Mimar alımının sonuç duyurusu. Yeni başvuru alınmıyor.",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "evidence": "https://www.bozkir.bel.tr/ilan/memur-mimar-alim-sonuc-ilani",
-    "lastAttempt": "Bu kontrolde güncel bir P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Mimar alımının sonuç duyurusu. Yeni başvuru alınmıyor."
   },
   "https://www.bozkir.bel.tr/ilan/konya-ili-bozkir-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-mimar-alim-ilani": {
     "status": "pending",
@@ -4098,8 +4101,9 @@
   "https://isgkatip.csgb.gov.tr/": {
     "status": "pending",
     "reason": "Kurum sayfası okunamadı. Yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-02T16:50:15Z",
-    "evidence": "https://isgkatip.csgb.gov.tr/"
+    "checkedAt": "2026-12-11T04:07:33Z",
+    "evidence": "https://isgkatip.csgb.gov.tr/",
+    "lastAttempt": "İlan ve başvuru şartları bu bağlantıdan okunamadı. Yeniden kontrol edilecek."
   },
   "https://bursa-yenisehir.bel.tr/birimler/zabita": {
     "status": "ineligible",
@@ -4183,9 +4187,9 @@
   "https://www.csgb.gov.tr/duyurular/sozlesmeli-bilisim-personeli-basvuru-sonuclarina-iliskin-duyuru/": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-02T16:33:00Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "evidence": "https://www.csgb.gov.tr/duyurular/sozlesmeli-bilisim-personeli-basvuru-sonuclarina-iliskin-duyuru/",
-    "lastAttempt": "Bu kontrolde güncel bir P94 başvurusu doğrulanamadı."
+    "lastAttempt": "İlan ve başvuru şartları bu bağlantıdan okunamadı. Yeniden kontrol edilecek."
   },
   "https://www.csgb.gov.tr/duyurular/2026-yili-icin-kamu-kurum-ve-kuruluslarina-bildirilecek-sozlesmeli-erbas-ve-erler-belirlendi/": {
     "status": "ineligible",
@@ -4230,8 +4234,9 @@
   "https://www.csgb.gov.tr/duyurular/26122025/": {
     "status": "pending",
     "reason": "Arşivdeki sınav ilanı açıldı. Başvuru takvimi ve koşulları ek belgede yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-02T16:50:15Z",
-    "evidence": "https://www.csgb.gov.tr/duyurular/26122025/"
+    "checkedAt": "2026-12-11T04:07:33Z",
+    "evidence": "https://www.csgb.gov.tr/duyurular/26122025/",
+    "lastAttempt": "Bağlantı açıldı. Yeni bir P94 başvuru çağrısı ve güncel şartlar birlikte doğrulanamadı."
   },
   "https://www.csgb.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sinav-sonuc-ilani/": {
     "status": "closed",
@@ -4275,9 +4280,9 @@
   "https://www.csgb.gov.tr/duyurular/09052025/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-02T16:33:00Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "evidence": "https://www.csgb.gov.tr/duyurular/09052025/",
-    "lastAttempt": "Bu kontrolde güncel bir P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bağlantı açıldı. Yeni bir P94 başvuru çağrısı ve güncel şartlar birlikte doğrulanamadı."
   },
   "https://www.csgb.gov.tr/duyurular/30042025/": {
     "status": "ineligible",
@@ -4299,9 +4304,9 @@
   "https://www.csgb.gov.tr/duyurular/11-09-2024/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-02T16:33:00Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "evidence": "https://www.csgb.gov.tr/duyurular/11-09-2024/",
-    "lastAttempt": "Bu kontrolde güncel bir P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bağlantı açıldı. Yeni bir P94 başvuru çağrısı ve güncel şartlar birlikte doğrulanamadı."
   },
   "https://www.csgb.gov.tr/duyurular/30-04-2024/": {
     "status": "ineligible",
@@ -4323,9 +4328,9 @@
   "https://www.csgb.gov.tr/duyurular/24-01-2024/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-02T16:33:00Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "evidence": "https://www.csgb.gov.tr/duyurular/24-01-2024/",
-    "lastAttempt": "Bu kontrolde güncel bir P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bağlantı açıldı. Yeni bir P94 başvuru çağrısı ve güncel şartlar birlikte doğrulanamadı."
   },
   "https://www.csgb.gov.tr/duyurular/15-12-2023/": {
     "status": "ineligible",
@@ -4341,9 +4346,9 @@
   "https://www.csgb.gov.tr/duyurular/11-12-2023/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-02T16:33:00Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "evidence": "https://www.csgb.gov.tr/duyurular/11-12-2023/",
-    "lastAttempt": "Bu kontrolde güncel bir P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bağlantı açıldı. Yeni bir P94 başvuru çağrısı ve güncel şartlar birlikte doğrulanamadı."
   },
   "https://www.csgb.gov.tr/duyurular/05-12-2023/": {
     "status": "ineligible",
@@ -4372,9 +4377,9 @@
   "https://www.csgb.gov.tr/duyurular/05-10-2023/": {
     "status": "pending",
     "reason": "Resmî bağlantı yeniden denendi. İlanın güncel başvuru şartları doğrulanamadı.",
-    "checkedAt": "2026-12-02T14:20:25Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "evidence": "https://www.csgb.gov.tr/duyurular/05-10-2023/",
-    "lastAttempt": "Resmî bağlantı yeniden denendi. İlanın güncel başvuru şartları doğrulanamadı."
+    "lastAttempt": "Bağlantı açıldı. Yeni bir P94 başvuru çağrısı ve güncel şartlar birlikte doğrulanamadı."
   },
   "https://www.csgb.gov.tr/duyurular/25-07-2023/": {
     "status": "ineligible",
@@ -4385,8 +4390,9 @@
   "https://www.csgb.gov.tr/duyurular/09-06-2023/": {
     "status": "pending",
     "reason": "Arşivdeki sınav ilanı açıldı. Başvuru takvimi ve koşulları ek belgede yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-02T16:50:15Z",
-    "evidence": "https://www.csgb.gov.tr/duyurular/09-06-2023/"
+    "checkedAt": "2026-12-11T04:07:33Z",
+    "evidence": "https://www.csgb.gov.tr/duyurular/09-06-2023/",
+    "lastAttempt": "Bağlantı açıldı. Yeni bir P94 başvuru çağrısı ve güncel şartlar birlikte doğrulanamadı."
   },
   "https://www.csgb.gov.tr/duyurular/11-04-2023/": {
     "status": "closed",
@@ -4524,22 +4530,23 @@
   "https://www.cide.bel.tr/ilan/kurum-disi-kamu-isci-alimi-beden-iscisi.html": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-02T16:33:00Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "evidence": "https://www.cide.bel.tr/ilan/kurum-disi-kamu-isci-alimi-beden-iscisi.html",
-    "lastAttempt": "Bu kontrolde güncel bir P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bağlantı açıldı. Yeni bir P94 başvuru çağrısı ve güncel şartlar birlikte doğrulanamadı."
   },
   "https://www.cide.bel.tr/ilan/kurum-disi-kamu-isci-alimi-buro-iscisi.html": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-02T16:33:00Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "evidence": "https://www.cide.bel.tr/ilan/kurum-disi-kamu-isci-alimi-buro-iscisi.html",
-    "lastAttempt": "Bu kontrolde güncel bir P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bağlantı açıldı. Yeni bir P94 başvuru çağrısı ve güncel şartlar birlikte doğrulanamadı."
   },
   "https://www.cide.bel.tr/ilan/kurum-disi-kamu-isci-alimi-veteriner-teknikeri.html": {
     "status": "pending",
     "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-02T18:26:42Z",
-    "evidence": "https://www.cide.bel.tr/ilan/kurum-disi-kamu-isci-alimi-veteriner-teknikeri.html"
+    "checkedAt": "2026-12-11T04:07:33Z",
+    "evidence": "https://www.cide.bel.tr/ilan/kurum-disi-kamu-isci-alimi-veteriner-teknikeri.html",
+    "lastAttempt": "Bağlantı açıldı. Yeni bir P94 başvuru çağrısı ve güncel şartlar birlikte doğrulanamadı."
   },
   "https://www.cide.bel.tr/ilan/cide-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-veteriner-hekim-ve-veteriner-saglik-teknikeri-alim-ilani.html": {
     "status": "ineligible",
@@ -4565,8 +4572,9 @@
   "https://www.cifteler.bel.tr/HOME/INDEX/HABER/DUYURULAR/5634": {
     "status": "pending",
     "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-02T18:26:42Z",
-    "evidence": "https://www.cifteler.bel.tr/HOME/INDEX/HABER/DUYURULAR/5634"
+    "checkedAt": "2026-12-11T04:07:33Z",
+    "evidence": "https://www.cifteler.bel.tr/HOME/INDEX/HABER/DUYURULAR/5634",
+    "lastAttempt": "Bağlantı açıldı. Yeni bir P94 başvuru çağrısı ve güncel şartlar birlikte doğrulanamadı."
   },
   "https://www.cifteler.bel.tr/HOME/INDEX/HABER/DUYURULAR/5625": {
     "status": "closed",
@@ -4601,8 +4609,9 @@
   "https://www.cilimli.bel.tr/detay/78/zabita-hizmetleri": {
     "status": "pending",
     "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-02T18:26:42Z",
-    "evidence": "https://www.cilimli.bel.tr/detay/78/zabita-hizmetleri"
+    "checkedAt": "2026-12-11T04:07:33Z",
+    "evidence": "https://www.cilimli.bel.tr/detay/78/zabita-hizmetleri",
+    "lastAttempt": "İlan ve başvuru şartları bu bağlantıdan okunamadı. Yeniden kontrol edilecek."
   },
   "https://www.cine.bel.tr/icerik/zabita-mudurlugu-emir-ve-yasaklar-uygulama-yonetmeligi": {
     "status": "ineligible",
@@ -4617,14 +4626,16 @@
   "https://www.cine.bel.tr/duyuru/icerik/zabita-mudurlugu-emir-ve-yasaklar-uygulama-yonetmeligi": {
     "status": "pending",
     "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-02T18:26:42Z",
-    "evidence": "https://www.cine.bel.tr/duyuru/icerik/zabita-mudurlugu-emir-ve-yasaklar-uygulama-yonetmeligi"
+    "checkedAt": "2026-12-11T04:07:33Z",
+    "evidence": "https://www.cine.bel.tr/duyuru/icerik/zabita-mudurlugu-emir-ve-yasaklar-uygulama-yonetmeligi",
+    "lastAttempt": "İlan ve başvuru şartları bu bağlantıdan okunamadı. Yeniden kontrol edilecek."
   },
   "https://www.cine.bel.tr/duyuru/birim/zabita-amirligi": {
     "status": "pending",
     "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-02T18:26:42Z",
-    "evidence": "https://www.cine.bel.tr/duyuru/birim/zabita-amirligi"
+    "checkedAt": "2026-12-11T04:07:33Z",
+    "evidence": "https://www.cine.bel.tr/duyuru/birim/zabita-amirligi",
+    "lastAttempt": "İlan ve başvuru şartları bu bağlantıdan okunamadı. Yeniden kontrol edilecek."
   },
   "https://www.corlu.bel.tr/duyuru/1/387/mahalli-idare-birlikleri-ve-zabita-personeline-yonelik--2026-yili-gorevde-yukselme-ve-unvan-degisikligi-sozlu-sinavina---iliskin-duyuru.aspx": {
     "status": "ineligible",
@@ -4649,8 +4660,9 @@
   "https://cukurova.bel.tr/ihale/42.html": {
     "status": "pending",
     "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-02T18:26:42Z",
-    "evidence": "https://cukurova.bel.tr/ihale/42.html"
+    "checkedAt": "2026-12-11T04:07:33Z",
+    "evidence": "https://cukurova.bel.tr/ihale/42.html",
+    "lastAttempt": "İlan ve başvuru şartları bu bağlantıdan okunamadı. Yeniden kontrol edilecek."
   },
   "https://www.cu.edu.tr/arges-duyurular/22-06-2026-tarihli-doktora-sonrasi-sozlesmeli-arastirmaci-cagrisi-sonuc-duyurusu/": {
     "status": "ineligible",
@@ -4672,8 +4684,9 @@
   "https://www.cumayeri.bel.tr/detay/29/zabita-hizmetleri": {
     "status": "pending",
     "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-02T18:26:42Z",
-    "evidence": "https://www.cumayeri.bel.tr/detay/29/zabita-hizmetleri"
+    "checkedAt": "2026-12-11T04:07:33Z",
+    "evidence": "https://www.cumayeri.bel.tr/detay/29/zabita-hizmetleri",
+    "lastAttempt": "İlan ve başvuru şartları bu bağlantıdan okunamadı. Yeniden kontrol edilecek."
   },
   "http://www.datca.bel.tr/duyurular/ilk-defa-atanmak-uzere-veteriner-hekim-alimi-sinav-sonuclari": {
     "status": "closed",
@@ -4744,14 +4757,16 @@
   "https://www.devletarsivleri.gov.tr/Sayfalar/Haberler/Duyuru.aspx?ID=6350": {
     "status": "pending",
     "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-02T18:26:42Z",
-    "evidence": "https://www.devletarsivleri.gov.tr/Sayfalar/Haberler/Duyuru.aspx?ID=6350"
+    "checkedAt": "2026-12-11T04:07:33Z",
+    "evidence": "https://www.devletarsivleri.gov.tr/Sayfalar/Haberler/Duyuru.aspx?ID=6350",
+    "lastAttempt": "Bağlantı açıldı. Yeni bir P94 başvuru çağrısı ve güncel şartlar birlikte doğrulanamadı."
   },
   "https://www.devletarsivleri.gov.tr/Sayfalar/Haberler/Duyuru.aspx?ID=6348": {
     "status": "pending",
     "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-02T18:26:42Z",
-    "evidence": "https://www.devletarsivleri.gov.tr/Sayfalar/Haberler/Duyuru.aspx?ID=6348"
+    "checkedAt": "2026-12-11T04:07:33Z",
+    "evidence": "https://www.devletarsivleri.gov.tr/Sayfalar/Haberler/Duyuru.aspx?ID=6348",
+    "lastAttempt": "Bağlantı açıldı. Yeni bir P94 başvuru çağrısı ve güncel şartlar birlikte doğrulanamadı."
   },
   "https://www.devletarsivleri.gov.tr/Sayfalar/Haberler/Duyuru.aspx?ID=6347": {
     "status": "ineligible",
@@ -4800,16 +4815,16 @@
   "https://www.dilovasi.bel.tr/duyuru/1/74/zabita-memuru-alimi-sinav-sonuclari-ve-atamaya-esas-belge-teslim-duyurusu.aspx": {
     "status": "pending",
     "reason": "Kurum bağlantısının içeriği bu kontrolde okunamadı.",
-    "checkedAt": "2026-12-02T11:47:12Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "evidence": "https://www.dilovasi.bel.tr/duyuru/1/74/zabita-memuru-alimi-sinav-sonuclari-ve-atamaya-esas-belge-teslim-duyurusu.aspx",
-    "lastAttempt": "Kurum bağlantısının içeriği bu kontrolde okunamadı."
+    "lastAttempt": "İlan ve başvuru şartları bu bağlantıdan okunamadı. Yeniden kontrol edilecek."
   },
   "https://www.dilovasi.bel.tr/duyuru/1/71/zabita-memuru-alimi-sinavina-girmeye-hak-kazanan-aday-listesi.aspx": {
     "status": "pending",
     "reason": "Kurum bağlantısının içeriği bu kontrolde okunamadı.",
-    "checkedAt": "2026-12-02T11:47:12Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "evidence": "https://www.dilovasi.bel.tr/duyuru/1/71/zabita-memuru-alimi-sinavina-girmeye-hak-kazanan-aday-listesi.aspx",
-    "lastAttempt": "Kurum bağlantısının içeriği bu kontrolde okunamadı."
+    "lastAttempt": "İlan ve başvuru şartları bu bağlantıdan okunamadı. Yeniden kontrol edilecek."
   },
   "https://disiliskiler.diyanet.gov.tr/Detay/650": {
     "status": "ineligible",
@@ -5252,8 +5267,9 @@
   "https://www.dortyol.bel.tr/kurum-disi-isci-alimi-sozlu-mulakat-tarih-ve-saati-duyurusu": {
     "status": "pending",
     "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-02T18:26:42Z",
-    "evidence": "https://www.dortyol.bel.tr/kurum-disi-isci-alimi-sozlu-mulakat-tarih-ve-saati-duyurusu"
+    "checkedAt": "2026-12-11T04:07:33Z",
+    "evidence": "https://www.dortyol.bel.tr/kurum-disi-isci-alimi-sozlu-mulakat-tarih-ve-saati-duyurusu",
+    "lastAttempt": "Bağlantı açıldı. Yeni bir P94 başvuru çağrısı ve güncel şartlar birlikte doğrulanamadı."
   },
   "https://www.dortyol.bel.tr/dortyol-belediye-baskanligi-istiraki-belde-hizmetleri-imar-ticaret-ve-taahhut-limited-sirketi-mudurlugu-bunyesinde-calistirilmak-uzere-kurum-disi-isci-alimi-yapilacaktir": {
     "status": "closed",
@@ -6286,9 +6302,9 @@
   "http://www.ikizce.bel.tr/kurum-ici-zabita-memuru-sinav-ilani-34373.aspx": {
     "status": "pending",
     "reason": "Kurum sayfasında açık P94 başvurusu ve güncel tarihler birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-02T11:47:12Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "evidence": "http://www.ikizce.bel.tr/kurum-ici-zabita-memuru-sinav-ilani-34373.aspx",
-    "lastAttempt": "Kurum sayfasında açık P94 başvurusu ve güncel tarihler birlikte doğrulanamadı."
+    "lastAttempt": "İlan ve başvuru şartları bu bağlantıdan okunamadı. Yeniden kontrol edilecek."
   },
   "http://www.ikizce.bel.tr/kurum-ici-zabita-memuru-gecisi-ile-ilgili-duyurusu-34383.aspx": {
     "status": "ineligible",
@@ -7991,9 +8007,9 @@
   "https://kmu.edu.tr/personel/duyuru/41417/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
     "status": "pending",
     "reason": "Resmî bağlantı yeniden denendi. İlanın güncel başvuru şartları doğrulanamadı.",
-    "checkedAt": "2026-12-02T14:20:25Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "evidence": "https://kmu.edu.tr/personel/duyuru/41417/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr",
-    "lastAttempt": "Resmî bağlantı yeniden denendi. İlanın güncel başvuru şartları doğrulanamadı."
+    "lastAttempt": "İlan ve başvuru şartları bu bağlantıdan okunamadı. Yeniden kontrol edilecek."
   },
   "https://kmu.edu.tr/personel/duyuru/41383/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
     "status": "pending",
@@ -8589,9 +8605,9 @@
   "http://www.kiziltepe.bel.tr/kiziltepe-belediyesi-zabita-memuru-semsettin-demir-azmiyle-doktor-oldu": {
     "status": "pending",
     "reason": "Kurum bağlantısının içeriği bu kontrolde okunamadı.",
-    "checkedAt": "2026-12-02T11:47:12Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "evidence": "http://www.kiziltepe.bel.tr/kiziltepe-belediyesi-zabita-memuru-semsettin-demir-azmiyle-doktor-oldu",
-    "lastAttempt": "Kurum bağlantısının içeriği bu kontrolde okunamadı."
+    "lastAttempt": "İlan ve başvuru şartları bu bağlantıdan okunamadı. Yeniden kontrol edilecek."
   },
   "http://www.kiziltepe.bel.tr/ilce-hayvan-sagligi-zabitasi-komisyon-karari": {
     "status": "pending",
@@ -13130,9 +13146,9 @@
   "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/": {
     "status": "pending",
     "reason": "İŞKUR kamu memur ilanları sayfası il seçim alanı gösterdi. İlan satırları doğrulanamadı.",
-    "checkedAt": "2026-12-02T14:35:59Z",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "evidence": "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/",
-    "lastAttempt": "İŞKUR kamu memur ilanları sayfası il seçim alanı gösterdi. İlan satırları doğrulanamadı."
+    "lastAttempt": "Bağlantı açıldı. Yeni bir P94 başvuru çağrısı ve güncel şartlar birlikte doğrulanamadı."
   },
   "https://www.iskur.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozlu-uygulamali-sinava-girmeye-hak-kazananlar-hakkinda-duyuru-1/": {
     "status": "ineligible",
@@ -14260,11 +14276,11 @@
     "lastAttempt": "Duyuru, önceki başvuruların sonuç veya sınava çağrı aşamasına ilişkin."
   },
   "https://www.subasi.bel.tr/duyuru/kurum-ici-zabita-memur-alim-sinavi": {
-    "status": "pending",
-    "reason": "Kurum sayfasından güncel başvuru şartları doğrulanamadı.",
-    "checkedAt": "2026-12-02T14:35:59Z",
+    "status": "ineligible",
+    "reason": "Zabıta sınavı yalnızca kurum içi geçiş için açılmış.",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "evidence": "https://www.subasi.bel.tr/duyuru/kurum-ici-zabita-memur-alim-sinavi",
-    "lastAttempt": "Kurum sayfasından güncel başvuru şartları doğrulanamadı."
+    "lastAttempt": "Zabıta sınavı yalnızca kurum içi geçiş için açılmış."
   },
   "https://www.yalovataskopru.bel.tr/duyurular/sozlu-sinav-kurum-disi-kamu-isci-alim-ilani": {
     "status": "closed",
@@ -14773,8 +14789,8 @@
     "status": "pending",
     "reason": "Kurum sayfasından güncel başvuru şartları doğrulanamadı.",
     "evidence": "https://www.acipayam.bel.tr/kurum-icinde-zabita-memuru-alimi-ilani",
-    "checkedAt": "2026-12-02T14:35:59Z",
-    "lastAttempt": "Kurum sayfasından güncel başvuru şartları doğrulanamadı."
+    "checkedAt": "2026-12-11T04:07:33Z",
+    "lastAttempt": "İlan ve başvuru şartları bu bağlantıdan okunamadı. Yeniden kontrol edilecek."
   },
   "https://adilcevaz.bel.tr/hizmetler/zabita-hizmetleri/": {
     "status": "ineligible",
@@ -16322,8 +16338,8 @@
   "https://www.dikmen.bel.tr/4.9.24.basvuru.formu.pdf": {
     "status": "pending",
     "reason": "Kurum sayfasından güncel başvuru şartları doğrulanamadı.",
-    "checkedAt": "2026-12-02T14:35:59Z",
-    "lastAttempt": "Kurum sayfasından güncel başvuru şartları doğrulanamadı.",
+    "checkedAt": "2026-12-11T04:07:33Z",
+    "lastAttempt": "Bağlantı açıldı. Yeni bir P94 başvuru çağrısı ve güncel şartlar birlikte doğrulanamadı.",
     "evidence": "https://www.dikmen.bel.tr/4.9.24.basvuru.formu.pdf"
   },
   "https://www.dinar.bel.tr/duyuru/1/88/dinar-belediye-baskanligimiz-zabita-mudurlugunden-bildirilmistir.aspx": {
@@ -19898,11 +19914,11 @@
     "lastAttempt": "Üniversitenin 2026-02 ilanında dört kodda 7 lise mezunu destek personeli için P94 alt sınırı 60. Son başvuru 15 Aralık saat 13.00."
   },
   "http://www.batman.bel.tr/haber/batman-belediyesi-zabita-ekipleri-kent-genelinde-denetim-ve-calismalarini-surduruyor": {
-    "status": "pending",
-    "reason": "İlanın güncel başvuru süresi ve ortaöğretim şartları resmî belgelerden doğrulanamadı.",
-    "checkedAt": "2026-12-02T05:54:50Z",
+    "status": "ineligible",
+    "reason": "Belediyenin zabıta denetimleri hakkında haber.",
+    "checkedAt": "2026-12-11T04:07:33Z",
     "evidence": "http://www.batman.bel.tr/haber/batman-belediyesi-zabita-ekipleri-kent-genelinde-denetim-ve-calismalarini-surduruyor",
-    "lastAttempt": "İlanın güncel başvuru süresi ve ortaöğretim şartları resmî belgelerden doğrulanamadı."
+    "lastAttempt": "Belediyenin zabıta denetimleri hakkında haber."
   },
   "https://ajanda.ibu.edu.tr/sozlesmeli-personel-alimi-ile-ilgili-yedeklere-ait-basvuru-islemleri-hakkinda-duyuru-4/": {
     "status": "closed",
@@ -22224,5 +22240,19 @@
     "evidence": "https://www.bodrum.bel.tr/upload/dosyalar/Isci_Alim_Ilan_Formu-2026-12-08_1421.pdf",
     "checkedAt": "2026-12-11T00:08:24Z",
     "lastAttempt": "8–11 Aralık tarihli kurum dışı işçi alımı formlarında KPSS puanı şartı bulunmuyor."
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-17.pdf": {
+    "status": "ineligible",
+    "reason": "Bozköy Belediyesinin bir zabıta memuru kadrosu için lisans ve en az 65 P3 puanı şartı var.",
+    "lastAttempt": "Bozköy Belediyesinin bir zabıta memuru kadrosu için lisans ve en az 65 P3 puanı şartı var.",
+    "checkedAt": "2026-12-11T04:07:33Z",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-17.pdf"
+  },
+  "https://gaziosmanpasa.adalet.gov.tr/gaziosmanpasa-adliyesi-oncelikli-mezuniyet-kontenjani-sozlesmeli-zabit-k-tipligi-sinavina-iliskin-du_151503": {
+    "status": "ineligible",
+    "reason": "10–14 Aralık 2026 tarihleri önceki kâtiplik sınavında asıl ve yedek olan adayların belge teslim tarihleri.",
+    "lastAttempt": "10–14 Aralık 2026 tarihleri önceki kâtiplik sınavında asıl ve yedek olan adayların belge teslim tarihleri.",
+    "checkedAt": "2026-12-11T04:07:33Z",
+    "evidence": "https://gaziosmanpasa.adalet.gov.tr/gaziosmanpasa-adliyesi-oncelikli-mezuniyet-kontenjani-sozlesmeli-zabit-k-tipligi-sinavina-iliskin-du_151503"
   }
 }
