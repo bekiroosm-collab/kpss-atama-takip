@@ -1,7 +1,20 @@
 {
   "checkedAt": "2026-11-19T00:01:55+03:00",
-  "coverage": "11 Aralık 2026 saat 09.08 TSİ itibarıyla kısmi kontrol. 19 Kasım–11 Aralık Resmî Gazete çeşitli ilan dizinleri, süresi dolmamış akış kayıtlarının kaynakları ve kuyruktaki 55 bağlantı sorgulandı. Çankırı ve Samsun dahil adliye, nüfus, OGM, belde belediyesi, il özel idaresi, KİT ve üniversite ilanları resmî alan adlarında arandı. Yerel Yönetimler Genel Müdürlüğünün tarihli duyuruları okundu. Mucur Belediyesinin düzeltmesi yazılı sınavla ilgili. Tek memur kadrosu için lisans ve en az 55 P3 gerekiyor. Safranbolu Belediyesinin şehir plancısı için şartı lisans ve en az 70 P3. İncelenen metinlerde yeni P94 ilanı, önemli değişiklik veya iptal doğrulanmadı. ÖSYM ve OGM sayfalarına erişildi. Kariyer Kapısı, SBB, İŞKUR, ilan.gov.tr, Nüfus/İçişleri ve Adalet ana listeleri ile 11 Aralık dahil bazı Resmî Gazete dizinleri ve ekleri tam doğrulanamadı.",
+  "coverage": "11 Aralık 2026 saat 10.08 TSİ itibarıyla kısmi kontrol. Marmara Üniversitesinin üç şoför alımı Resmî Gazete’deki kadro tablosu ve başvuru hükümlerinden doğrulandı. 19 Kasım–11 Aralık çeşitli ilan dizinleri, süresi dolmamış akış kayıtlarının kaynakları ve kuyruktaki 40 bağlantı sorgulandı. Çankırı ve Samsun dahil adliye, orman, nüfus, belde belediyeleri, il özel idareleri, KİT ve üniversiteler için resmî alan adlarında ayrıca arama yapıldı. ÖSYM, Kariyer Kapısı, SBB, İŞKUR, ilan.gov.tr, OGM, Nüfus/İçişleri, Adalet ve Yerel Yönetimler ana listelerinin tamamı ile 11 Aralık dahil bazı Resmî Gazete dizinleri ve ekleri doğrulanamadı.",
   "notices": [
+    {
+      "id": "marmara-2026-12-d01",
+      "title": "Destek Personeli (Şoför, D01)",
+      "institution": "Marmara Üniversitesi",
+      "city": "İstanbul",
+      "quota": 3,
+      "year": 2026,
+      "min": null,
+      "conditions": "Herhangi bir lise alanından mezun, son başvuru günü 35 yaşını doldurmamış erkek adaylar başvurabilir. B veya E sınıfı ya da yeni tip D ehliyet ve SGK dökümüyle belgelenmiş en az iki yıl şoförlük deneyimi gerekir. Örgün lisans kaydı (aktif veya pasif), ön lisans veya lisans diploması bulunmamalıdır. Askerlik tamamlanmış veya muafiyet alınmış olmalıdır. Gece ve vardiyalı çalışmaya uygunluk atamada sağlık kurulu raporuyla belgelenir. Kariyer Kapısı başvurusu 25 Aralık saat 13.00’te kapanır. Başvuru belgesi ve ekleri ayrıca başvuru süresi içinde Göztepe Yerleşkesi Personel Daire Başkanlığına şahsen teslim edilmelidir. 2026 P94 sıralamasıyla sözlü sınava çağrı yapılır. 30 Aralık’taki sözlü sınavın başarı barajı 70’tir.",
+      "start": "2026-12-11",
+      "end": "2026-12-25",
+      "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-15.pdf"
+    },
     {
       "id": "sbtu-2026-12-ts1",
       "title": "Teknisyen (TS1)",
