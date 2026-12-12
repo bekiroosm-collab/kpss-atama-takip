@@ -1,7 +1,46 @@
 {
   "checkedAt": "2026-11-19T00:01:55+03:00",
-  "coverage": "12 Aralık 2026 saat 09.07 TSİ itibarıyla kısmi kontrol. Kuyrukta ilk kez incelenen 21 adres dahil 110 aday adresi ve süresi dolmamış ilanların 12 kaynak adresi sorgulandı. Dokuz Eylül Üniversitesinin 18 Aralık tarihi, asıl ve yedek adayların belge teslimi için. Eskişehir Osmangazi Üniversitesinin 14 Aralık duyurusu yerleşmiş adayları ilgilendiriyor. Yeni bir P94 başvurusu, önemli düzeltme veya iptal doğrulanmadı. Çankırı ve Samsun dahil adliye, belediye, il özel idaresi, KİT ve üniversite duyuruları ayrıca arandı. ÖSYM sayfası ve bazı kurum metinleri okunabildi. 19 Kasım–12 Aralık Resmî Gazete çeşitli ilan dizinleri, bugünkü sayı ve eklerin tamamı doğrulanamadı. Kariyer Kapısı, SBB, İŞKUR, ilan.gov.tr, OGM, Nüfus/İçişleri, Adalet ve Yerel Yönetimler ana ilan listelerindeki kapsam eksik.",
+  "coverage": "12 Aralık 2026 saat 10.09 TSİ itibarıyla kısmi kontrol. Tarım ve Orman Bakanlığının nitelik ve kontenjan tablolarında Çankırı, Antalya ve Osmaniye için birer P94 temizlik görevlisi kadrosu doğrulandı. 120 kuyruk adresi, süresi dolmamış ilanların 12 kaynak adresi ve 19 Kasım–12 Aralık Resmî Gazete dizinleri sorgulandı. Çankırı ve Samsun dahil adliye, belde belediyesi, il özel idaresi, KİT ve üniversitelerin duyuruları ayrıca arandı. 12 Aralık sayısının çeşitli ilanlar dizini arama sonucunda bulundu ancak içeriği ve eklerinin tamamı okunamadı. Bazı geçmiş sayılar ile Kariyer Kapısı, SBB, İŞKUR, ilan.gov.tr, OGM, Nüfus/İçişleri, Adalet ve Yerel Yönetimler ana listelerinde kapsam eksik.",
   "notices": [
+    {
+      "id": "tob-2026-12-15-temizlik-cankiri",
+      "title": "Destek Personeli (Temizlik Görevlisi)",
+      "institution": "Tarım ve Orman Bakanlığı",
+      "city": "Çankırı",
+      "quota": 1,
+      "year": 2026,
+      "min": 50,
+      "conditions": "Çankırı İl Tarım ve Orman Müdürlüğünde 4/B pozisyonu. Lise diplomasının özel nitelik tablosundaki 15. alt ilana uyması gerekir. Kabul edilen alanlar arasında aile ve tüketici hizmetleri, büro yönetimi, halkla ilişkiler, konaklama ve seyahat ile yiyecek içecek hizmetleri yer alır. Pazarlama ve perakende alanından yalnız Ticaret / A-B Grubu (Ticaret Lisesi) dalı kabul edilir. Göreve engel hastalık bulunmamalıdır. Yerleştirme 2026 P94 sırasına göre yapılır. Kariyer Kapısı üzerinden bir il ve bir pozisyon seçilir. Son gün başvuru saat 23.59’da kapanır.",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "url": "https://kariyerkapisi.gov.tr/Ups/Evraklar/tob111226-nitelik.pdf"
+    },
+    {
+      "id": "tob-2026-12-15-temizlik-antalya",
+      "title": "Destek Personeli (Temizlik Görevlisi)",
+      "institution": "Tarım ve Orman Bakanlığı",
+      "city": "Antalya",
+      "quota": 1,
+      "year": 2026,
+      "min": 50,
+      "conditions": "Antalya İl Tarım ve Orman Müdürlüğünde 4/B pozisyonu. Lise diplomasının özel nitelik tablosundaki 15. alt ilana uyması gerekir. Kabul edilen alanlar arasında aile ve tüketici hizmetleri, büro yönetimi, halkla ilişkiler, konaklama ve seyahat ile yiyecek içecek hizmetleri yer alır. Pazarlama ve perakende alanından yalnız Ticaret / A-B Grubu (Ticaret Lisesi) dalı kabul edilir. Göreve engel hastalık bulunmamalıdır. Yerleştirme 2026 P94 sırasına göre yapılır. Kariyer Kapısı üzerinden bir il ve bir pozisyon seçilir. Son gün başvuru saat 23.59’da kapanır.",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "url": "https://kariyerkapisi.gov.tr/Ups/Evraklar/tob111226-nitelik.pdf"
+    },
+    {
+      "id": "tob-2026-12-15-temizlik-osmaniye",
+      "title": "Destek Personeli (Temizlik Görevlisi)",
+      "institution": "Tarım ve Orman Bakanlığı",
+      "city": "Osmaniye",
+      "quota": 1,
+      "year": 2026,
+      "min": 50,
+      "conditions": "Osmaniye İl Tarım ve Orman Müdürlüğünde 4/B pozisyonu. Lise diplomasının özel nitelik tablosundaki 15. alt ilana uyması gerekir. Kabul edilen alanlar arasında aile ve tüketici hizmetleri, büro yönetimi, halkla ilişkiler, konaklama ve seyahat ile yiyecek içecek hizmetleri yer alır. Pazarlama ve perakende alanından yalnız Ticaret / A-B Grubu (Ticaret Lisesi) dalı kabul edilir. Göreve engel hastalık bulunmamalıdır. Yerleştirme 2026 P94 sırasına göre yapılır. Kariyer Kapısı üzerinden bir il ve bir pozisyon seçilir. Son gün başvuru saat 23.59’da kapanır.",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "url": "https://kariyerkapisi.gov.tr/Ups/Evraklar/tob111226-nitelik.pdf"
+    },
     {
       "id": "marmara-2026-12-d01",
       "title": "Destek Personeli (Şoför, D01)",
