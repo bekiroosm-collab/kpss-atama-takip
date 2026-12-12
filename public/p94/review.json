@@ -7272,9 +7272,9 @@
   "https://www.karacadag.gov.tr/duyuru/27494/bati-akdeniz-kalkinma-ajansi-baka-personel-alim-ilani/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.karacadag.gov.tr/duyuru/27494/bati-akdeniz-kalkinma-ajansi-baka-personel-alim-ilani/",
-    "lastAttempt": "İncelenen sayfada açık başvuru ve P94 şartı birlikte doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. P94 uygunluğu ve güncel başvuru dönemi birlikte doğrulanamadı."
   },
   "https://www.karacadag.gov.tr/duyuru/27477/personel-alim-sozlu-yarisma-sinavi-mulakat-tarihi-aciklandi/": {
     "status": "ineligible",
@@ -7312,9 +7312,9 @@
   "https://www.karacadag.gov.tr/duyuru/27463/mevlana-kalkinma-ajansi-personel-alim-ilani/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.karacadag.gov.tr/duyuru/27463/mevlana-kalkinma-ajansi-personel-alim-ilani/",
-    "lastAttempt": "İncelenen sayfada açık başvuru ve P94 şartı birlikte doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. P94 uygunluğu ve güncel başvuru dönemi birlikte doğrulanamadı."
   },
   "https://www.karacadag.gov.tr/duyuru/27461/t-c-firat-kalkinma-ajansi-personel-alim-ilani/": {
     "status": "pending",
@@ -7340,30 +7340,30 @@
   "https://www.karacadag.gov.tr/duyuru/27455/guney-marmara-kalkinma-ajansi-personel-alim-ilani/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.karacadag.gov.tr/duyuru/27455/guney-marmara-kalkinma-ajansi-personel-alim-ilani/",
-    "lastAttempt": "İncelenen sayfada açık başvuru ve P94 şartı birlikte doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. P94 uygunluğu ve güncel başvuru dönemi birlikte doğrulanamadı."
   },
   "https://www.karacadag.gov.tr/duyuru/27454/tc-serhat-kalkinma-ajansi-serka-personel-alim-ilani/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.karacadag.gov.tr/duyuru/27454/tc-serhat-kalkinma-ajansi-serka-personel-alim-ilani/",
-    "lastAttempt": "İncelenen sayfada açık başvuru ve P94 şartı birlikte doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. P94 uygunluğu ve güncel başvuru dönemi birlikte doğrulanamadı."
   },
   "https://www.karacadag.gov.tr/duyuru/27452/cukurova-kalkinma-ajansi-personel-alim-ilani/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.karacadag.gov.tr/duyuru/27452/cukurova-kalkinma-ajansi-personel-alim-ilani/",
-    "lastAttempt": "İncelenen sayfada açık başvuru ve P94 şartı birlikte doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. P94 uygunluğu ve güncel başvuru dönemi birlikte doğrulanamadı."
   },
   "https://www.karacadag.gov.tr/duyuru/27453/dogu-akdeniz-kalkinma-ajansi-personel-alim-ilani/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.karacadag.gov.tr/duyuru/27453/dogu-akdeniz-kalkinma-ajansi-personel-alim-ilani/",
-    "lastAttempt": "İncelenen sayfada açık başvuru ve P94 şartı birlikte doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. P94 uygunluğu ve güncel başvuru dönemi birlikte doğrulanamadı."
   },
   "https://www.karacadag.gov.tr/duyuru/27451/guney-ege-kalkinma-ajansi-personel-giris-sinavi-ilani/": {
     "status": "ineligible",
@@ -7815,9 +7815,9 @@
   "https://kmu.edu.tr/personel/duyuru/48741/07082026-tarihli-sozlesmeli-personel-alim-ilani/tr": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://kmu.edu.tr/personel/duyuru/48741/07082026-tarihli-sozlesmeli-personel-alim-ilani/tr",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://kmu.edu.tr/personel/duyuru/45138/sozlesmeli-personel-yedek-aday-duyurusu/tr": {
     "status": "closed",
@@ -7881,23 +7881,23 @@
   "https://kmu.edu.tr/personel/duyuru/44325/18_10_2024-tarihli-sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://kmu.edu.tr/personel/duyuru/44325/18_10_2024-tarihli-sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://kmu.edu.tr/personel/duyuru/44283/01_12_2024-tarihli-4_b-sozlesmeli-personel-alim-ilani-degerlendirme-sonuclari/tr": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://kmu.edu.tr/personel/duyuru/44283/01_12_2024-tarihli-4_b-sozlesmeli-personel-alim-ilani-degerlendirme-sonuclari/tr",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://kmu.edu.tr/personel/duyuru/44162/18_10_2024-tarihli-sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://kmu.edu.tr/personel/duyuru/44162/18_10_2024-tarihli-sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://kmu.edu.tr/personel/duyuru/44106/01122024-tarihli-sozlesmeli-personel-(4_b-)-alim-ilani/tr": {
     "status": "closed",
@@ -7909,9 +7909,9 @@
   "https://kmu.edu.tr/personel/duyuru/44083/18102024-tarihli-4_b-sozlesmeli-personel-alim-ilani-degerlendirme-sonuclari/tr": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://kmu.edu.tr/personel/duyuru/44083/18102024-tarihli-4_b-sozlesmeli-personel-alim-ilani-degerlendirme-sonuclari/tr",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://kmu.edu.tr/personel/duyuru/43902/sozlesmeli-personel-(4_b-)-alim-ilani/tr": {
     "status": "closed",
@@ -7944,16 +7944,16 @@
   "https://kmu.edu.tr/personel/duyuru/42907/29032024-tarihli-sozlesmeli-personel-alim-ilani-degerlendirme-sonuclari/tr": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://kmu.edu.tr/personel/duyuru/42907/29032024-tarihli-sozlesmeli-personel-alim-ilani-degerlendirme-sonuclari/tr",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://kmu.edu.tr/personel/duyuru/42885/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://kmu.edu.tr/personel/duyuru/42885/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://kmu.edu.tr/personel/duyuru/42875/sozlesmeli-personel-(4_b)-alim-ilani/tr": {
     "status": "closed",
@@ -7965,16 +7965,16 @@
   "https://kmu.edu.tr/personel/duyuru/42743/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://kmu.edu.tr/personel/duyuru/42743/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://kmu.edu.tr/personel/duyuru/42705/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://kmu.edu.tr/personel/duyuru/42705/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://kmu.edu.tr/personel/duyuru/42589/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
     "status": "closed",
@@ -7984,16 +7984,16 @@
   "https://kmu.edu.tr/personel/duyuru/42541/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://kmu.edu.tr/personel/duyuru/42541/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://kmu.edu.tr/personel/duyuru/42361/10112023-tarihli-sozlesmeli-personel-alim-ilani-degerlendirme-sonuclari/tr": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://kmu.edu.tr/personel/duyuru/42361/10112023-tarihli-sozlesmeli-personel-alim-ilani-degerlendirme-sonuclari/tr",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://kmu.edu.tr/personel/duyuru/42300/sozlesmeli-personel-(4_b-)-alim-ilani/tr": {
     "status": "closed",
@@ -8005,9 +8005,9 @@
   "https://kmu.edu.tr/personel/duyuru/41579/02062023-tarihli-sozlesmeli-personel-alim-ilani-degerlendirme-sonuclari/tr": {
     "status": "pending",
     "reason": "Resmî bağlantı yeniden denendi. İlanın güncel başvuru şartları doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://kmu.edu.tr/personel/duyuru/41579/02062023-tarihli-sozlesmeli-personel-alim-ilani-degerlendirme-sonuclari/tr",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://kmu.edu.tr/personel/duyuru/41514/sozlesmeli-personel-(4/b)-alim-ilani/tr": {
     "status": "closed",
@@ -8481,9 +8481,9 @@
   "https://www.kesap.bel.tr/haber/personel-alimi-ilani": {
     "status": "pending",
     "reason": "15 Ekim 2025 tarihli beş büro personeli duyurusunda KPSS ve başvuru bitiş tarihi belirtilmiyor.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.kesap.bel.tr/haber/personel-alimi-ilani",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.kestel.bel.tr/sayfa/nobetci-zabita-listesi": {
     "status": "ineligible",
@@ -10233,10 +10233,10 @@
   },
   "https://www.palu.bel.tr/duyuru/memur-alimi-muracaat-belgeleri": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Belediyenin ilan sayfasından bu kontrolde güncel başvuru tarihleri ve kadro tablosu okunamadı.",
     "evidence": "https://www.palu.bel.tr/duyuru/memur-alimi-muracaat-belgeleri",
-    "lastAttempt": "İncelenen sayfada açık başvuru ve P94 şartı birlikte doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. P94 uygunluğu ve güncel başvuru dönemi birlikte doğrulanamadı."
   },
   "https://www.payas.bel.tr/sayfa.php?idno=12": {
     "status": "pending",
@@ -10303,10 +10303,10 @@
   },
   "https://www.reyhanli.bel.tr/duyuru/reyhanli-belediye-baskanligi-ilk-defa-atanmak-uzere-sozlesmeli-personel-alimi-kesin-sinav-sonuc-ilani": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Kurum bağlantısının içeriği bu kontrolde okunamadı.",
     "evidence": "https://www.reyhanli.bel.tr/duyuru/reyhanli-belediye-baskanligi-ilk-defa-atanmak-uzere-sozlesmeli-personel-alimi-kesin-sinav-sonuc-ilani",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.reyhanli.bel.tr/duyuru/reyhanli-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-veteriner-hekim-alim-ilani-sonuclari": {
     "status": "pending",
@@ -10322,24 +10322,24 @@
   },
   "https://www.reyhanli.bel.tr/ilan/reyhanli-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Belediyenin ilan sayfasından bu kontrolde güncel başvuru tarihleri ve kadro tablosu okunamadı.",
     "evidence": "https://www.reyhanli.bel.tr/ilan/reyhanli-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.reyhanli.bel.tr/ilan/reyhanli-belediye-baskanligi-ilk-defa-atanmak-uzere-memur-alimi-yazili-sinav-kesin-sonuc-ilani": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Kurum bağlantısının içeriği bu kontrolde okunamadı.",
     "evidence": "https://www.reyhanli.bel.tr/ilan/reyhanli-belediye-baskanligi-ilk-defa-atanmak-uzere-memur-alimi-yazili-sinav-kesin-sonuc-ilani",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.reyhanli.bel.tr/ilan/reyhanli-belediye-baskanligi-ilk-defa-atanmak-uzere-memur-alim-ilani": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Belediyenin ilan sayfasından bu kontrolde güncel başvuru tarihleri ve kadro tablosu okunamadı.",
     "evidence": "https://www.reyhanli.bel.tr/ilan/reyhanli-belediye-baskanligi-ilk-defa-atanmak-uzere-memur-alim-ilani",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.reyhanli.bel.tr/ilan/reyhanli-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-veteriner-hekim-alim-ilani": {
     "status": "pending",
@@ -10349,18 +10349,18 @@
     "lastAttempt": "Adres kontrol edildi. Açık başvuru ve P94 koşulu birlikte doğrulanamadı."
   },
   "https://www.reyhanli.bel.tr/ilan/memur-alimi": {
-    "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
-    "reason": "Belediyenin ilan sayfasından bu kontrolde güncel başvuru tarihleri ve kadro tablosu okunamadı.",
+    "status": "ineligible",
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "reason": "4 Ekim 2024 tarihli duyuru, görevdeki memur ve akademisyenlerin belediyeye geçişiyle ilgili.",
     "evidence": "https://www.reyhanli.bel.tr/ilan/memur-alimi",
-    "lastAttempt": "İncelenen sayfada açık başvuru ve P94 şartı birlikte doğrulanamadı."
+    "lastAttempt": "4 Ekim 2024 tarihli duyuru, görevdeki memur ve akademisyenlerin belediyeye geçişiyle ilgili."
   },
   "https://www.reyhanli.bel.tr/duyuru/duyuru/reyhanli-belediye-baskanligi-ilk-defa-atanmak-uzere-sozlesmeli-personel-alimi-kesin-sinav-sonuc-ilani": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Kurum bağlantısının içeriği bu kontrolde okunamadı.",
     "evidence": "https://www.reyhanli.bel.tr/duyuru/duyuru/reyhanli-belediye-baskanligi-ilk-defa-atanmak-uzere-sozlesmeli-personel-alimi-kesin-sinav-sonuc-ilani",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.rize.bel.tr/duyuru/sozlesmeli-personel-ziraat-muhendisi-alim-iptali-hakkinda": {
     "status": "cancelled",
@@ -10900,10 +10900,10 @@
   },
   "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-savunma-sanayii-uzman-yardimciligi-giris-sinavi-R0pmHZ": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-savunma-sanayii-uzman-yardimciligi-giris-sinavi-R0pmHZ",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-sinav-duyurusu-oY68EI": {
     "status": "pending",
@@ -10947,31 +10947,31 @@
   },
   "https://www.ssb.gov.tr/duyuru/savunma-sanayii-uzman-yardimciligi-pozisyonu-icin-yapilan-giris-sinavi-sonucunda-yerlestirilmeye-hak-4A9Kn4": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/savunma-sanayii-uzman-yardimciligi-pozisyonu-icin-yapilan-giris-sinavi-sonucunda-yerlestirilmeye-hak-4A9Kn4",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-savunma-sanayii-uzman-yardimciligi-giris-sinavi-tfU0CQ": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-savunma-sanayii-uzman-yardimciligi-giris-sinavi-tfU0CQ",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-pozisyonu-icin-yapilan-giris-sinavi-sonucu-istihdam-edilmeye-hak-kazana-Jx2gTt": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-pozisyonu-icin-yapilan-giris-sinavi-sonucu-istihdam-edilmeye-hak-kazana-Jx2gTt",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/savunma-sanayii-uzman-yardimciligi-giris-sinavina-katilmaya-hak-kazanan-adaylara-duyuru-qhdIkb": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/savunma-sanayii-uzman-yardimciligi-giris-sinavina-katilmaya-hak-kazanan-adaylara-duyuru-qhdIkb",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-pozisyonu-icin-sozlu-sinava-katilmaya-hak-kazanan-adaylara-duyuru-ty0xMC": {
     "status": "pending",
@@ -10982,10 +10982,10 @@
   },
   "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-savunma-sanayii-uzman-yardimciligi-giris-sinavi-0xxxIp": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-savunma-sanayii-uzman-yardimciligi-giris-sinavi-0xxxIp",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-ilani-kapsaminda-yazili-sinava-katilmaya-hak-kazanan-adaylara-duy-rS1qcA": {
     "status": "closed",
@@ -11011,31 +11011,31 @@
   },
   "https://www.ssb.gov.tr/duyuru/savunma-sanayii-uzman-yardimciligi-pozisyonu-icin-yapilan-giris-sinavi-sonucunda-yerlestirilmeye-hak-y7vVFi": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/savunma-sanayii-uzman-yardimciligi-pozisyonu-icin-yapilan-giris-sinavi-sonucunda-yerlestirilmeye-hak-y7vVFi",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-savunma-sanayii-uzman-yardimciligi-giris-sinavi-Nsp92i": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-savunma-sanayii-uzman-yardimciligi-giris-sinavi-Nsp92i",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-pozisyonu-icin-yapilan-giris-sinavi-sonucu-istihdam-edilmeye-hak-kazana-L30ofX": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-pozisyonu-icin-yapilan-giris-sinavi-sonucu-istihdam-edilmeye-hak-kazana-L30ofX",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/savunma-sanayii-uzman-yardimciligi-pozisyonu-icin-yapilan-ilan-sonucu-giris-sinavina-katilmaya-hak-k-st0oyO": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/savunma-sanayii-uzman-yardimciligi-pozisyonu-icin-yapilan-ilan-sonucu-giris-sinavina-katilmaya-hak-k-st0oyO",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-pozisyonu-icin-sozlu-sinava-katilmaya-hak-kazanan-adaylara-duyuru-x79nyQ": {
     "status": "pending",
@@ -11046,24 +11046,24 @@
   },
   "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-savunma-sanayii-uzman-yardimciligi-giris-sinavi-PaNMuF": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-savunma-sanayii-uzman-yardimciligi-giris-sinavi-PaNMuF",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-ilani-kapsaminda-yazili-sinava-katilmaya-hak-kazanan-adaylara-duy-PH5Ool": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-ilani-kapsaminda-yazili-sinava-katilmaya-hak-kazanan-adaylara-duy-PH5Ool",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-sinav-duyurusu-5j3vn6": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-sinav-duyurusu-5j3vn6",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-istihdami-icin-yayimlanan-ilan-sonucu-ise-alim-komisyonu-tarafindan-0IgqvE": {
     "status": "pending",
@@ -11094,10 +11094,10 @@
   },
   "https://www.ssb.gov.tr/duyuru/savunma-sanayii-uzman-yardimciligi-giris-sinavi-erteleme-duyurusu-9W0YwN": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/savunma-sanayii-uzman-yardimciligi-giris-sinavi-erteleme-duyurusu-9W0YwN",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/savunma-sanayii-uzman-yardimciligi-pozisyonu-icin-yapilan-ilan-sonucu-giris-sinavina-katilmaya-hak-k-bIN5nF": {
     "status": "closed",
@@ -11106,10 +11106,10 @@
   },
   "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-savunma-sanayii-uzman-yardimciligi-giris-sinavi-ikh2Br": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-savunma-sanayii-uzman-yardimciligi-giris-sinavi-ikh2Br",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-pozisyonu-icin-yapilan-giris-sinavi-sonucu-istihdam-edilmeye-hak-kazana-H9Wrxf": {
     "status": "closed",
@@ -11118,10 +11118,10 @@
   },
   "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-icin-sozlu-sinav-tarihi-duyurusu-nz3H3q": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-icin-sozlu-sinav-tarihi-duyurusu-nz3H3q",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-pozisyonu-icin-sozlu-sinava-katilmaya-hak-kazanan-adaylara-duyuru-AMGuCo": {
     "status": "closed",
@@ -11135,10 +11135,10 @@
   },
   "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-sinav-duyurusu-fMWTAW": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-sinav-duyurusu-fMWTAW",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-alimi-giris-sinavi-d6sILE": {
     "status": "pending",
@@ -11164,10 +11164,10 @@
   },
   "https://www.ssb.gov.tr/duyuru/koruma-ve-guvenlik-gorevlisi-silahli-pozisyonu-icin-yapilan-sozlu-giris-sinavi-sonucuna-iliskin-duyu-0sJf17": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/koruma-ve-guvenlik-gorevlisi-silahli-pozisyonu-icin-yapilan-sozlu-giris-sinavi-sonucuna-iliskin-duyu-0sJf17",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/koruma-ve-guvenlik-gorevlisi-pozisyonu-sozlu-giris-sinavina-katilmaya-hak-kazanan-adaylara-duyuru-ZsiwpK": {
     "status": "closed",
@@ -11176,24 +11176,24 @@
   },
   "https://www.ssb.gov.tr/duyuru/koruma-ve-guvenlik-gorevlisi-pozisyonu-noter-kurasi-sonucu-sozlu-giris-sinavina-katilmaya-hak-kazana-qOaXZr": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/koruma-ve-guvenlik-gorevlisi-pozisyonu-noter-kurasi-sonucu-sozlu-giris-sinavina-katilmaya-hak-kazana-qOaXZr",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/koruma-ve-guvenlik-gorevlisi-pozisyonu-noter-kurasi-sonucu-sozlu-giris-sinavina-katilmaya-hak-kazana-kTAn2x": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/koruma-ve-guvenlik-gorevlisi-pozisyonu-noter-kurasi-sonucu-sozlu-giris-sinavina-katilmaya-hak-kazana-kTAn2x",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-koruma-ve-guvenlik-gorevlisi-giris-sinavi-ez41qO": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-koruma-ve-guvenlik-gorevlisi-giris-sinavi-ez41qO",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/savunma-sanayii-uzman-yardimciligi-pozisyonu-icin-yapilan-giris-sinavi-sonucunda-yerlestirilmeye-hak-gmtWx2": {
     "status": "closed",
@@ -11202,10 +11202,10 @@
   },
   "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-savunma-sanayii-uzman-yardimciligi-giris-sinavi-Y6RPh7": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-savunma-sanayii-uzman-yardimciligi-giris-sinavi-Y6RPh7",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/uzman-yardimciligi-giris-sinavina-katilmaya-hak-kazanan-adaylara-iliskin-duyuru-3DSZsN": {
     "status": "closed",
@@ -11214,17 +11214,17 @@
   },
   "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-savunma-sanayii-uzman-yardimciligi-giris-sinavi-oSwlzi": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-savunma-sanayii-uzman-yardimciligi-giris-sinavi-oSwlzi",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/savunma-sanayii-uzman-yardimciligi-pozisyonu-icin-yapilan-giris-sinavi-sonucunda-atamasi-yapilan-ada-m0iOMG": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/savunma-sanayii-uzman-yardimciligi-pozisyonu-icin-yapilan-giris-sinavi-sonucunda-atamasi-yapilan-ada-m0iOMG",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.ssb.gov.tr/duyuru/savunma-sanayii-uzman-yardimciligi-pozisyonu-icin-yapilan-giris-sinavi-sonucunda-yerlestirilmeye-hak-MWQRih": {
     "status": "closed",
@@ -11233,10 +11233,10 @@
   },
   "https://www.ssb.gov.tr/storage/img/OUIJA8XxTIQlztBvGXai7r6HGpOOZP14Fbb2K5Qi.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/storage/img/OUIJA8XxTIQlztBvGXai7r6HGpOOZP14Fbb2K5Qi.pdf",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://selcuk.edu.tr/icerik/duyuru/83588/selcuk-universitesi-27072026-tarihli-4b-sozlesmeli-personel-alimi-03-nolu-saglik-teknikeri-dis-protez-teknikeri-pozisyonunda-sozlesme-imzalamaya-hak-kazanan-yedek-aday-sonuclari-ilani": {
     "status": "closed",
@@ -11255,17 +11255,17 @@
   },
   "https://www.selendi.bel.tr/HOME/INDEX/GUNCEL/HABER/36297": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.selendi.bel.tr/HOME/INDEX/GUNCEL/HABER/36297",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.selendi.bel.tr//Contents//images/94cea0af-7253-bb4b-6d65-85a9510e7f29.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.selendi.bel.tr//Contents//images/94cea0af-7253-bb4b-6d65-85a9510e7f29.pdf",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.serka.gov.tr/duyuru/duyurular-t-c-dicle-kalkinma-ajansi-personel-alim-ilani/2992": {
     "status": "ineligible",
@@ -11321,10 +11321,10 @@
   },
   "https://www.siirt.bel.tr/zabitamudurlugu": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.siirt.bel.tr/zabitamudurlugu",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://pdb.siirt.edu.tr/dosya/Default.aspx?dosya=384969549": {
     "status": "pending",
@@ -11411,10 +11411,10 @@
   },
   "https://personeldb.sirnak.edu.tr/tr/menu/surekli-isci-alim-ilanlari/1922": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
     "evidence": "https://personeldb.sirnak.edu.tr/tr/menu/surekli-isci-alim-ilanlari/1922",
-    "lastAttempt": "İncelenen sayfada açık başvuru ve P94 şartı birlikte doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. P94 uygunluğu ve güncel başvuru dönemi birlikte doğrulanamadı."
   },
   "https://www.sisli.bel.tr/duyuru/52/zabita-mudurlugu-antika-pazar-yonetmeligi": {
     "status": "ineligible",
@@ -11425,10 +11425,10 @@
   },
   "http://www.altinyayla.bel.tr/?pnum=9&pt=Zab%C4%B1ta+M%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "http://www.altinyayla.bel.tr/?pnum=9&pt=Zab%C4%B1ta+M%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://personel.sivas.edu.tr/sayfa/yabanci-uyruklu-personel-alimi-ile-ilgili-esaslar-ve-yok-yazilari-51a8d369d9c00c19": {
     "status": "ineligible",
@@ -11446,10 +11446,10 @@
   },
   "https://kariyerkapisi.gov.tr/isealim": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Kariyer Kapısı sayfasında bu başvuru için öğrenim ve puan türü doğrulanamadı.",
     "evidence": "https://kariyerkapisi.gov.tr/isealim",
-    "lastAttempt": "İncelenen sayfada açık başvuru ve P94 şartı birlikte doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. P94 uygunluğu ve güncel başvuru dönemi birlikte doğrulanamadı."
   },
   "https://bagtasi.bel.tr/duyuru/gecici-isci-alimi-ilani": {
     "status": "closed",
@@ -11612,9 +11612,9 @@
   "https://www.cumhuriyet.edu.tr/duyuru/37835-2026-kpss-ortaogretim-sinavi-icin-salon-gorevlisi-duyurusu": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.cumhuriyet.edu.tr/duyuru/37835-2026-kpss-ortaogretim-sinavi-icin-salon-gorevlisi-duyurusu",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/37707-4-b-sozlesmeli-personel-alim-sonuc-listesi": {
     "status": "closed",
@@ -11639,9 +11639,9 @@
   "https://www.cumhuriyet.edu.tr/duyuru/37081-turk-muzigi-bolumu-ozel-yetenek-giris-sinavi-kilavuzu-hakkinda-duyuru": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.cumhuriyet.edu.tr/duyuru/37081-turk-muzigi-bolumu-ozel-yetenek-giris-sinavi-kilavuzu-hakkinda-duyuru",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/37014-2026-tipta-uzmanlik-egitimi-giris-sinavi-tus-1-donem-ek-yerlestirme-sonuclari-kapsaminda-universitemizde-egitim-almaya-hak-kazananlarin-dikkatine": {
     "status": "ineligible",
@@ -11674,9 +11674,9 @@
   "https://www.cumhuriyet.edu.tr/personel/duyuru/36245-2025-tipta-yan-dal-uzmanlik-egitimi-giris-sinavi-ydus-2-donem-yerlestirme-sonuclari": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.cumhuriyet.edu.tr/personel/duyuru/36245-2025-tipta-yan-dal-uzmanlik-egitimi-giris-sinavi-ydus-2-donem-yerlestirme-sonuclari",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/36052-sozlesmeli-personel-on-ucuncu-yedek-alim-duyurusu": {
     "status": "closed",
@@ -11695,23 +11695,23 @@
   "https://www.cumhuriyet.edu.tr/duyuru/35809-meb-ags-akademi-giris-sinavi-hazirlik-kursu-hakkinda-duyuru": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.cumhuriyet.edu.tr/duyuru/35809-meb-ags-akademi-giris-sinavi-hazirlik-kursu-hakkinda-duyuru",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/26206-2025-dis-hekimliginde-uzmanlik-egitimi-giris-sinavi-dus-2-donem-yerlestirme-sonuclari-kapsaminda-universitemizde-egitim-almaya-hak-kazananlarin-dikkatine": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.cumhuriyet.edu.tr/personel/duyuru/26206-2025-dis-hekimliginde-uzmanlik-egitimi-giris-sinavi-dus-2-donem-yerlestirme-sonuclari-kapsaminda-universitemizde-egitim-almaya-hak-kazananlarin-dikkatine",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/35486-2025-tipta-uzmanlik-egitimi-giris-sinavi-tus-2-donem-ek-yerlestirme-sonuclari-kapsaminda-universitemizde-egitim-almaya-hak-kazananlarin-dikkatine": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.cumhuriyet.edu.tr/personel/duyuru/35486-2025-tipta-uzmanlik-egitimi-giris-sinavi-tus-2-donem-ek-yerlestirme-sonuclari-kapsaminda-universitemizde-egitim-almaya-hak-kazananlarin-dikkatine",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/35436-sozlesmeli-personel-on-ikinci-yedek-alim-duyurusu": {
     "status": "closed",
@@ -11737,9 +11737,9 @@
   "https://www.cumhuriyet.edu.tr/personel/duyuru/27893-2025-tipta-uzmanlik-egitimi-giris-sinavi-tus-2-donem-yerlestirme-sonuclari-kapsaminda-universitemizde-egitim-almaya-hak-kazananlarin-dikkatine": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.cumhuriyet.edu.tr/personel/duyuru/27893-2025-tipta-uzmanlik-egitimi-giris-sinavi-tus-2-donem-yerlestirme-sonuclari-kapsaminda-universitemizde-egitim-almaya-hak-kazananlarin-dikkatine",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/35160-sozlesmeli-personel-dokuzuncu-yedek-alim-duyurusu": {
     "status": "closed",
@@ -11786,16 +11786,16 @@
   "https://www.cumhuriyet.edu.tr/duyuru/34584-2025-2026-egitim-ogretim-yili-turk-muzigi-devlet-konservatuvari-ozel-yetenek-giris-sinavi-kilavuzu": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.cumhuriyet.edu.tr/duyuru/34584-2025-2026-egitim-ogretim-yili-turk-muzigi-devlet-konservatuvari-ozel-yetenek-giris-sinavi-kilavuzu",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/34551-2025-tipta-uzmanlik-egitimi-giris-sinavi-tus-1-ek-donem-yerlestirme-sonuclari-kapsaminda-universitemizde-egitim-almaya-hak-kazananlarin-dikkatine": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.cumhuriyet.edu.tr/personel/duyuru/34551-2025-tipta-uzmanlik-egitimi-giris-sinavi-tus-1-ek-donem-yerlestirme-sonuclari-kapsaminda-universitemizde-egitim-almaya-hak-kazananlarin-dikkatine",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/34550-sozlesmeli-personel-ucuncu-yedek-alim-duyurusu": {
     "status": "ineligible",
@@ -11807,9 +11807,9 @@
   "https://www.cumhuriyet.edu.tr/personel/duyuru/26206-2025-dis-hekimliginde-uzmanlik-egitimi-giris-sinavi-dus-1-donem-yerlestirme-sonuclarina-gore-universitemize-atananlarin-duyurusu": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.cumhuriyet.edu.tr/personel/duyuru/26206-2025-dis-hekimliginde-uzmanlik-egitimi-giris-sinavi-dus-1-donem-yerlestirme-sonuclarina-gore-universitemize-atananlarin-duyurusu",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.cumhuriyet.edu.tr/duyuru/34476-sozlesmeli-personel-yedek-alim-duyurusu": {
     "status": "ineligible",
@@ -11828,9 +11828,9 @@
   "https://www.cumhuriyet.edu.tr/personel/duyuru/27893-2025-tipta-uzmanlik-egitimi-giris-sinavi-tus-1-donem-yerlestirme-sonuclari-kapsaminda-universitemizde-egitim-almaya-hak-kazananlarin-dikkatine": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.cumhuriyet.edu.tr/personel/duyuru/27893-2025-tipta-uzmanlik-egitimi-giris-sinavi-tus-1-donem-yerlestirme-sonuclari-kapsaminda-universitemizde-egitim-almaya-hak-kazananlarin-dikkatine",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/34282-4-b-sozlesmeli-personel-alimi-sonuc-listesi": {
     "status": "closed",
@@ -11849,30 +11849,30 @@
   "https://www.cumhuriyet.edu.tr/personel/duyuru/33993-eski-hukumlu-terorle-mucadelede-malul-sayilmayacak-sekilde-yaralanan-surekli-isci-alimi-sozlu-sinav-duyurusu": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.cumhuriyet.edu.tr/personel/duyuru/33993-eski-hukumlu-terorle-mucadelede-malul-sayilmayacak-sekilde-yaralanan-surekli-isci-alimi-sozlu-sinav-duyurusu",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/33972-eski-hukumlu-isci-alimi-kapsaminda-yedek-sirasindan-sozlu-sinava-girmeye-hak-kazananaday-listesi": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.cumhuriyet.edu.tr/personel/duyuru/33972-eski-hukumlu-isci-alimi-kapsaminda-yedek-sirasindan-sozlu-sinava-girmeye-hak-kazananaday-listesi",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/33920-eski-hukumlu-terorle-mucadelede-malul-sayilmayacak-sekilde-yaralanan-isci-alimi-kapsaminda-sozlu-sinava-girmeye-hak-kazanan-adaylar-hakkinda-duyuru": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.cumhuriyet.edu.tr/personel/duyuru/33920-eski-hukumlu-terorle-mucadelede-malul-sayilmayacak-sekilde-yaralanan-isci-alimi-kapsaminda-sozlu-sinava-girmeye-hak-kazanan-adaylar-hakkinda-duyuru",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/33871-eski-hukumlu-terorle-mucadelede-malul-sayilmayacak-sekilde-yaralanan-isci-alimi-kapsaminda-kuraya-tabi-isim-listesi": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.cumhuriyet.edu.tr/personel/duyuru/33871-eski-hukumlu-terorle-mucadelede-malul-sayilmayacak-sekilde-yaralanan-isci-alimi-kapsaminda-kuraya-tabi-isim-listesi",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/33824-eski-hukumlu-terorle-mucadelede-malul-sayilmayacak-sekilde-yaralanan-isci-alim-ilani": {
     "status": "pending",
@@ -11884,44 +11884,44 @@
   "https://www.cumhuriyet.edu.tr/personel/duyuru/27893-2024-tipta-uzmanlik-egitimi-giris-sinavi-tus-2-donem-yerlestirme-sonuclari-kapsaminda-universitemizde-egitim-almaya-hak-kazananlarin-dikkatine": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.cumhuriyet.edu.tr/personel/duyuru/27893-2024-tipta-uzmanlik-egitimi-giris-sinavi-tus-2-donem-yerlestirme-sonuclari-kapsaminda-universitemizde-egitim-almaya-hak-kazananlarin-dikkatine",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/26206-2024-dis-hekimliginde-uzmanlik-egitimi-giris-sinavi-dus-2-donem-yerlestirme-sonuclarina-gore-universitemize-atananlarin-duyurusu": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.cumhuriyet.edu.tr/personel/duyuru/26206-2024-dis-hekimliginde-uzmanlik-egitimi-giris-sinavi-dus-2-donem-yerlestirme-sonuclarina-gore-universitemize-atananlarin-duyurusu",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/32219-2024-tipta-uzmanlik-egitimi-giris-sinavi-tus-1-donem-ek-yerlestirme-sonuclari-kapsaminda-universitemizde-egitim-almaya-hak-kazananlarin-dikkatine": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.cumhuriyet.edu.tr/personel/duyuru/32219-2024-tipta-uzmanlik-egitimi-giris-sinavi-tus-1-donem-ek-yerlestirme-sonuclari-kapsaminda-universitemizde-egitim-almaya-hak-kazananlarin-dikkatine",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/26206-2024-dis-hekimliginde-uzmanlik-egitimi-giris-sinavi-dus-1-donem-yerlestirme-sonuclarina-gore-universitemize-atananlarin-duyurusu": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.cumhuriyet.edu.tr/personel/duyuru/26206-2024-dis-hekimliginde-uzmanlik-egitimi-giris-sinavi-dus-1-donem-yerlestirme-sonuclarina-gore-universitemize-atananlarin-duyurusu",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/27893-2024-tipta-uzmanlik-egitimi-giris-sinavi-tus-1-donem-yerlestirme-sonuclari-kapsaminda-universitemizde-egitim-almaya-hak-kazananlarin-dikkatine": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.cumhuriyet.edu.tr/personel/duyuru/27893-2024-tipta-uzmanlik-egitimi-giris-sinavi-tus-1-donem-yerlestirme-sonuclari-kapsaminda-universitemizde-egitim-almaya-hak-kazananlarin-dikkatine",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/30954-sozlesmeli-eczaci-sozlu-sinav-sonucu": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.cumhuriyet.edu.tr/personel/duyuru/30954-sozlesmeli-eczaci-sozlu-sinav-sonucu",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/30950-sozlesmeli-personel-yedek-alim-duyurusu": {
     "status": "ineligible",
@@ -11947,9 +11947,9 @@
   "https://www.cumhuriyet.edu.tr/personel/duyuru/26206-2023-dis-hekimliginde-uzmanlik-egitimi-giris-sinavi-dus-2-donem-yerlestirme-sonuclarina-gore-universitemize-atananlarin-duyurusu": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.cumhuriyet.edu.tr/personel/duyuru/26206-2023-dis-hekimliginde-uzmanlik-egitimi-giris-sinavi-dus-2-donem-yerlestirme-sonuclarina-gore-universitemize-atananlarin-duyurusu",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://ubs.ikc.edu.tr/AIS/OutcomeBasedLearning/Home/Index?culture=tr-TR": {
     "status": "ineligible",
@@ -12045,9 +12045,9 @@
   "https://www.sbb.gov.tr/strateji-ve-butce-baskanligina-sozlesmeli-bilisim-personeli-alinacaktir/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.sbb.gov.tr/strateji-ve-butce-baskanligina-sozlesmeli-bilisim-personeli-alinacaktir/",
-    "lastAttempt": "İncelenen sayfada açık başvuru ve P94 şartı birlikte doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. P94 uygunluğu ve güncel başvuru dönemi birlikte doğrulanamadı."
   },
   "https://www.sbb.gov.tr/sozlesmeli-bilisim-personeli-sozlu-uygulamali-sinav-sonuclari-aciklanmistir/": {
     "status": "closed",
@@ -12073,9 +12073,9 @@
   "https://www.sumerholding.gov.tr/219 - ozel_guvenlik_duyuru_": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.sumerholding.gov.tr/219 - ozel_guvenlik_duyuru_",
-    "lastAttempt": "İncelenen sayfada açık başvuru ve P94 şartı birlikte doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. P94 uygunluğu ve güncel başvuru dönemi birlikte doğrulanamadı."
   },
   "https://www.sumerholding.gov.tr/218 - 46_personelli_hizmet_duyuru_": {
     "status": "ineligible",
@@ -12241,9 +12241,9 @@
   "https://www.tarimorman.gov.tr/Duyuru/2730/Tarim-Ve-Orman-Bakanligi-Sozlesmeli-Bilisim-Personeli-Alimi-Sinav-Duyurusu": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-11T14:08:36Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.tarimorman.gov.tr/Duyuru/2730/Tarim-Ve-Orman-Bakanligi-Sozlesmeli-Bilisim-Personeli-Alimi-Sinav-Duyurusu",
-    "lastAttempt": "Resmî bağlantı yeniden sorgulandı. Açık P94 kadrosu ve başvuru takvimi bu adresten kesinleştirilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.tarimorman.gov.tr/Duyuru/2725/Tarim-Ve-Orman-Bakanligi-4_b-Sozlesmeli-Gemi-Adami-Uygulamali-Sinav-Sonucuna-Iliskin-Duyuru": {
     "status": "ineligible",
@@ -12423,9 +12423,9 @@
   "https://tasoluk.bel.tr/duyuru/birim/zabıta-amirliği.html": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-11T14:08:36Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://tasoluk.bel.tr/duyuru/birim/zabıta-amirliği.html",
-    "lastAttempt": "Resmî bağlantı yeniden sorgulandı. Açık P94 kadrosu ve başvuru takvimi bu adresten kesinleştirilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://tbmm.gov.tr/ISAY/icerik-listesi?contentBoxName=TBMMIsciDuyurusu": {
     "status": "pending",
@@ -12955,9 +12955,9 @@
   "https://www.trabzon.edu.tr/Duyuru/11403": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-11T14:08:36Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "https://www.trabzon.edu.tr/Duyuru/11403",
-    "lastAttempt": "Resmî bağlantı yeniden sorgulandı. Açık P94 kadrosu ve başvuru takvimi bu adresten kesinleştirilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.trabzon.edu.tr/Duyuru/11547": {
     "status": "ineligible",
@@ -12976,16 +12976,16 @@
   "http://www.tunceli.bel.tr/haber/zabita-gune-denetimle-basladi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-11T14:08:36Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "http://www.tunceli.bel.tr/haber/zabita-gune-denetimle-basladi",
-    "lastAttempt": "Resmî bağlantı yeniden sorgulandı. Açık P94 kadrosu ve başvuru takvimi bu adresten kesinleştirilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "http://www.tunceli.bel.tr/birim/zabita-amirligi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-11T14:08:36Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "http://www.tunceli.bel.tr/birim/zabita-amirligi",
-    "lastAttempt": "Resmî bağlantı yeniden sorgulandı. Açık P94 kadrosu ve başvuru takvimi bu adresten kesinleştirilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "http://www.tunceli.bel.tr/duyuru/haber/zabita-gune-denetimle-basladi": {
     "status": "pending",
@@ -14101,9 +14101,9 @@
   "http://www.usak.bel.tr/duyuru/belediyemiz-sosyal-tesisler-part-time-personel-alimi-sozlu-mulakat-sonuclari-09-06-2026": {
     "status": "pending",
     "reason": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek.",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "evidence": "http://www.usak.bel.tr/duyuru/belediyemiz-sosyal-tesisler-part-time-personel-alimi-sozlu-mulakat-sonuclari-09-06-2026",
-    "lastAttempt": "Asıl ilan metnine erişilemedi."
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.uskudar.bel.tr/tr/main/announcement/istanbul-ili-uskudar-belediye-baskanligina-il/1298": {
     "status": "cancelled",
@@ -21502,22 +21502,22 @@
     "status": "pending",
     "reason": "Kurum sayfasında güncel P94 kadrosu ve başvuru dönemi birlikte doğrulanamadı.",
     "evidence": "https://www.saglik.gov.tr/TR-128795/mufettis-yardimciligi-giris-sinavi-duyurusu.html",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ve başvuru tarihleri birlikte teyit edilemedi."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "Kaynak sorgulandı. P94 uygunluğu ve güncel başvuru dönemi birlikte doğrulanamadı."
   },
   "http://www.sahinbey.bel.tr/icerikler/40/100/zabita-karakollari": {
-    "status": "pending",
-    "reason": "Kurum sayfasında güncel P94 kadrosu ve başvuru dönemi birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "reason": "Belediyenin zabıta karakolları rehberi.",
     "evidence": "http://www.sahinbey.bel.tr/icerikler/40/100/zabita-karakollari",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ve başvuru tarihleri birlikte teyit edilemedi."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "Belediyenin zabıta karakolları rehberi."
   },
   "https://saruhanli.bel.tr/haber-icerik.php?icerik_id=667": {
     "status": "pending",
     "reason": "Kurum sayfasında güncel P94 kadrosu ve başvuru dönemi birlikte doğrulanamadı.",
     "evidence": "https://saruhanli.bel.tr/haber-icerik.php?icerik_id=667",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ve başvuru tarihleri birlikte teyit edilemedi."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "Kaynak sorgulandı. P94 uygunluğu ve güncel başvuru dönemi birlikte doğrulanamadı."
   },
   "https://www.sgk.gov.tr/duyuru/detay/Sosyal-Guvenlik-Denetmen-Yardimciligi-Giris-Sinavi-Sonuclarina-Iliskin-Duyuru-2026-12-01-10-46-51": {
     "status": "ineligible",
@@ -21527,32 +21527,32 @@
     "lastAttempt": "Kurum duyurusunun konusu: Sosyal Güvenlik Denetmen Yardımcılığı Giriş Sınavı Sonuçlarına İlişkin Duyuru - Sosyal Güvenlik Kurumu. Yeni P94 başvurusu açmıyor."
   },
   "https://w3.sdu.edu.tr/duyuru/14255/isgucu-uyum-programi-kapsaminda-personel-alimi": {
-    "status": "pending",
-    "reason": "Kurum sayfasında güncel P94 kadrosu ve başvuru dönemi birlikte doğrulanamadı.",
+    "status": "expired",
+    "reason": "İşgücü Uyum Programı başvuruları 4 Aralık’ta sona erdi.",
     "evidence": "https://w3.sdu.edu.tr/duyuru/14255/isgucu-uyum-programi-kapsaminda-personel-alimi",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ve başvuru tarihleri birlikte teyit edilemedi."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "İşgücü Uyum Programı başvuruları 4 Aralık’ta sona erdi."
   },
   "https://www.tkgm.gov.tr/duyurular/tapu-ve-kadastro-genel-mudurlugu-sozlesmeli-bilisim-personeli-adaylarina-yapilan-sozlu-ve-uygulamali-sinav-sonuclari-hakkinda-duyuru": {
-    "status": "pending",
-    "reason": "Kurum sayfasında güncel P94 kadrosu ve başvuru dönemi birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "reason": "Bilişim personelinin sözlü ve uygulamalı sınav sonuçları yayımlanmış.",
     "evidence": "https://www.tkgm.gov.tr/duyurular/tapu-ve-kadastro-genel-mudurlugu-sozlesmeli-bilisim-personeli-adaylarina-yapilan-sozlu-ve-uygulamali-sinav-sonuclari-hakkinda-duyuru",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ve başvuru tarihleri birlikte teyit edilemedi."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "Bilişim personelinin sözlü ve uygulamalı sınav sonuçları yayımlanmış."
   },
   "https://www.tarimorman.gov.tr/Haber/7417/Doga-Koruma-Ve-Milli-Parklar-Genel-Mudurlugu-406-Sozlesmeli-Personel-Alacak": {
     "status": "pending",
     "reason": "Kurumun ilan metni okunamadı. Yeniden kontrol edilecek.",
     "evidence": "https://www.tarimorman.gov.tr/Haber/7417/Doga-Koruma-Ve-Milli-Parklar-Genel-Mudurlugu-406-Sozlesmeli-Personel-Alacak",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bağlantıdan asıl ilan metni alınamadı."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.tarimorman.gov.tr/Duyuru/2752/Sozlesmeli-Bilisim-Personeli-Alim-Sureci-Hakkinda-Duyuru": {
     "status": "pending",
     "reason": "Kurumun ilan metni okunamadı. Yeniden kontrol edilecek.",
     "evidence": "https://www.tarimorman.gov.tr/Duyuru/2752/Sozlesmeli-Bilisim-Personeli-Alim-Sureci-Hakkinda-Duyuru",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bağlantıdan asıl ilan metni alınamadı."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://bhi.nku.edu.tr/haberler/4b-sozlesmeli-personel-alim-ilani-sonuclari/s/72704": {
     "status": "ineligible",
@@ -21565,22 +21565,22 @@
     "status": "pending",
     "reason": "Kurum sayfasında güncel P94 kadrosu ve başvuru dönemi birlikte doğrulanamadı.",
     "evidence": "https://personel.ticaret.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozlu-uygulamali-sinav-sonuclarina-iliskin-duyuru-30-11-2026",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ve başvuru tarihleri birlikte teyit edilemedi."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://personel.gop.edu.tr:443/duyuruDetay.aspx?d=tr-TR&m=duyuru_detay&mk=36044&id=55451": {
-    "status": "pending",
-    "reason": "Kurum sayfasında güncel P94 kadrosu ve başvuru dönemi birlikte doğrulanamadı.",
+    "status": "expired",
+    "reason": "Yedek adayların evrak teslim süresi 8 Aralık’ta sona erdi.",
     "evidence": "https://personel.gop.edu.tr:443/duyuruDetay.aspx?d=tr-TR&m=duyuru_detay&mk=36044&id=55451",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ve başvuru tarihleri birlikte teyit edilemedi."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "Yedek adayların evrak teslim süresi 8 Aralık’ta sona erdi."
   },
   "https://personel.gop.edu.tr:443/duyuruDetay.aspx?d=tr-TR&m=duyuru_detay&mk=36044&id=55349": {
-    "status": "pending",
-    "reason": "Kurum sayfasında güncel P94 kadrosu ve başvuru dönemi birlikte doğrulanamadı.",
+    "status": "expired",
+    "reason": "Yedek adayların evrak teslim süresi 3 Aralık’ta sona erdi.",
     "evidence": "https://personel.gop.edu.tr:443/duyuruDetay.aspx?d=tr-TR&m=duyuru_detay&mk=36044&id=55349",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ve başvuru tarihleri birlikte teyit edilemedi."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "Yedek adayların evrak teslim süresi 3 Aralık’ta sona erdi."
   },
   "https://www.trabzon.edu.tr/Duyuru/12485": {
     "status": "ineligible",
@@ -21607,8 +21607,8 @@
     "status": "pending",
     "reason": "Kurum sayfasında güncel P94 kadrosu ve başvuru dönemi birlikte doğrulanamadı.",
     "evidence": "http://pdb.trakya.edu.tr/pages/sozlesmeli-personel-ilanlari",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ve başvuru tarihleri birlikte teyit edilemedi."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "Kaynak sorgulandı. P94 uygunluğu ve güncel başvuru dönemi birlikte doğrulanamadı."
   },
   "https://pdb.trakya.edu.tr/news/03-08-2026-tarihli-4-b-sozlesmeli-personel-alimi-ilani-basvuru-sonuclari-13--yedek-duyurusu": {
     "status": "ineligible",
@@ -21744,18 +21744,18 @@
     "lastAttempt": "Kurum duyurusunun konusu: Zabıta Ekiplerimiz Sağlıksız Ete Geçit Vermedi | Adıyaman Belediyesi. Yeni P94 başvurusu açmıyor."
   },
   "https://www.afyon.bel.tr/guncel/ihaleler/is-guvenligi-uzmani-is-yeri-hekimi-ve-saglik-personeli-hizmeti-alimi": {
-    "status": "pending",
-    "reason": "Kurum sayfasında güncel P94 kadrosu ve başvuru dönemi birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "reason": "İş sağlığı ve güvenliği hizmet alımı ihalesi.",
     "evidence": "https://www.afyon.bel.tr/guncel/ihaleler/is-guvenligi-uzmani-is-yeri-hekimi-ve-saglik-personeli-hizmeti-alimi",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ve başvuru tarihleri birlikte teyit edilemedi."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "İş sağlığı ve güvenliği hizmet alımı ihalesi."
   },
   "https://www.almus.bel.tr/birim/zabita-amirligi": {
     "status": "pending",
     "reason": "Kurumun ilan metni okunamadı. Yeniden kontrol edilecek.",
     "evidence": "https://www.almus.bel.tr/birim/zabita-amirligi",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bağlantıdan asıl ilan metni alınamadı."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.arnavutkoy.bel.tr/haberler/1623/cocuklarimizin-sagligi-icin-kantin-denetimlerimizi-suerduerueyoruz": {
     "status": "ineligible",
@@ -21782,36 +21782,36 @@
     "status": "pending",
     "reason": "Kurumun ilan metni okunamadı. Yeniden kontrol edilecek.",
     "evidence": "https://www.bismil.bel.tr/duyuru/duyuru/kurum-disi-isci-alimi-mulakat-sinav-sonuclari",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bağlantıdan asıl ilan metni alınamadı."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.bozkurt.bel.tr/zabita-ekiplerimizden-market-denetimi/579/": {
-    "status": "pending",
-    "reason": "Kurum sayfasında güncel P94 kadrosu ve başvuru dönemi birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "reason": "Zabıtanın market denetimine ilişkin belediye haberi.",
     "evidence": "https://www.bozkurt.bel.tr/zabita-ekiplerimizden-market-denetimi/579/",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ve başvuru tarihleri birlikte teyit edilemedi."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "Zabıtanın market denetimine ilişkin belediye haberi."
   },
   "https://www.canakkaleayvacik.bel.tr/Gundem/DuyuruDetay/8521": {
     "status": "pending",
     "reason": "Kurum sayfasında güncel P94 kadrosu ve başvuru dönemi birlikte doğrulanamadı.",
     "evidence": "https://www.canakkaleayvacik.bel.tr/Gundem/DuyuruDetay/8521",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ve başvuru tarihleri birlikte teyit edilemedi."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "Kaynak sorgulandı. P94 uygunluğu ve güncel başvuru dönemi birlikte doğrulanamadı."
   },
   "https://www.cerkes.bel.tr/toki-ilkogretim-ve-ortaogretim-okulunda-minik-ogrencilerimizin-heyecanina-ortak-olduk": {
-    "status": "pending",
-    "reason": "Kurum sayfasında güncel P94 kadrosu ve başvuru dönemi birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "reason": "Çerkeş Belediyesinin okul ziyareti haberi.",
     "evidence": "https://www.cerkes.bel.tr/toki-ilkogretim-ve-ortaogretim-okulunda-minik-ogrencilerimizin-heyecanina-ortak-olduk",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ve başvuru tarihleri birlikte teyit edilemedi."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "Çerkeş Belediyesinin okul ziyareti haberi."
   },
   "https://derik.bel.tr/haber.php?s=zabita-mudurlugumuzden-zincir-marketlere-denetim": {
     "status": "pending",
     "reason": "Kurumun ilan metni okunamadı. Yeniden kontrol edilecek.",
     "evidence": "https://derik.bel.tr/haber.php?s=zabita-mudurlugumuzden-zincir-marketlere-denetim",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bağlantıdan asıl ilan metni alınamadı."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.fatih.bel.tr/tr/main/news/fatihte-raflara-guven-tuketiciye-destek-icin-/12097": {
     "status": "ineligible",
@@ -21824,43 +21824,43 @@
     "status": "pending",
     "reason": "Kurumun ilan metni okunamadı. Yeniden kontrol edilecek.",
     "evidence": "https://giresun.bel.tr/2026/12/04/giresun-belediyesi-zabita-ekiplerinden-marketlere-siki-denetim/",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bağlantıdan asıl ilan metni alınamadı."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.gordes.bel.tr/haber/birim/zabita-amirligi": {
     "status": "pending",
     "reason": "Kurumun ilan metni okunamadı. Yeniden kontrol edilecek.",
     "evidence": "https://www.gordes.bel.tr/haber/birim/zabita-amirligi",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bağlantıdan asıl ilan metni alınamadı."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.isparta.bel.tr/mertin-zabita-olma-hayali-gercek-oldu": {
     "status": "pending",
     "reason": "Kurumun ilan metni okunamadı. Yeniden kontrol edilecek.",
     "evidence": "https://www.isparta.bel.tr/mertin-zabita-olma-hayali-gercek-oldu",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bağlantıdan asıl ilan metni alınamadı."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.kandira.bel.tr/duyuru/haber/kandira-da-okul-kantinlerine-zabita-denetimi": {
     "status": "pending",
     "reason": "Kurumun ilan metni okunamadı. Yeniden kontrol edilecek.",
     "evidence": "https://www.kandira.bel.tr/duyuru/haber/kandira-da-okul-kantinlerine-zabita-denetimi",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bağlantıdan asıl ilan metni alınamadı."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.kayseri.bel.tr/haberler/kayseri-buyuksehirde-yeni-donem-zabita-akademisi3334733347": {
-    "status": "pending",
-    "reason": "Kurum sayfasında güncel P94 kadrosu ve başvuru dönemi birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "reason": "Kayseri Büyükşehir Belediyesinin Zabıta Akademisi haberi.",
     "evidence": "https://www.kayseri.bel.tr/haberler/kayseri-buyuksehirde-yeni-donem-zabita-akademisi3334733347",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ve başvuru tarihleri birlikte teyit edilemedi."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "Kayseri Büyükşehir Belediyesinin Zabıta Akademisi haberi."
   },
   "https://www.kesan.bel.tr/kesan-belediye-baskanligi-memur-alimi-sinav-sonuclarina-iliskin-duyuru": {
     "status": "pending",
     "reason": "Kurumun ilan metni okunamadı. Yeniden kontrol edilecek.",
     "evidence": "https://www.kesan.bel.tr/kesan-belediye-baskanligi-memur-alimi-sinav-sonuclarina-iliskin-duyuru",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bağlantıdan asıl ilan metni alınamadı."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.koycegiz.bel.tr/birim/zabita-amirligi": {
     "status": "ineligible",
@@ -21873,8 +21873,8 @@
     "status": "pending",
     "reason": "Kurumun ilan metni okunamadı. Yeniden kontrol edilecek.",
     "evidence": "https://www.koycegiz.bel.tr/duyuru/birim/zabita-amirligi",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bağlantıdan asıl ilan metni alınamadı."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.meram.bel.tr/haber/meram-zabitasi-ndan-vuslat-oncesi-siki-denetim-2824": {
     "status": "ineligible",
@@ -21887,15 +21887,15 @@
     "status": "pending",
     "reason": "Kurumun ilan metni okunamadı. Yeniden kontrol edilecek.",
     "evidence": "https://merzifon.bel.tr/etkinlik/kurum-disi-kamu-isci-alimina-ait-sozlu-ve-uygulamali-sinav-sonuc-listesidir-8",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bağlantıdan asıl ilan metni alınamadı."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://merzifon.bel.tr/etkinlik/kurum-disi-kamu-isci-alimina-ait-basvurusu-uygun-gorulen-adaylarin-listesidir-8": {
     "status": "pending",
     "reason": "Kurumun ilan metni okunamadı. Yeniden kontrol edilecek.",
     "evidence": "https://merzifon.bel.tr/etkinlik/kurum-disi-kamu-isci-alimina-ait-basvurusu-uygun-gorulen-adaylarin-listesidir-8",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bağlantıdan asıl ilan metni alınamadı."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://www.niksar.bel.tr/duyurular/daimi-isci-alimi-mulakata-girecek-adaylar-listesi?176": {
     "status": "closed",
@@ -21915,8 +21915,8 @@
     "status": "pending",
     "reason": "Kurum sayfasında güncel P94 kadrosu ve başvuru dönemi birlikte doğrulanamadı.",
     "evidence": "https://www.onikisubat.bel.tr/Ihaleler?IhaleID=169",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ve başvuru tarihleri birlikte teyit edilemedi."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "Kaynak sorgulandı. P94 uygunluğu ve güncel başvuru dönemi birlikte doğrulanamadı."
   },
   "https://www.osmaneli.bel.tr/Post.aspx?id=1018": {
     "status": "ineligible",
@@ -21933,11 +21933,11 @@
     "lastAttempt": "Alım şehir plancısı içindir."
   },
   "https://www.sahinbey.bel.tr/icerikler/40/100/zabita-karakollari": {
-    "status": "pending",
-    "reason": "Kurum sayfasında güncel P94 kadrosu ve başvuru dönemi birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "reason": "Belediyenin zabıta karakolları rehberi.",
     "evidence": "https://www.sahinbey.bel.tr/icerikler/40/100/zabita-karakollari",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ve başvuru tarihleri birlikte teyit edilemedi."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "Belediyenin zabıta karakolları rehberi."
   },
   "https://saray.bel.tr/haber/saray-belediyesi-nden-marketlere-denetim-son-kullanma-tarihi-gecmis-urunlere-ceza": {
     "status": "ineligible",
@@ -21950,22 +21950,22 @@
     "status": "pending",
     "reason": "Kurum sayfasında güncel P94 kadrosu ve başvuru dönemi birlikte doğrulanamadı.",
     "evidence": "https://www.saruhanli.bel.tr/haber-icerik.php?icerik_id=667",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ve başvuru tarihleri birlikte teyit edilemedi."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "Kaynak sorgulandı. P94 uygunluğu ve güncel başvuru dönemi birlikte doğrulanamadı."
   },
   "https://www.siverek.bel.tr/haber/siverek-zabitasi-yuzlerce-kilo-sahte-pekmezi-imha-etti": {
-    "status": "pending",
-    "reason": "Kurum sayfasında güncel P94 kadrosu ve başvuru dönemi birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "reason": "Siverek Belediyesinin gıda denetimi haberi.",
     "evidence": "https://www.siverek.bel.tr/haber/siverek-zabitasi-yuzlerce-kilo-sahte-pekmezi-imha-etti",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ve başvuru tarihleri birlikte teyit edilemedi."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "Siverek Belediyesinin gıda denetimi haberi."
   },
   "https://www.siverek.bel.tr/haber/siverek-zabitasindan-lise-ogrencilerine-guvenilir-gida-semineri": {
-    "status": "pending",
-    "reason": "Kurum sayfasında güncel P94 kadrosu ve başvuru dönemi birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "reason": "Siverek Belediyesinin lise öğrencilerine verdiği seminerin haberi.",
     "evidence": "https://www.siverek.bel.tr/haber/siverek-zabitasindan-lise-ogrencilerine-guvenilir-gida-semineri",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ve başvuru tarihleri birlikte teyit edilemedi."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "Siverek Belediyesinin lise öğrencilerine verdiği seminerin haberi."
   },
   "https://www.turgutlu.bel.tr/sayfa.html?s=duyurular/ilk-defa-atanmak-uzere-sozlesmelipersonel-muhendis-alimi-sinavsonucu": {
     "status": "closed",
@@ -21989,11 +21989,11 @@
     "lastAttempt": "Belediye duyurusunun konusu mühendis alımıdır."
   },
   "https://www.turgutlu.bel.tr/sayfa.html?s=duyurular/belediye-baskanligimiza-ait-ilk-defa-atanmak-uzere-sozlesmeli-personel-mimar-alim-sonucu": {
-    "status": "pending",
-    "reason": "Kurum sayfasında güncel P94 kadrosu ve başvuru dönemi birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "reason": "Turgutlu Belediyesi mimar alımının sonucunu yayımlamış.",
     "evidence": "https://www.turgutlu.bel.tr/sayfa.html?s=duyurular/belediye-baskanligimiza-ait-ilk-defa-atanmak-uzere-sozlesmeli-personel-mimar-alim-sonucu",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ve başvuru tarihleri birlikte teyit edilemedi."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "Turgutlu Belediyesi mimar alımının sonucunu yayımlamış."
   },
   "https://www.turgutlu.bel.tr/sayfa.html?s=duyurular/ilk-defa-atanmak-uzere-sozlesmeli-personel-mimar-alimi-sozlu-sinava-hak-kazanan-cagrilan-adaylarin-isimlistesi": {
     "status": "ineligible",
@@ -22003,11 +22003,11 @@
     "lastAttempt": "Kurum duyurusunun konusu: İlk Defa Atanmak Üzere Sözleşmeli Personel (Mimar) Alımı Sözlü Sınava Hak Kazanan Adayların İsim Listesi | Turgutlu Belediyesi. Yeni P94 başvurusu açmıyor."
   },
   "https://www.turgutlu.bel.tr/sayfa.html?s=duyurular/belediye-baskanligimiza-ait-ilk-defa-atanmak-uzere-sozlesmeli-personel-mimar-alim-ilanmetni-ve-ek-1-basvuru-formu": {
-    "status": "pending",
-    "reason": "Kurum sayfasında güncel P94 kadrosu ve başvuru dönemi birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "reason": "Turgutlu Belediyesinin sonuçlandırdığı mimar alımına ait ilk duyuru.",
     "evidence": "https://www.turgutlu.bel.tr/sayfa.html?s=duyurular/belediye-baskanligimiza-ait-ilk-defa-atanmak-uzere-sozlesmeli-personel-mimar-alim-ilanmetni-ve-ek-1-basvuru-formu",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ve başvuru tarihleri birlikte teyit edilemedi."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "Turgutlu Belediyesinin sonuçlandırdığı mimar alımına ait ilk duyuru."
   },
   "https://www.yalova.bel.tr/haberler/ogrencilerimize-zabitamiz-tuketici-haklari-egitimi-veriyor": {
     "status": "ineligible",
@@ -22041,8 +22041,8 @@
     "status": "pending",
     "reason": "Kurumun ilan metni okunamadı. Yeniden kontrol edilecek.",
     "evidence": "https://www.yunak.bel.tr/duyuru/birim/zabita-amirligi",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bağlantıdan asıl ilan metni alınamadı."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://cankiri.bel.tr/haberler/baskan-esen-soforlerle-bulustu-zabita-ekipleri-soforlere-karanfil-dagitti": {
     "status": "ineligible",
@@ -22069,8 +22069,8 @@
     "status": "pending",
     "reason": "Kurum sayfasında güncel P94 kadrosu ve başvuru dönemi birlikte doğrulanamadı.",
     "evidence": "https://www.aksaray.bel.tr/HaberDetay.aspx?icerikId=6483&ZABITADAN-OKUL-KANTINLERINDE-SIKI-DENETIM",
-    "checkedAt": "2026-12-11T10:07:41Z",
-    "lastAttempt": "Bu kontrolde açık bir P94 kadrosu ve başvuru tarihleri birlikte teyit edilemedi."
+    "checkedAt": "2026-12-12T10:08:34Z",
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek."
   },
   "https://pdb.alanya.edu.tr/duyuru/sozlesmeli-personel-alim-ilani-3/": {
     "status": "verified",
@@ -22383,16 +22383,16 @@
   },
   "https://www.cine.bel.tr/haber/belediyemizin-oz-kaynaklariyla-zabita-mudurlugumuzun-arac-filosuna-iki-yeni-motosiklet-kazandirdik": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Asıl ilan metnine erişilemedi.",
-    "lastAttempt": "Asıl ilan metnine erişilemedi.",
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek.",
     "evidence": "https://www.cine.bel.tr/haber/belediyemizin-oz-kaynaklariyla-zabita-mudurlugumuzun-arac-filosuna-iki-yeni-motosiklet-kazandirdik"
   },
   "https://www.cine.bel.tr/duyuru/haber/belediyemizin-oz-kaynaklariyla-zabita-mudurlugumuzun-arac-filosuna-iki-yeni-motosiklet-kazandirdik": {
     "status": "pending",
-    "checkedAt": "2026-12-11T13:08:12Z",
+    "checkedAt": "2026-12-12T10:08:34Z",
     "reason": "Asıl ilan metnine erişilemedi.",
-    "lastAttempt": "Asıl ilan metnine erişilemedi.",
+    "lastAttempt": "İlan içeriği bu kontrolde doğrulanamadı. Erişim ve ekler yeniden incelenecek.",
     "evidence": "https://www.cine.bel.tr/duyuru/haber/belediyemizin-oz-kaynaklariyla-zabita-mudurlugumuzun-arac-filosuna-iki-yeni-motosiklet-kazandirdik"
   },
   "https://www.kocaeli.gov.tr/2026-yili-merkez-ve-tasra-teskilatinda-calistirilmak-uzere-4b-sozlesmeli-personel-alimina-iliskin-sozlu-sinav-duyurusu7-merkezicerik": {
