@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-19T00:01:55+03:00",
-  "coverage": "12 Aralık 2026 saat 16.07 TSİ itibarıyla kısmi kontrol. Kuyruktaki 140 adres, süresi dolmamış ilanların 13 kaynak adresi ve 19 Kasım–12 Aralık Resmî Gazete çeşitli ilanlar dizinleri sorgulandı. Bornova zabıta duyurusu, kasımda sona eren alımın sınav sonucunu ve atama işlemlerini kapsıyor. Çankırı ve Samsun dahil adliye, nüfus, OGM, belediye, il özel idaresi, KİT ve üniversitelerin resmî alan adları ayrıca arandı. 33458 sayılı Resmî Gazete’nin içindekiler bölümü görüldü. Günlük sayının çeşitli ilan ekleri ile önceki sayıların tamamı doğrulanamadı. ÖSYM, Kariyer Kapısı, SBB, İŞKUR, ilan.gov.tr, OGM, Nüfus/İçişleri, Adalet ve Yerel Yönetimler ana listelerinin dönem kapsamı eksik. İncelenen kaynaklarda yeni P94 ilanı, önemli düzeltme veya iptal doğrulanmadı.",
+  "coverage": "12 Aralık 2026 saat 17.08 TSİ itibarıyla kısmi kontrol. İçişleri Bakanlığının 1.170 kişilik alımında başvuru 18 Aralık saat 16.00’ya uzatıldı. Akıştaki 20 P94 kaydının tarihi güncellendi. 33458 sayılı Resmî Gazete’nin çeşitli ilanlar dizini okundu. Dokuz ekten biri doğrudan açıldı. İçişleri ekinin 12957/1-1 sayılı metni yayımlanmış kopyalarıyla karşılaştırıldı. Kuyruktaki 140 adres, önceki akışta süresi dolmamış ilanların 13 kaynak adresi ve 19 Kasım–12 Aralık Resmî Gazete dizinleri sorgulandı. Öncelikli iller, belde belediyeleri, il özel idareleri, adliyeler, KİT ve üniversiteler için ayrıca arama yapıldı. ÖSYM, Kariyer Kapısı, SBB, İŞKUR, ilan.gov.tr, OGM, Nüfus/İçişleri, Adalet, Yerel Yönetimler ve Resmî Gazete eklerinin dönem kapsamı eksik.",
   "notices": [
     {
       "id": "tob-2026-12-15-temizlik-cankiri",
@@ -985,9 +985,9 @@
       "quota": 8,
       "year": 2026,
       "min": 60,
-      "conditions": "Ortaöğretim kurumlarının Elektrik-Elektronik Teknolojisi alanı ve dalları ya da Elektrik veya Elektronik bölümü. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. Başvuru e-Devlet üzerinden 11 Aralık saat 16.00’ya kadar yapılır. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
+      "conditions": "Ortaöğretim kurumlarının Elektrik-Elektronik Teknolojisi alanı ve dalları ya da Elektrik veya Elektronik bölümü. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. 12 Aralık 2026 tarihli ve 33458 sayılı Resmî Gazete’deki süre uzatımıyla e-Devlet başvuruları 18 Aralık saat 16.00’ya kadar devam eder. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
       "start": "2026-12-07",
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123.pdf"
     },
     {
@@ -998,9 +998,9 @@
       "quota": 3,
       "year": 2026,
       "min": 60,
-      "conditions": "Tesisat Teknolojisi ve İklimlendirme alanının ilgili dalları veya Sıhhi Tesisat-Isıtma bölümü dalları. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. Başvuru e-Devlet üzerinden 11 Aralık saat 16.00’ya kadar yapılır. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
+      "conditions": "Tesisat Teknolojisi ve İklimlendirme alanının ilgili dalları veya Sıhhi Tesisat-Isıtma bölümü dalları. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. 12 Aralık 2026 tarihli ve 33458 sayılı Resmî Gazete’deki süre uzatımıyla e-Devlet başvuruları 18 Aralık saat 16.00’ya kadar devam eder. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
       "start": "2026-12-07",
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123.pdf"
     },
     {
@@ -1011,9 +1011,9 @@
       "quota": 2,
       "year": 2026,
       "min": 60,
-      "conditions": "Tesisat Teknolojisi ve İklimlendirme alanının Soğutma ve İklimlendirme, Klima Sistemleri vb. dalları. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. Başvuru e-Devlet üzerinden 11 Aralık saat 16.00’ya kadar yapılır. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
+      "conditions": "Tesisat Teknolojisi ve İklimlendirme alanının Soğutma ve İklimlendirme, Klima Sistemleri vb. dalları. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. 12 Aralık 2026 tarihli ve 33458 sayılı Resmî Gazete’deki süre uzatımıyla e-Devlet başvuruları 18 Aralık saat 16.00’ya kadar devam eder. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
       "start": "2026-12-07",
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123.pdf"
     },
     {
@@ -1024,9 +1024,9 @@
       "quota": 2,
       "year": 2026,
       "min": 60,
-      "conditions": "Motorlu Araçlar Teknolojisi alanının Otomotiv Elektromekanik, İş Makineleri, Tarım Makineleri dalları veya Motor/İş Makineleri bölümü. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. Başvuru e-Devlet üzerinden 11 Aralık saat 16.00’ya kadar yapılır. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
+      "conditions": "Motorlu Araçlar Teknolojisi alanının Otomotiv Elektromekanik, İş Makineleri, Tarım Makineleri dalları veya Motor/İş Makineleri bölümü. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. 12 Aralık 2026 tarihli ve 33458 sayılı Resmî Gazete’deki süre uzatımıyla e-Devlet başvuruları 18 Aralık saat 16.00’ya kadar devam eder. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
       "start": "2026-12-07",
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123.pdf"
     },
     {
@@ -1037,9 +1037,9 @@
       "quota": 2,
       "year": 2026,
       "min": 60,
-      "conditions": "Mobilya ve İç Mekân Tasarımı, Ahşap Teknolojisi alanları ya da Ağaç İşleri, Mobilyacılık, Mobilya ve Dekorasyon bölümleri. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. Başvuru e-Devlet üzerinden 11 Aralık saat 16.00’ya kadar yapılır. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
+      "conditions": "Mobilya ve İç Mekân Tasarımı, Ahşap Teknolojisi alanları ya da Ağaç İşleri, Mobilyacılık, Mobilya ve Dekorasyon bölümleri. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. 12 Aralık 2026 tarihli ve 33458 sayılı Resmî Gazete’deki süre uzatımıyla e-Devlet başvuruları 18 Aralık saat 16.00’ya kadar devam eder. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
       "start": "2026-12-07",
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123.pdf"
     },
     {
@@ -1050,9 +1050,9 @@
       "quota": 103,
       "year": 2026,
       "min": 60,
-      "conditions": "Lise ve dengi okul mezunu olmak. İlçe kontenjanları arasında Kurşunlu ve Samsun 19 Mayıs ilçe yazı işleri müdürlüklerinde birer yer bulunur. Diğer birimler Ek-1/a, b ve c’de gösterilir. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. Başvuru e-Devlet üzerinden 11 Aralık saat 16.00’ya kadar yapılır. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
+      "conditions": "Lise ve dengi okul mezunu olmak. İlçe kontenjanları arasında Kurşunlu ve Samsun 19 Mayıs ilçe yazı işleri müdürlüklerinde birer yer bulunur. Diğer birimler Ek-1/a, b ve c’de gösterilir. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. 12 Aralık 2026 tarihli ve 33458 sayılı Resmî Gazete’deki süre uzatımıyla e-Devlet başvuruları 18 Aralık saat 16.00’ya kadar devam eder. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
       "start": "2026-12-07",
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123.pdf"
     },
     {
@@ -1063,9 +1063,9 @@
       "quota": 11,
       "year": 2026,
       "min": 60,
-      "conditions": "Lise ve dengi okul mezunu olmak; en az B sınıfı sürücü belgesi. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. Başvuru e-Devlet üzerinden 11 Aralık saat 16.00’ya kadar yapılır. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
+      "conditions": "Lise ve dengi okul mezunu olmak; en az B sınıfı sürücü belgesi. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. 12 Aralık 2026 tarihli ve 33458 sayılı Resmî Gazete’deki süre uzatımıyla e-Devlet başvuruları 18 Aralık saat 16.00’ya kadar devam eder. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
       "start": "2026-12-07",
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123.pdf"
     },
     {
@@ -1076,9 +1076,9 @@
       "quota": 5,
       "year": 2026,
       "min": 60,
-      "conditions": "Yiyecek İçecek Hizmetleri alanının Mutfak, Aşçılık dalları ya da herhangi bir lise mezunu olup aşçılıkta en az 3 yıl (1080 gün) çalışmış olmak. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. Başvuru e-Devlet üzerinden 11 Aralık saat 16.00’ya kadar yapılır. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
+      "conditions": "Yiyecek İçecek Hizmetleri alanının Mutfak, Aşçılık dalları ya da herhangi bir lise mezunu olup aşçılıkta en az 3 yıl (1080 gün) çalışmış olmak. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. 12 Aralık 2026 tarihli ve 33458 sayılı Resmî Gazete’deki süre uzatımıyla e-Devlet başvuruları 18 Aralık saat 16.00’ya kadar devam eder. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
       "start": "2026-12-07",
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123.pdf"
     },
     {
@@ -1089,9 +1089,9 @@
       "quota": 5,
       "year": 2026,
       "min": 60,
-      "conditions": "Lise ve dengi okul mezunu olmak. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. Başvuru e-Devlet üzerinden 11 Aralık saat 16.00’ya kadar yapılır. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
+      "conditions": "Lise ve dengi okul mezunu olmak. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. 12 Aralık 2026 tarihli ve 33458 sayılı Resmî Gazete’deki süre uzatımıyla e-Devlet başvuruları 18 Aralık saat 16.00’ya kadar devam eder. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
       "start": "2026-12-07",
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123.pdf"
     },
     {
@@ -1102,9 +1102,9 @@
       "quota": 3,
       "year": 2026,
       "min": 60,
-      "conditions": "Bahçecilik, Tarım, Ziraat, Peyzaj vb. alan/bölüm mezunu ya da herhangi bir lise mezunu olup bahçıvanlıkta en az 3 yıl (1080 gün) çalışmış olmak. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. Başvuru e-Devlet üzerinden 11 Aralık saat 16.00’ya kadar yapılır. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
+      "conditions": "Bahçecilik, Tarım, Ziraat, Peyzaj vb. alan/bölüm mezunu ya da herhangi bir lise mezunu olup bahçıvanlıkta en az 3 yıl (1080 gün) çalışmış olmak. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. 12 Aralık 2026 tarihli ve 33458 sayılı Resmî Gazete’deki süre uzatımıyla e-Devlet başvuruları 18 Aralık saat 16.00’ya kadar devam eder. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
       "start": "2026-12-07",
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123.pdf"
     },
     {
@@ -1115,9 +1115,9 @@
       "quota": 2,
       "year": 2026,
       "min": 60,
-      "conditions": "İnşaat Teknolojisi alanının ilgili dalları ya da herhangi bir lise mezunu olup meslekte en az 3 yıl (1080 gün) çalışmış olmak. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. Başvuru e-Devlet üzerinden 11 Aralık saat 16.00’ya kadar yapılır. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
+      "conditions": "İnşaat Teknolojisi alanının ilgili dalları ya da herhangi bir lise mezunu olup meslekte en az 3 yıl (1080 gün) çalışmış olmak. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. 12 Aralık 2026 tarihli ve 33458 sayılı Resmî Gazete’deki süre uzatımıyla e-Devlet başvuruları 18 Aralık saat 16.00’ya kadar devam eder. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
       "start": "2026-12-07",
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123.pdf"
     },
     {
@@ -1128,9 +1128,9 @@
       "quota": 2,
       "year": 2026,
       "min": 60,
-      "conditions": "Tesisat Teknolojisi ve İklimlendirme/Sıhhi Tesisat dalları ya da lise mezunu olup doğalgaz yakıtlı kalorifer ateşçisi sertifikası, ustalık veya kalfalık belgesi. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. Başvuru e-Devlet üzerinden 11 Aralık saat 16.00’ya kadar yapılır. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
+      "conditions": "Tesisat Teknolojisi ve İklimlendirme/Sıhhi Tesisat dalları ya da lise mezunu olup doğalgaz yakıtlı kalorifer ateşçisi sertifikası, ustalık veya kalfalık belgesi. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. 12 Aralık 2026 tarihli ve 33458 sayılı Resmî Gazete’deki süre uzatımıyla e-Devlet başvuruları 18 Aralık saat 16.00’ya kadar devam eder. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
       "start": "2026-12-07",
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123.pdf"
     },
     {
@@ -1141,9 +1141,9 @@
       "quota": 1,
       "year": 2026,
       "min": 60,
-      "conditions": "Yiyecek İçecek Hizmetleri alanı/dalı ya da herhangi bir lise mezunu olup meslekte en az 3 yıl (1080 gün) çalışmış olmak. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. Başvuru e-Devlet üzerinden 11 Aralık saat 16.00’ya kadar yapılır. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
+      "conditions": "Yiyecek İçecek Hizmetleri alanı/dalı ya da herhangi bir lise mezunu olup meslekte en az 3 yıl (1080 gün) çalışmış olmak. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. 12 Aralık 2026 tarihli ve 33458 sayılı Resmî Gazete’deki süre uzatımıyla e-Devlet başvuruları 18 Aralık saat 16.00’ya kadar devam eder. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
       "start": "2026-12-07",
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123.pdf"
     },
     {
@@ -1154,9 +1154,9 @@
       "quota": 1,
       "year": 2026,
       "min": 60,
-      "conditions": "Yiyecek İçecek Hizmetleri alanının Pasta ve Tatlı Yapımı dalı ya da herhangi bir lise mezunu olup meslekte en az 3 yıl (1080 gün) çalışmış olmak. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. Başvuru e-Devlet üzerinden 11 Aralık saat 16.00’ya kadar yapılır. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
+      "conditions": "Yiyecek İçecek Hizmetleri alanının Pasta ve Tatlı Yapımı dalı ya da herhangi bir lise mezunu olup meslekte en az 3 yıl (1080 gün) çalışmış olmak. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. 12 Aralık 2026 tarihli ve 33458 sayılı Resmî Gazete’deki süre uzatımıyla e-Devlet başvuruları 18 Aralık saat 16.00’ya kadar devam eder. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
       "start": "2026-12-07",
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123.pdf"
     },
     {
@@ -1167,9 +1167,9 @@
       "quota": 1,
       "year": 2026,
       "min": 60,
-      "conditions": "Yiyecek İçecek Hizmetleri alanının Pasta ve Tatlı Yapımı dalı ya da herhangi bir lise mezunu olup meslekte en az 3 yıl (1080 gün) çalışmış olmak. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. Başvuru e-Devlet üzerinden 11 Aralık saat 16.00’ya kadar yapılır. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
+      "conditions": "Yiyecek İçecek Hizmetleri alanının Pasta ve Tatlı Yapımı dalı ya da herhangi bir lise mezunu olup meslekte en az 3 yıl (1080 gün) çalışmış olmak. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. 12 Aralık 2026 tarihli ve 33458 sayılı Resmî Gazete’deki süre uzatımıyla e-Devlet başvuruları 18 Aralık saat 16.00’ya kadar devam eder. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
       "start": "2026-12-07",
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123.pdf"
     },
     {
@@ -1180,9 +1180,9 @@
       "quota": 1,
       "year": 2026,
       "min": 60,
-      "conditions": "Yiyecek İçecek Hizmetleri alanının Mutfak, Aşçılık dalları ya da herhangi bir lise mezunu olup meslekte en az 3 yıl (1080 gün) çalışmış olmak. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. Başvuru e-Devlet üzerinden 11 Aralık saat 16.00’ya kadar yapılır. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
+      "conditions": "Yiyecek İçecek Hizmetleri alanının Mutfak, Aşçılık dalları ya da herhangi bir lise mezunu olup meslekte en az 3 yıl (1080 gün) çalışmış olmak. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. 12 Aralık 2026 tarihli ve 33458 sayılı Resmî Gazete’deki süre uzatımıyla e-Devlet başvuruları 18 Aralık saat 16.00’ya kadar devam eder. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
       "start": "2026-12-07",
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123.pdf"
     },
     {
@@ -1193,9 +1193,9 @@
       "quota": 1,
       "year": 2026,
       "min": 60,
-      "conditions": "Yiyecek İçecek Hizmetleri alanının Mutfak, Aşçılık dalları ya da herhangi bir lise mezunu olup meslekte en az 3 yıl (1080 gün) çalışmış olmak. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. Başvuru e-Devlet üzerinden 11 Aralık saat 16.00’ya kadar yapılır. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
+      "conditions": "Yiyecek İçecek Hizmetleri alanının Mutfak, Aşçılık dalları ya da herhangi bir lise mezunu olup meslekte en az 3 yıl (1080 gün) çalışmış olmak. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. 12 Aralık 2026 tarihli ve 33458 sayılı Resmî Gazete’deki süre uzatımıyla e-Devlet başvuruları 18 Aralık saat 16.00’ya kadar devam eder. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
       "start": "2026-12-07",
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123.pdf"
     },
     {
@@ -1206,9 +1206,9 @@
       "quota": 1,
       "year": 2026,
       "min": 60,
-      "conditions": "Yiyecek İçecek Hizmetleri alanının Servis dalı ya da herhangi bir lise mezunu olup garsonlukta en az 3 yıl (1080 gün) çalışmış olmak. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. Başvuru e-Devlet üzerinden 11 Aralık saat 16.00’ya kadar yapılır. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
+      "conditions": "Yiyecek İçecek Hizmetleri alanının Servis dalı ya da herhangi bir lise mezunu olup garsonlukta en az 3 yıl (1080 gün) çalışmış olmak. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. 12 Aralık 2026 tarihli ve 33458 sayılı Resmî Gazete’deki süre uzatımıyla e-Devlet başvuruları 18 Aralık saat 16.00’ya kadar devam eder. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
       "start": "2026-12-07",
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123.pdf"
     },
     {
@@ -1219,9 +1219,9 @@
       "quota": 1,
       "year": 2026,
       "min": 60,
-      "conditions": "İnşaat Teknolojisi alanının ilgili dallarından mezun olmak veya taş ustalığında en az 3 yıl (1080 gün) çalışmış olmak. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. Başvuru e-Devlet üzerinden 11 Aralık saat 16.00’ya kadar yapılır. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
+      "conditions": "İnşaat Teknolojisi alanının ilgili dallarından mezun olmak veya taş ustalığında en az 3 yıl (1080 gün) çalışmış olmak. 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. 12 Aralık 2026 tarihli ve 33458 sayılı Resmî Gazete’deki süre uzatımıyla e-Devlet başvuruları 18 Aralık saat 16.00’ya kadar devam eder. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
       "start": "2026-12-07",
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123.pdf"
     },
     {
@@ -1232,9 +1232,9 @@
       "quota": 7,
       "year": 2026,
       "min": 60,
-      "conditions": "Lise ve dengi okul mezunu; geçerli silahlı özel güvenlik görevlisi kimlik kartı; 35 yaşını doldurmamış olmak (01.01.1992 sonrası doğanlar). 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. Başvuru e-Devlet üzerinden 11 Aralık saat 16.00’ya kadar yapılır. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
+      "conditions": "Lise ve dengi okul mezunu; geçerli silahlı özel güvenlik görevlisi kimlik kartı; 35 yaşını doldurmamış olmak (01.01.1992 sonrası doğanlar). 2026 KPSS P94 sıralamasıyla kontenjanın dört katına kadar aday sınava çağrılır. 12 Aralık 2026 tarihli ve 33458 sayılı Resmî Gazete’deki süre uzatımıyla e-Devlet başvuruları 18 Aralık saat 16.00’ya kadar devam eder. Unvana ait 4/B çalışma ve bekleme süresi şartları geçerlidir.",
       "start": "2026-12-07",
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123.pdf"
     },
     {
