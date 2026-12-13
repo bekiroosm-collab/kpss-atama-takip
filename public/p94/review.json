@@ -182,10 +182,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261119-4.htm": {
     "status": "pending",
-    "checkedAt": "2026-12-13T15:07:20Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "reason": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261119-4.htm",
-    "lastAttempt": "Bu kontrolde resmî bağlantıya erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://pdb.samsun.edu.tr/sozlesmeli-personel-alimi-9-yedek-aday-duyurusu-27072026-tarihli-ve-33322-sayili-resmi-gazete/": {
     "status": "closed",
@@ -11447,10 +11447,10 @@
   },
   "https://kariyerkapisi.gov.tr/isealim": {
     "status": "pending",
-    "checkedAt": "2026-12-13T15:07:20Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "reason": "Kariyer Kapısı sayfasında bu başvuru için öğrenim ve puan türü doğrulanamadı.",
     "evidence": "https://kariyerkapisi.gov.tr/isealim",
-    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bağlantı yeniden denendi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://bagtasi.bel.tr/duyuru/gecici-isci-alimi-ilani": {
     "status": "closed",
@@ -13062,9 +13062,9 @@
   "https://tika.gov.tr/announcement/tika-sozlesmeli-bilisim-personeli-alim-ilani-2/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://tika.gov.tr/announcement/tika-sozlesmeli-bilisim-personeli-alim-ilani-2/",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Bağlantı yeniden denendi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.turkpatent.gov.tr/duyurular/sozlesmeli-bilisim-personeli-alimi-basvuru-sonuclari-09112026": {
     "status": "closed",
@@ -13076,9 +13076,9 @@
   "https://www.turkpatent.gov.tr/duyurular/sozlesmeli-bilisim-personeli-alim-ilani-07102026": {
     "status": "pending",
     "reason": "İlanın güncel başvuru süresi ve ortaöğretim şartları resmî belgelerden doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.turkpatent.gov.tr/duyurular/sozlesmeli-bilisim-personeli-alim-ilani-07102026",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Bağlantı yeniden denendi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.turkpatent.gov.tr/duyurular/sinai-mulkiyet-uzman-yardimcisi-giris-sinavini-yedek-olarak-kazanan-adaylarin-cagrilmasi-11062026": {
     "status": "closed",
@@ -13126,8 +13126,8 @@
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
     "evidence": "https://www.tedas.gov.tr/tr/1/personel-alim-sureci/Page/63edcc402e5b26dc7fc907d4",
-    "checkedAt": "2026-12-13T07:07:14Z",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "checkedAt": "2026-12-13T16:07:24Z",
+    "lastAttempt": "Bağlantı yeniden denendi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.temsan.gov.tr/n/118/daim-isci-alimi-mulakat-sonuclari": {
     "status": "ineligible",
@@ -13147,22 +13147,22 @@
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
     "evidence": "https://www.tenmak.gov.tr/duyurular/sesame-personel-alimi-ilani-1zhu",
-    "checkedAt": "2026-12-13T07:07:14Z",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "checkedAt": "2026-12-13T16:07:24Z",
+    "lastAttempt": "Bağlantı yeniden denendi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Bağlantı yeniden denendi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/": {
     "status": "pending",
     "reason": "İŞKUR kamu memur ilanları sayfası il seçim alanı gösterdi. İlan satırları doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Bağlantı yeniden denendi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.iskur.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozlu-uygulamali-sinava-girmeye-hak-kazananlar-hakkinda-duyuru-1/": {
     "status": "ineligible",
@@ -13174,16 +13174,16 @@
   "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/": {
     "status": "pending",
     "reason": "Bu bağlantıdan güncel P94 kadrosu ve başvuru tarihleri birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Bağlantı yeniden denendi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.tuik.gov.tr/Kurumsal/Tuik_Personel_Istihdami": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.tuik.gov.tr/Kurumsal/Tuik_Personel_Istihdami",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Bağlantı yeniden denendi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.batman.bel.tr/uploads/dosyalar/personelalim/bedeniscisi.pdf": {
     "status": "ineligible",
@@ -13313,8 +13313,8 @@
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
     "evidence": "https://www.suen.gov.tr/duyurular/sozlesmeli-personel-alimi-ilani-1",
-    "checkedAt": "2026-12-13T07:07:14Z",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "checkedAt": "2026-12-13T16:07:24Z",
+    "lastAttempt": "Bağlantı yeniden denendi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.suen.gov.tr/duyurular/turkiye-su-enstitusu-sozlesmeli-personel-alimi": {
     "status": "closed",
@@ -13354,9 +13354,9 @@
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=138": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=138",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Bağlantı yeniden denendi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=137": {
     "status": "closed",
@@ -13375,23 +13375,23 @@
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=135": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=135",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Bağlantı yeniden denendi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=134": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=134",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Bağlantı yeniden denendi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=133": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=133",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=132": {
     "status": "closed",
@@ -13417,37 +13417,37 @@
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=116": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=116",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Bağlantı yeniden denendi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=113": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=113",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Bağlantı yeniden denendi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=114": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=114",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Bağlantı yeniden denendi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=111": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=111",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Bağlantı yeniden denendi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=112": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=112",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Bağlantı yeniden denendi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=108": {
     "status": "closed",
@@ -13494,9 +13494,9 @@
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=99": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=99",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=100": {
     "status": "closed",
@@ -13508,205 +13508,205 @@
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=95": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=95",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=96": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=96",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=93": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=93",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=79": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=79",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=76": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=76",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=72": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=72",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=71": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=71",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Bağlantı yeniden denendi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=70": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=70",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=67": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=67",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=66": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=66",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=65": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=65",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=63": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=63",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=64": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=64",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=62": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=62",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=61": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=61",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=60": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=60",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=59": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=59",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=58": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=58",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=57": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=57",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=56": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=56",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=55": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=55",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=54": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=54",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=51": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=51",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=50": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=50",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=49": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=49",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=48": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=48",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=45": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=45",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=43": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=43",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=41": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=41",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=40": {
     "status": "closed",
@@ -13718,37 +13718,37 @@
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=37": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=37",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=38": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=38",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=35": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=35",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=36": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=36",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=34": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=34",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=30": {
     "status": "closed",
@@ -13767,9 +13767,9 @@
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=32": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=32",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=29": {
     "status": "closed",
@@ -13788,79 +13788,79 @@
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=24": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=24",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=23": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=23",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=22": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=22",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=21": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=21",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=20": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=20",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=19": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=19",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=18": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=18",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=17": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=17",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=14": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=14",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=15": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=15",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=3": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=3",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=5": {
     "status": "closed",
@@ -13872,9 +13872,9 @@
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=6": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "evidence": "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=6",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=7": {
     "status": "pending",
@@ -14782,8 +14782,8 @@
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261122-4.htm",
-    "checkedAt": "2026-12-13T15:07:20Z",
-    "lastAttempt": "Bu kontrolde resmî bağlantıya erişilemedi."
+    "checkedAt": "2026-12-13T16:07:24Z",
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.acipayam.bel.tr/zabita-mudurlugu": {
     "status": "pending",
@@ -18934,8 +18934,8 @@
     "status": "pending",
     "reason": "27 Kasım çeşitli ilanlar dizini okundu. Tüm eklerin kadro şartları henüz kontrol edilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261127-4.htm",
-    "checkedAt": "2026-12-13T15:07:20Z",
-    "lastAttempt": "Bu kontrolde resmî bağlantıya erişilemedi."
+    "checkedAt": "2026-12-13T16:07:24Z",
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261123-4-4.pdf": {
     "status": "ineligible",
@@ -20038,11 +20038,11 @@
     "evidence": "https://www.resmigazete.gov.tr/eskiler/2026/08/20260818.pdf#page=122"
   },
   "https://izmir.bel.tr/tr/Haberler/izmir-de-zabita-alimi-icin-basvurular-basladi/59934/156": {
-    "status": "expired",
-    "reason": "Belediye başvuruların 4 Aralık 2026 saat 17.30’da sona erdiğini bildirdi.",
+    "status": "closed",
+    "reason": "90 zabıta kadrosunun 60’ı lisans, 30’u ön lisans mezunlarına ayrılmış. Başvurular 4 Aralık 2026 saat 17.30’da kapandı.",
     "evidence": "https://izmir.bel.tr/tr/Haberler/izmir-de-zabita-alimi-icin-basvurular-basladi/59934/156",
-    "checkedAt": "2026-12-12T11:07:49Z",
-    "lastAttempt": "Belediye başvuruların 4 Aralık 2026 saat 17.30’da sona erdiğini bildirdi."
+    "checkedAt": "2026-12-13T16:07:24Z",
+    "lastAttempt": "90 zabıta kadrosunun 60’ı lisans, 30’u ön lisans mezunlarına ayrılmış. Başvurular 4 Aralık 2026 saat 17.30’da kapandı."
   },
   "https://demoapi.karsiyaka.bel.tr/ilan-metni531374101.pdf": {
     "status": "ineligible",
@@ -21329,9 +21329,9 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4.htm": {
     "status": "pending",
-    "checkedAt": "2026-12-13T15:07:20Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "reason": "5 Aralık tarihli 33451 sayılı çeşitli ilanlar dizininde kurum adları arama sonucunda görüldü. Tam dizin ve ek metinleri açılamadı.",
-    "lastAttempt": "Bu kontrolde resmî bağlantıya erişilemedi."
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı."
   },
   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205.pdf": {
     "status": "pending",
@@ -22742,9 +22742,9 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261213-4-4.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-13T15:07:20Z",
+    "checkedAt": "2026-12-13T16:07:24Z",
     "reason": "İkincil kopyada Çanakkale Kültür Varlıklarını Koruma Bölge Kurulunun Ajax Tümülüsü hakkında 12756 sayılı kararı okundu. Resmî PDF üzerinden ekin tamamı henüz doğrulanamadı.",
-    "lastAttempt": "Bu kontrolde resmî bağlantıya erişilemedi.",
+    "lastAttempt": "Resmî bağlantı bu kontrolde açılamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261213-4-4.pdf"
   },
   "https://www.hakkari.bel.tr/zabita-mudurlugu": {
@@ -22942,5 +22942,12 @@
     "checkedAt": "2026-12-13T13:07:12Z",
     "evidence": "https://personel.duzce.edu.tr/duyuru/c734/20262-sozlesmeli-personel-alim-lani-3-yedek-liste-duyurusu",
     "reason": "2026/2 alımının üçüncü yedek listesindeki adayların 14–28 Aralık 2026 tarihlerindeki evrak teslimi."
+  },
+  "https://www.atakum.bel.tr/api/uploads/publications/1796989630487-663837994.pdf#page=2": {
+    "checkedAt": "2026-12-13T16:07:24Z",
+    "status": "reviewed",
+    "reason": "İkinci sayfadaki meclis kararı, zabıta memuru için dolu kadro değişiklik cetvelini onaylıyor.",
+    "evidence": "https://www.atakum.bel.tr/api/uploads/publications/1796989630487-663837994.pdf#page=2",
+    "lastAttempt": "İkinci sayfadaki meclis kararı, zabıta memuru için dolu kadro değişiklik cetvelini onaylıyor."
   }
 }
