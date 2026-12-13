@@ -182,10 +182,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261119-4.htm": {
     "status": "pending",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261119-4.htm",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://pdb.samsun.edu.tr/sozlesmeli-personel-alimi-9-yedek-aday-duyurusu-27072026-tarihli-ve-33322-sayili-resmi-gazete/": {
     "status": "closed",
@@ -3518,11 +3518,11 @@
     "lastAttempt": "Kuzey Anadolu Kalkınma Ajansı son başvuru gününü 4 Eylül 2026 olarak ilan etmiş."
   },
   "https://bakka.gov.tr/duyuru/ahika-personel-alim-ilani-basvuru-suresi-uzatilmistir": {
-    "status": "pending",
-    "reason": "Bu kontrolde açık bir P94 kadrosu ile başvuru süresi birlikte doğrulanamadı.",
-    "evidence": "https://bakka.gov.tr/duyuru/ahika-personel-alim-ilani-basvuru-suresi-uzatilmistir",
-    "checkedAt": "2026-12-13T09:07:34Z",
-    "lastAttempt": "Bağlantı açıldı. Güncel P94 başvurusu doğrulanamadı."
+    "status": "closed",
+    "reason": "Beş uzman ve bir basın sorumlusu alımı için uzatılmış başvuru süresi 22 Mayıs 2026 tarihinde doldu.",
+    "evidence": "https://www.ahika.gov.tr/haberler/ahika-personel-alim-ilani-basvuru-suresi-uzatilmistir",
+    "checkedAt": "2026-12-13T12:07:06Z",
+    "lastAttempt": "Kadro bilgileri ve uzatılmış son tarih ajansın duyurusuyla eşleştirildi."
   },
   "https://bakka.gov.tr/duyuru/karacag-kalkinma-ajansi-personel-alim-ilani": {
     "status": "pending",
@@ -3754,10 +3754,10 @@
   },
   "https://kamuilan.sbb.gov.tr/": {
     "status": "pending",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantı yeniden denendi. İlanın güncel başvuru şartları doğrulanamadı.",
     "evidence": "https://kamuilan.sbb.gov.tr/",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://www.bolu.bel.tr/zabita/": {
     "status": "ineligible",
@@ -8427,22 +8427,22 @@
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
     "evidence": "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Duyurular/DuyuruDetay.aspx?Parameter=2142",
-    "checkedAt": "2026-12-13T07:07:14Z",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "checkedAt": "2026-12-13T12:07:06Z",
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Duyurular/DuyuruDetay.aspx?Parameter=2116": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
     "evidence": "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Duyurular/DuyuruDetay.aspx?Parameter=2116",
-    "checkedAt": "2026-12-13T07:07:14Z",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "checkedAt": "2026-12-13T12:07:06Z",
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://www.karpuzlu.bel.tr/menu/24/zabita-amirligi": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://www.karpuzlu.bel.tr/menu/24/zabita-amirligi",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "http://www.kars.bel.tr/kurumlar/kars.bel.tr/YONETMELIKLER/Zabita-Tembihname.pdf": {
     "status": "pending",
@@ -8454,9 +8454,9 @@
   "https://www.kastamonu.bel.tr/isci-alimi-aday-degerlendirme-sonuclari/": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://www.kastamonu.bel.tr/isci-alimi-aday-degerlendirme-sonuclari/",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://www.kayseri.bel.tr/zabita": {
     "status": "ineligible",
@@ -8482,9 +8482,9 @@
   "https://www.kesap.bel.tr/haber/personel-alimi-ilani": {
     "status": "pending",
     "reason": "15 Ekim 2025 tarihli beş büro personeli duyurusunda KPSS ve başvuru bitiş tarihi belirtilmiyor.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://www.kesap.bel.tr/haber/personel-alimi-ilani",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://www.kestel.bel.tr/sayfa/nobetci-zabita-listesi": {
     "status": "ineligible",
@@ -8508,30 +8508,30 @@
   "https://kilimli.bel.tr/haber/birim/zabita-mudurlugu": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://kilimli.bel.tr/haber/birim/zabita-mudurlugu",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kinik.bel.tr/Announcement/Detail/72": {
     "status": "pending",
     "reason": "Kurum sayfasından güncel başvuru şartları doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://kinik.bel.tr/Announcement/Detail/72",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kinik.bel.tr/Announcement/Detail/65": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://kinik.bel.tr/Announcement/Detail/65",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
   },
   "https://kinik.bel.tr/Announcement/Detail/66": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://kinik.bel.tr/Announcement/Detail/66",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
   },
   "https://kku.edu.tr/Anasayfa/Duyuru/Index/40065": {
     "status": "ineligible",
@@ -8693,44 +8693,44 @@
   "https://www.kop.gov.tr/haber/dicle-kalkinma-ajansi-personel-alim-ilani-1": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://www.kop.gov.tr/haber/dicle-kalkinma-ajansi-personel-alim-ilani-1",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.kop.gov.tr/haber/zafer-kalkinma-ajansi-personel-alim-ilani": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://www.kop.gov.tr/haber/zafer-kalkinma-ajansi-personel-alim-ilani",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.kop.gov.tr/haber/mevlana-kalkinma-ajansi-mevka-personel-alim-ilani-1": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://www.kop.gov.tr/haber/mevlana-kalkinma-ajansi-mevka-personel-alim-ilani-1",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.kop.gov.tr/haber/bati-akdeniz-kalkinma-ajansi-personel-alim-ilani": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://www.kop.gov.tr/haber/bati-akdeniz-kalkinma-ajansi-personel-alim-ilani",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.kop.gov.tr/haber/dogu-marmara-kalkinma-ajansi-marka-personel-alim-ilani-1": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://www.kop.gov.tr/haber/dogu-marmara-kalkinma-ajansi-marka-personel-alim-ilani-1",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.kop.gov.tr/haber/bebka-personel-alim-ilani": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://www.kop.gov.tr/haber/bebka-personel-alim-ilani",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.kop.gov.tr/haber/mevlana-kalkinma-ajansi-mevka-personel-alim-ilani": {
     "status": "closed",
@@ -8742,9 +8742,9 @@
   "https://www.kop.gov.tr/haber/dogu-marmara-kalkinma-ajansi-marka-personel-alim-ilani": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://www.kop.gov.tr/haber/dogu-marmara-kalkinma-ajansi-marka-personel-alim-ilani",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.kop.gov.tr/haber/dogu-akdeniz-kalkinma-ajansi-personel-alim-ilani": {
     "status": "closed",
@@ -8756,9 +8756,9 @@
   "https://www.kop.gov.tr/haber/bursa-eskisehir-bilecik-kalkinma-ajansi-personel-alim-ilani": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://www.kop.gov.tr/haber/bursa-eskisehir-bilecik-kalkinma-ajansi-personel-alim-ilani",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.koski.gov.tr/duyuru/koski-genel-mudurlugu-memur-alim-sinav-sonuclari-2023-03-24-37": {
     "status": "closed",
@@ -8825,213 +8825,213 @@
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ukekI6xzn7Wt%2FPqjfwGic5MgBAU0MsktsvuWR07tuica%2BDYLUrcWhueynxqG5xBeROaDbvAAAxYt40vzkPN2kdkiaqx3fHjtriCWuyQp03lLrrlV%2BwYnDYlfut3z7F1I": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ukekI6xzn7Wt%2FPqjfwGic5MgBAU0MsktsvuWR07tuica%2BDYLUrcWhueynxqG5xBeROaDbvAAAxYt40vzkPN2kdkiaqx3fHjtriCWuyQp03lLrrlV%2BwYnDYlfut3z7F1I",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=L7DIfbB%2FQcEuzJ9W%2FMpSGte4%2FlMuWE7DonsnlTwDVxngTFBjr015Icnng3lpOUircFVB0cZqbATlF%2Borh7psVBW0R114pThg8n%2FV0keQRcoiJKyokXVUxxvtWWJaLyDj": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=L7DIfbB%2FQcEuzJ9W%2FMpSGte4%2FlMuWE7DonsnlTwDVxngTFBjr015Icnng3lpOUircFVB0cZqbATlF%2Borh7psVBW0R114pThg8n%2FV0keQRcoiJKyokXVUxxvtWWJaLyDj",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=njdD8rjyC5cYj0xNs8AezjC1AE0vSPxSYMeENhdx1y1BB5lSEnleZzhNXT%2BddOfhG3exbpqYvY7619bdZIAZ487yBNYKv45lIHdZXpagksF%2BK6dmHInIJAmoKvlAYZLb": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=njdD8rjyC5cYj0xNs8AezjC1AE0vSPxSYMeENhdx1y1BB5lSEnleZzhNXT%2BddOfhG3exbpqYvY7619bdZIAZ487yBNYKv45lIHdZXpagksF%2BK6dmHInIJAmoKvlAYZLb",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=B3V1saffd9t3oSbTA7WF%2FVglB0beDFYDehIRvMYWVKt8Jkz%2BnH1ixg5N0%2B3e3OevaxH0oR7IiVAI%2BXP9tQpCJFx0ZkIg8WOT4jYaKke%2BPZes6Fsd3kruna7TLsJw%2FnN4": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=B3V1saffd9t3oSbTA7WF%2FVglB0beDFYDehIRvMYWVKt8Jkz%2BnH1ixg5N0%2B3e3OevaxH0oR7IiVAI%2BXP9tQpCJFx0ZkIg8WOT4jYaKke%2BPZes6Fsd3kruna7TLsJw%2FnN4",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=8ZzqLhYlFYbyTa%2FpgI5p7dKMUezRCA5N60QxALr9Hynk4e4atAC7AfnDMRmEoNYRiekgEEbCf1TyOENIBT8zaiz4pNZFyW58pjGxSXsJBreaTPiUq1aPcQcgYZOz7XCc": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=8ZzqLhYlFYbyTa%2FpgI5p7dKMUezRCA5N60QxALr9Hynk4e4atAC7AfnDMRmEoNYRiekgEEbCf1TyOENIBT8zaiz4pNZFyW58pjGxSXsJBreaTPiUq1aPcQcgYZOz7XCc",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=BaLMZiWMieHwzTBLInYjpTPDzSSszYObaLJnkVucD2dFn3YciP5ubTEOau3Ki36%2B%2BMMFKt9zU2B7%2Bd9gkdyWLStjVWCUsnKl9jXR7fPjG4ref4MNPTCMgwGKFfGKNa9r": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=BaLMZiWMieHwzTBLInYjpTPDzSSszYObaLJnkVucD2dFn3YciP5ubTEOau3Ki36%2B%2BMMFKt9zU2B7%2Bd9gkdyWLStjVWCUsnKl9jXR7fPjG4ref4MNPTCMgwGKFfGKNa9r",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=rsQZ7p%2F82dxJpUb%2FiQ7S8B5hAx1wDBGcdfsa9yk49M3g5ctwELEXqBqpH09ysALwT9ZwIpVhAagWmBXEBoD8Z%2FzN4aCpnIuYbKMR%2B3h91Vlrsr%2FwZ0irSQEQYj3CzFxD": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=rsQZ7p%2F82dxJpUb%2FiQ7S8B5hAx1wDBGcdfsa9yk49M3g5ctwELEXqBqpH09ysALwT9ZwIpVhAagWmBXEBoD8Z%2FzN4aCpnIuYbKMR%2B3h91Vlrsr%2FwZ0irSQEQYj3CzFxD",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=jGibhe%2FmWg9DAAlYbqAE1nMzH4Yrg6FLxcpfRxfUKwzFcG8xmFXlqOL8SdsRgIIaIEOZqwaWAUoRe7fpWkeMG0vOoqxG%2BAd4IKR4%2B89h28HNFQHgsSHvxsHeSfiWA1DD": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=jGibhe%2FmWg9DAAlYbqAE1nMzH4Yrg6FLxcpfRxfUKwzFcG8xmFXlqOL8SdsRgIIaIEOZqwaWAUoRe7fpWkeMG0vOoqxG%2BAd4IKR4%2B89h28HNFQHgsSHvxsHeSfiWA1DD",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=97sn6Nl8GQVapnJS3QfGzv%2Ba1%2F0LbVwNp%2F18WfD0WpZAgC1fLif5DnS6ME4hxGXoswlpvM0p7Ysqtq0C5Izl%2F02pK57qIW7H2qy%2FnbKYc9stmbEWdfGHzLEM%2B3Y9BY0i": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=97sn6Nl8GQVapnJS3QfGzv%2Ba1%2F0LbVwNp%2F18WfD0WpZAgC1fLif5DnS6ME4hxGXoswlpvM0p7Ysqtq0C5Izl%2F02pK57qIW7H2qy%2FnbKYc9stmbEWdfGHzLEM%2B3Y9BY0i",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=vg%2B4FmWT%2Bw1NhHBV9%2Bll8U4LbtQrhLSdQrEAUbZm9foLGJJvscAOgRScIE4RNFscm7zgkHpjmvi5iVeKG0VK5Mm2VSzrYapnuVOeQy2qYO3OIcdYK%2BXGjfOVygf3sgbA": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=vg%2B4FmWT%2Bw1NhHBV9%2Bll8U4LbtQrhLSdQrEAUbZm9foLGJJvscAOgRScIE4RNFscm7zgkHpjmvi5iVeKG0VK5Mm2VSzrYapnuVOeQy2qYO3OIcdYK%2BXGjfOVygf3sgbA",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nXMmCnA4IVJ3cYhk5ekmpvO58CSII9oKeAXmiPK5KDBsCCpzIkX%2FusY1mBxyQjzxVoQhJlxxROSFNwv6pGhYJEqt%2FtYfi9DzbisPXrs0Qm1GWpe8zD%2Bj%2BjPILpFY7t6u": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nXMmCnA4IVJ3cYhk5ekmpvO58CSII9oKeAXmiPK5KDBsCCpzIkX%2FusY1mBxyQjzxVoQhJlxxROSFNwv6pGhYJEqt%2FtYfi9DzbisPXrs0Qm1GWpe8zD%2Bj%2BjPILpFY7t6u",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=c70L3MOUfay%2FXBpNi8OEH3%2FJinBbgox%2FSzx64oFjYMr1ICvhYOh7alOkRLkvd8AiFlNidKqOVG9bvdvApVHUV%2FVUSAEVCYnKjEde%2FMaNgXDChhskbjPFLBUnomUMjzas": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=c70L3MOUfay%2FXBpNi8OEH3%2FJinBbgox%2FSzx64oFjYMr1ICvhYOh7alOkRLkvd8AiFlNidKqOVG9bvdvApVHUV%2FVUSAEVCYnKjEde%2FMaNgXDChhskbjPFLBUnomUMjzas",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=XXZD%2BGvLSekLJUHco8BQ90eJU2H3qgkstHI8BHDstcE6tnh4ab13Tf5PmiJ6eHoY3yrXTr4bbKuTFNm2imgAe2hNO%2FicDj3J4yxnIeU%2BuPYlRtFzFZv2fs3gPctK7mQG": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=XXZD%2BGvLSekLJUHco8BQ90eJU2H3qgkstHI8BHDstcE6tnh4ab13Tf5PmiJ6eHoY3yrXTr4bbKuTFNm2imgAe2hNO%2FicDj3J4yxnIeU%2BuPYlRtFzFZv2fs3gPctK7mQG",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MoZsdZzJoYC5B6JFhrPKVQvsIuiKHMQeoGYpYGH9Jw1n31IHvH7YGuwknQukWGQWfyl1jCs%2FiZVLBdGyVHq9C4vzmy%2BH7MpYwoowl7SIj2x%2FWRO0ugxXxc%2F8NHPJV39h": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MoZsdZzJoYC5B6JFhrPKVQvsIuiKHMQeoGYpYGH9Jw1n31IHvH7YGuwknQukWGQWfyl1jCs%2FiZVLBdGyVHq9C4vzmy%2BH7MpYwoowl7SIj2x%2FWRO0ugxXxc%2F8NHPJV39h",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Ylgcfx4AEpT2iqBWzQwlcgPF8H0%2Fsk6ZEZYMN9R%2Fq7UqU0HctaGZDxJL2WKI4Ma8UedQZJ9eZhsAFUyDUzkwkn8cVcmOHRKE2o3cdfz%2BGzepEjadIkDEOGTjIKVu3GxE": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Ylgcfx4AEpT2iqBWzQwlcgPF8H0%2Fsk6ZEZYMN9R%2Fq7UqU0HctaGZDxJL2WKI4Ma8UedQZJ9eZhsAFUyDUzkwkn8cVcmOHRKE2o3cdfz%2BGzepEjadIkDEOGTjIKVu3GxE",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=jWSw0Wwo%2BKBYjcibaIwoowKzxIQVc%2BJ%2Fr4nYoBZA9C24ZUMWJjistvhWB9C2uwBXcEOqI8X9CtrRAp0q%2BVQvt9ukX%2FP%2FNkEj5kRPmyqayrfkSD%2B0RgpoJytqLXsn6XqT": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=jWSw0Wwo%2BKBYjcibaIwoowKzxIQVc%2BJ%2Fr4nYoBZA9C24ZUMWJjistvhWB9C2uwBXcEOqI8X9CtrRAp0q%2BVQvt9ukX%2FP%2FNkEj5kRPmyqayrfkSD%2B0RgpoJytqLXsn6XqT",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=1cH5okfGLT%2FXMJIDS3OrPr8LMuilvxMzVF7U0KhC3Zwyr2AI%2Fh11DkNRR15PY2Xh1oxa4yg9dENEPD3N9QUl5ldyRDP3PBPFoSCJIalzKGnCPIMCrSb00R8nXXBFQZod": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=1cH5okfGLT%2FXMJIDS3OrPr8LMuilvxMzVF7U0KhC3Zwyr2AI%2Fh11DkNRR15PY2Xh1oxa4yg9dENEPD3N9QUl5ldyRDP3PBPFoSCJIalzKGnCPIMCrSb00R8nXXBFQZod",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=AmgiTTt8ybqGjPZTrZ5zgikjtk7J5XqoqgQHPOzK%2B7HZVa1z0JvM040BCmWnHzf3ASeDZ5wEci9%2Bbn1pr60OKycrGFyxQ0hSB9WtOKKvaBPAfmh7zgwzAIEY2H3IJjoJ": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=AmgiTTt8ybqGjPZTrZ5zgikjtk7J5XqoqgQHPOzK%2B7HZVa1z0JvM040BCmWnHzf3ASeDZ5wEci9%2Bbn1pr60OKycrGFyxQ0hSB9WtOKKvaBPAfmh7zgwzAIEY2H3IJjoJ",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=BpR6UKWqXWtbKXMcb7r5nnZheWVthqy%2FRhhD81C%2BjGXcgpAi8N03GRMjH7wo9CmWNHgvbq9PpoLt1YHG79Z4D81R6LrMYWJz%2FhSM%2B4JApNmolLjW4IAjuSAdZXXPB8%2Bk": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=BpR6UKWqXWtbKXMcb7r5nnZheWVthqy%2FRhhD81C%2BjGXcgpAi8N03GRMjH7wo9CmWNHgvbq9PpoLt1YHG79Z4D81R6LrMYWJz%2FhSM%2B4JApNmolLjW4IAjuSAdZXXPB8%2Bk",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=7Z6lWSJdqr3%2BOVgGsg1%2B%2BeRgbNRUdumbuCwagiKsXzHGh%2B66SdFhQz%2BYb9RzecblMy3bTXWb3ZyK4mm7XGbXpu7wdVTRmN5RjcrsjF5l8jgc765cT3KvnodCZPRK64MK": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=7Z6lWSJdqr3%2BOVgGsg1%2B%2BeRgbNRUdumbuCwagiKsXzHGh%2B66SdFhQz%2BYb9RzecblMy3bTXWb3ZyK4mm7XGbXpu7wdVTRmN5RjcrsjF5l8jgc765cT3KvnodCZPRK64MK",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=QttTczpfaIQBcxU%2F4EXESVUglBA2bGphC4zxZDGhlrtoH5n7ntsX70lbUDTp4iPc0S%2BoG5rWk%2F%2FlU5MGo7%2BNHiWEJu8iDezlLMcg1HcGOVP%2B1YuyeLZXwTc3kDStxNxt": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=QttTczpfaIQBcxU%2F4EXESVUglBA2bGphC4zxZDGhlrtoH5n7ntsX70lbUDTp4iPc0S%2BoG5rWk%2F%2FlU5MGo7%2BNHiWEJu8iDezlLMcg1HcGOVP%2B1YuyeLZXwTc3kDStxNxt",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=NFXMpCJa4xLlDmgL%2BQ%2F%2F95pjpz4V7%2FB7%2Fqz6Lh9BnEeoPOkAwvtqGeTyLjDRLjdauQj6eaM4qmjb4GUIQE1KcupMP7uQbvyGInWCpJpTGcIwtwINihtiN3Qvp8LO5we8": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=NFXMpCJa4xLlDmgL%2BQ%2F%2F95pjpz4V7%2FB7%2Fqz6Lh9BnEeoPOkAwvtqGeTyLjDRLjdauQj6eaM4qmjb4GUIQE1KcupMP7uQbvyGInWCpJpTGcIwtwINihtiN3Qvp8LO5we8",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=z%2BvrR%2FEgxSNv75mqqAVWAQjNT%2BXeOYeUYID3bgfB6M2Q7x%2B1n6GVWwy0wiXzEKC80mfuYKrm535PA5whtN062qaqp6QQ8Ok46d4zAv0QjXC0jZXWCAinMoH5A4KqePAy": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=z%2BvrR%2FEgxSNv75mqqAVWAQjNT%2BXeOYeUYID3bgfB6M2Q7x%2B1n6GVWwy0wiXzEKC80mfuYKrm535PA5whtN062qaqp6QQ8Ok46d4zAv0QjXC0jZXWCAinMoH5A4KqePAy",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=wlPWaTdZmifN7XHMlI%2FxJ0uo0CwWPdXN5X85Y1DkGQ85nbfinVmT95SupUjKq34OqVk3lyTno0WghkluYeuBzBOmluHzEe6FYq2EDeanlDbRzcM73L7xc7th4DbeO15f": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=wlPWaTdZmifN7XHMlI%2FxJ0uo0CwWPdXN5X85Y1DkGQ85nbfinVmT95SupUjKq34OqVk3lyTno0WghkluYeuBzBOmluHzEe6FYq2EDeanlDbRzcM73L7xc7th4DbeO15f",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=FlrGZdThQaMPEwK4mo18sw4j1YC%2B9cjOJ6Q7cjMZD%2B1%2B6HiOqOgBs%2FLOumDAR7rucAD7yQdeu%2B2eXB0aHQXHbMCl48liHPFBJfp73FqpR4xUo%2B8mR%2BkqpC76hmuK7bYG": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=FlrGZdThQaMPEwK4mo18sw4j1YC%2B9cjOJ6Q7cjMZD%2B1%2B6HiOqOgBs%2FLOumDAR7rucAD7yQdeu%2B2eXB0aHQXHbMCl48liHPFBJfp73FqpR4xUo%2B8mR%2BkqpC76hmuK7bYG",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Y2oW9L%2FHgEgxc%2B%2FC9OCiNsJzq6hNbhE2Mtorrx0wbte0jLo6BDoW0H%2BFEOaGkgSkQt5l3nhi2%2Brp7cjtqH%2Bn0TVae9NEIEIdA1p%2BQjtzNB%2BE94mPkx1Qd%2F9VoEemf17E": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Y2oW9L%2FHgEgxc%2B%2FC9OCiNsJzq6hNbhE2Mtorrx0wbte0jLo6BDoW0H%2BFEOaGkgSkQt5l3nhi2%2Brp7cjtqH%2Bn0TVae9NEIEIdA1p%2BQjtzNB%2BE94mPkx1Qd%2F9VoEemf17E",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2FxC3cgCKWL2GV3HUfN%2BECn7ypBjMhVi2O4S8s0UHTiSGST2u8n1YCLt%2FAB5sMG4LyFvEPjPQe0lbXyxfLLepa%2F2iAU6AHMeP0pqRAeBwh7Ln85akz5H%2BPup0bsQwT8R9": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2FxC3cgCKWL2GV3HUfN%2BECn7ypBjMhVi2O4S8s0UHTiSGST2u8n1YCLt%2FAB5sMG4LyFvEPjPQe0lbXyxfLLepa%2F2iAU6AHMeP0pqRAeBwh7Ln85akz5H%2BPup0bsQwT8R9",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=c8hXrGAe8ecFqBSjr133HbHMM0HY7K2J2iEAza69M10Rj0zdIZ%2BqF8x1m3pyuoEJAviS7qccP%2F7yW3OPZNZiZq5LD3TwUCboliQXB48bm4LRJTLj6B1xdb7tPUaUMPxZ": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=c8hXrGAe8ecFqBSjr133HbHMM0HY7K2J2iEAza69M10Rj0zdIZ%2BqF8x1m3pyuoEJAviS7qccP%2F7yW3OPZNZiZq5LD3TwUCboliQXB48bm4LRJTLj6B1xdb7tPUaUMPxZ",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=hqeRhY3msQd3xgcfONIIYgHdsXIfQgo%2FOGVWDqPVB0B97BwO4sbOhzko0xgYOVo9ngTCLYLyrRfU9V0Ppr8OIYpER5tqU1yhk%2BPYctucIB9U%2BhL5oirObYIRpwylFkD5": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=hqeRhY3msQd3xgcfONIIYgHdsXIfQgo%2FOGVWDqPVB0B97BwO4sbOhzko0xgYOVo9ngTCLYLyrRfU9V0Ppr8OIYpER5tqU1yhk%2BPYctucIB9U%2BhL5oirObYIRpwylFkD5",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=iOJoAR5i5m3Fe7V0alJkE2CXGXY6UdQU2PvhqF2w%2FZUHzpSZswmi85UY%2BOZ5CkAl2AmbfJMOuOb5qdBkv2d5%2FMTdaU5QmCFNVt9QxbSNw7zlOEsTfN8aILu3mq6QVnql": {
     "status": "pending",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=iOJoAR5i5m3Fe7V0alJkE2CXGXY6UdQU2PvhqF2w%2FZUHzpSZswmi85UY%2BOZ5CkAl2AmbfJMOuOb5qdBkv2d5%2FMTdaU5QmCFNVt9QxbSNw7zlOEsTfN8aILu3mq6QVnql",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://www.zonguldak.bel.tr/uploads/dokumanlar/documents/ZONGULDAK-BEL--ZABITA--LANI-g-ncel-G-NDER-LEN-1787577755455-cehjsk.pdf": {
     "status": "closed",
@@ -9213,9 +9213,9 @@
   "https://kudaka.gov.tr/duyuru/t-c-doazu-karadena-z-kalkinma-ajansi-personel-alim-a-lani/269": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://kudaka.gov.tr/duyuru/t-c-doazu-karadena-z-kalkinma-ajansi-personel-alim-a-lani/269",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
   },
   "https://kudaka.gov.tr/duyuru/t-c-orta-anadolu-kalkinma-ajansi-oran-personel-alim-ilani/267": {
     "status": "ineligible",
@@ -9226,9 +9226,9 @@
   "https://kudaka.gov.tr/duyuru/t-c-orta-karadeniz-kalkinma-ajansi-oka-personel-alim-ilani/265": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://kudaka.gov.tr/duyuru/t-c-orta-karadeniz-kalkinma-ajansi-oka-personel-alim-ilani/265",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
   },
   "https://kudaka.gov.tr/duyuru/t-c-istanbul-kalkinma-ajansi-istka-personel-alim-ilani/264": {
     "status": "ineligible",
@@ -9327,22 +9327,22 @@
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.manisa.bel.tr/Duyurular/3382_manisa-buyuksehir-belediyesi-rehberlik-ve-teftis-k.aspx",
-    "checkedAt": "2026-12-13T07:07:14Z",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "checkedAt": "2026-12-13T12:07:06Z",
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://www.manisa.bel.tr/Duyurular/3380_zabita-dairesi-baskanligi-ilanen-teblig-listesi.aspx": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://www.manisa.bel.tr/Duyurular/3380_zabita-dairesi-baskanligi-ilanen-teblig-listesi.aspx",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.manisa.bel.tr/Duyurular/3373_zabita-dairesi-baskanligi-ilanen-teblig-listesi.aspx": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://www.manisa.bel.tr/Duyurular/3373_zabita-dairesi-baskanligi-ilanen-teblig-listesi.aspx",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.artuklu.edu.tr/tr/personel-daire-baskanligi/ihaleler/personel-daire-baskanligi-dogrudan-temin-malzeme-alim-ilani": {
     "status": "ineligible",
@@ -9365,9 +9365,9 @@
   "https://www.marmara.edu.tr/notice/marmara-universitesi-sozlesmeli-bilisim-personeli-alim-ilani-1": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://www.marmara.edu.tr/notice/marmara-universitesi-sozlesmeli-bilisim-personeli-alim-ilani-1",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
   },
   "https://menderes.bel.tr/zabita-amirligi/": {
     "status": "ineligible",
@@ -9450,8 +9450,8 @@
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
     "evidence": "https://www.millisaraylar.gov.tr/Kurumsal/PersonelAlimDuyuru",
-    "checkedAt": "2026-12-13T07:07:14Z",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "checkedAt": "2026-12-13T12:07:06Z",
+    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
   },
   "https://msgsu.edu.tr/genel-duyurular/sozlesmeli-canli-model-alim-ilani-2/": {
     "status": "closed",
@@ -9462,44 +9462,44 @@
   "https://www.mucur.bel.tr/Detay/1-adet-lisans-mezunu-memur-alimina-iliskin-sozlu-sinava-katilacaklar-basvuru-yogunlugu-ve-teknik-aksaklar-sebebiyle-4-12-2026-tarihine-ertelenmis-olup-sozlu-sinavi-ise-14-12-2026-tarih-saat-9-30-gerceklestirilecektir.html": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://www.mucur.bel.tr/Detay/1-adet-lisans-mezunu-memur-alimina-iliskin-sozlu-sinava-katilacaklar-basvuru-yogunlugu-ve-teknik-aksaklar-sebebiyle-4-12-2026-tarihine-ertelenmis-olup-sozlu-sinavi-ise-14-12-2026-tarih-saat-9-30-gerceklestirilecektir.html",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://www.mucur.bel.tr/Detay/3-itfaiye-eri-1-memur-alimi-kapsaminda-b-ve-c-sinifi-ehliyeti-itfaiye-eri-uygulama-sinavina-cagrilmaya-hak-kazanan-adaylar-listesi.html": {
     "status": "pending",
     "reason": "Kurum bağlantısının içeriği bu kontrolde okunamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://www.mucur.bel.tr/Detay/3-itfaiye-eri-1-memur-alimi-kapsaminda-b-ve-c-sinifi-ehliyeti-itfaiye-eri-uygulama-sinavina-cagrilmaya-hak-kazanan-adaylar-listesi.html",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://www.mucur.bel.tr/Detay/itfaiye-eri-alimi-uygulama-sinav-parkur-asamalari.html": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://www.mucur.bel.tr/Detay/itfaiye-eri-alimi-uygulama-sinav-parkur-asamalari.html",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://www.mucur.bel.tr/Detay/mucur-belediye-baskanligi-3-itfaiye-eri-alimi-uygulamasi-sinavi-6-kasim-da-yapilacak.html": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://www.mucur.bel.tr/Detay/mucur-belediye-baskanligi-3-itfaiye-eri-alimi-uygulamasi-sinavi-6-kasim-da-yapilacak.html",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://www.mucur.bel.tr/Detay/1-adet-lisans-mezunu-memur-alim-sureci-bilgilendirme.html": {
     "status": "pending",
     "reason": "Kurum bağlantısının içeriği bu kontrolde okunamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://www.mucur.bel.tr/Detay/1-adet-lisans-mezunu-memur-alim-sureci-bilgilendirme.html",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://www.mucur.bel.tr/Detay/3-itfaiye-eri-1-memur-alimi-kapsaminda-yapilan-lise-mezunu-sozlu-sinav-ve-kpss-sinavi-aritmatik-ortalama-duyurusu.html": {
     "status": "pending",
     "reason": "Sonuç metnine erişilemedi.",
-    "checkedAt": "2026-12-13T07:07:14Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "evidence": "https://www.mucur.bel.tr/Detay/3-itfaiye-eri-1-memur-alimi-kapsaminda-yapilan-lise-mezunu-sozlu-sinav-ve-kpss-sinavi-aritmatik-ortalama-duyurusu.html",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://www.mucur.bel.tr/Detay/3-itfaiye-eri-1-memur-ilani-kapsaminda-yapilan-b-ve-c-sinifi-itfaiye-eri-sinav-sonuclari.html": {
     "status": "pending",
@@ -11447,10 +11447,10 @@
   },
   "https://kariyerkapisi.gov.tr/isealim": {
     "status": "pending",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Kariyer Kapısı sayfasında bu başvuru için öğrenim ve puan türü doğrulanamadı.",
     "evidence": "https://kariyerkapisi.gov.tr/isealim",
-    "lastAttempt": "Kaynak sorgulandı. Güncel P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
   },
   "https://bagtasi.bel.tr/duyuru/gecici-isci-alimi-ilani": {
     "status": "closed",
@@ -14782,8 +14782,8 @@
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261122-4.htm",
-    "checkedAt": "2026-12-13T11:07:27Z",
-    "lastAttempt": "Kaynak açılamadı."
+    "checkedAt": "2026-12-13T12:07:06Z",
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://www.acipayam.bel.tr/zabita-mudurlugu": {
     "status": "pending",
@@ -17405,14 +17405,14 @@
   "https://www.kilimli.bel.tr/haber/ogrencilerimizin-sagligi-ve-guvenligi-icin-sahadayiz": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T07:07:14Z",
-    "lastAttempt": "Bağlantı sorgulandı. Açık P94 kadrosu doğrulanamadı."
+    "checkedAt": "2026-12-13T12:07:06Z",
+    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.kilimli.bel.tr/haber/birim/zabita-mudurlugu": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T07:07:14Z",
-    "lastAttempt": "Kaynağa yeniden erişilemedi."
+    "checkedAt": "2026-12-13T12:07:06Z",
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://www.kilis.bel.tr/index.php/category/haber/hizmet_birimleri/zabita-mudurlugu/": {
     "status": "ineligible",
@@ -18934,8 +18934,8 @@
     "status": "pending",
     "reason": "27 Kasım çeşitli ilanlar dizini okundu. Tüm eklerin kadro şartları henüz kontrol edilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261127-4.htm",
-    "checkedAt": "2026-12-13T11:07:27Z",
-    "lastAttempt": "Kaynak açılamadı."
+    "checkedAt": "2026-12-13T12:07:06Z",
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261123-4-4.pdf": {
     "status": "ineligible",
@@ -21329,9 +21329,9 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4.htm": {
     "status": "pending",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "5 Aralık tarihli 33451 sayılı çeşitli ilanlar dizininde kurum adları arama sonucunda görüldü. Tam dizin ve ek metinleri açılamadı.",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205.pdf": {
     "status": "pending",
@@ -22742,9 +22742,9 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261213-4-4.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "İkincil kopyada Çanakkale Kültür Varlıklarını Koruma Bölge Kurulunun Ajax Tümülüsü hakkında 12756 sayılı kararı okundu. Resmî PDF üzerinden ekin tamamı henüz doğrulanamadı.",
-    "lastAttempt": "Kaynak açılamadı.",
+    "lastAttempt": "İlan içeriğine erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261213-4-4.pdf"
   },
   "https://www.hakkari.bel.tr/zabita-mudurlugu": {
@@ -22913,9 +22913,10 @@
   },
   "https://kilimli.bel.tr/duyuru/birim/zabita-mudurlugu": {
     "status": "pending",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-13T12:07:06Z",
     "reason": "Zabıta Müdürlüğü bağlantısı okunamadı.",
-    "evidence": "https://kilimli.bel.tr/duyuru/birim/zabita-mudurlugu"
+    "evidence": "https://kilimli.bel.tr/duyuru/birim/zabita-mudurlugu",
+    "lastAttempt": "İlan içeriğine erişilemedi."
   },
   "https://www.kop.gov.tr/haber/karacadag-kalkinma-ajansi-personel-alim-ilani": {
     "status": "closed",
@@ -22924,10 +22925,11 @@
     "evidence": "https://www.karacadag.gov.tr/duyuru/27473/karacadag-kalkinma-ajansi-personel-alimi-ilani/"
   },
   "https://www.kop.gov.tr/haber/ahika-personel-alim-ilani": {
-    "status": "pending",
-    "checkedAt": "2026-12-13T11:07:27Z",
-    "reason": "KOP duyurusu ile ajansın asıl ilanındaki başvuru takvimi kesin olarak eşleştirilemedi.",
-    "evidence": "https://www.kop.gov.tr/haber/ahika-personel-alim-ilani"
+    "status": "closed",
+    "checkedAt": "2026-12-13T12:07:06Z",
+    "reason": "Beş uzman ve bir basın sorumlusu alımı için uzatılmış başvuru süresi 22 Mayıs 2026 tarihinde doldu.",
+    "evidence": "https://www.ahika.gov.tr/haberler/ahika-personel-alim-ilani-basvuru-suresi-uzatilmistir",
+    "lastAttempt": "Kadro bilgileri ve uzatılmış son tarih ajansın duyurusuyla eşleştirildi."
   },
   "https://www.ktun.edu.tr/tr/Universite/DuyuruDetay/4_b_sOzleSmelI_personel_Ilani_yedek_aday_duyurusu_9213": {
     "status": "reviewed",
