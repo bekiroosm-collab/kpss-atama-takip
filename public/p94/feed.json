@@ -1,7 +1,72 @@
 {
   "checkedAt": "2026-11-19T00:01:55+03:00",
-  "coverage": "13 Aralık 2026 saat 22.07 TSİ. 19 Kasım–13 Aralık dönemi ve başvuru süresi dolmamış ilanlar kısmen tarandı. İncelenen resmî metinlerde akışa eklenecek yeni P94 ilanı, düzeltilecek veya kaldırılacak kayıt doğrulanamadı. Türkeli Belediyesinin 5 Ağustos tarihli iptali mühendis alımına ait. SBB, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Nüfus/İçişleri ve Yerel Yönetimlerin dönem listeleri eksik kaldı. Resmî Gazete çeşitli ilan dizinleri ve eklerinin tamamı, özellikle 13 Aralık dördüncü ek ve tam sayı PDF’si doğrulanamadı. ÖSYM, OGM, Adalet ve Çankırı ile Samsun dahil diğer kurumların duyuruları kısmen kontrol edildi.",
+  "coverage": "16 Aralık 2026 saat 22.08 TSİ. 19 Kasım–16 Aralık döneminin Resmî Gazete çeşitli ilan dizinleri, 14–15 Aralık ekleri, aday kuyruğundaki yeni adresler ve başvurusu süren ilanların kaynakları kontrol edildi. OGM, Atatürk, Gazi ve Mardin Artuklu üniversitelerinin başvuru koşulları resmî eklerden doğrulandı. 16 Aralık tam sayı ve çeşitli ilan dizinine erişim eksik kaldı. ÖSYM, Kariyer Kapısı, SBB, İŞKUR, ilan.gov.tr, OGM, Nüfus/İçişleri, Adalet ve Yerel Yönetimler listelerinin dönem bütünlüğü ile diğer kurumların tüm ekleri henüz doğrulanamadı.",
   "notices": [
+    {
+      "id": "ogm-20261214-ankara-guvenlik",
+      "title": "Silahlı koruma ve güvenlik görevlisi",
+      "institution": "Orman Genel Müdürlüğü",
+      "city": "Ankara",
+      "quota": 76,
+      "year": 2026,
+      "min": 70,
+      "conditions": "70 erkek ve 6 kadın alınacak. Herhangi bir lise mezunu, 29.12.1991 veya sonrasında doğmuş ve geçerli silahlı güvenlik kartı sahibi olmak gerekir. Üst öğrenim mezunları ve örgün yükseköğretimde aktif kaydı olanlar başvuramaz. Asgari boy erkeklerde 170, kadınlarda 160 cm. Kilo ile boyun son iki rakamı arasındaki fark en fazla 20 olmalıdır. Vardiyaya uygunluk, sağlık kurulu raporu ve olumlu güvenlik soruşturması aranır. Kariyer Kapısı üzerinden başvurulur.",
+      "start": "2026-12-14",
+      "end": "2026-12-28",
+      "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-4.pdf"
+    },
+    {
+      "id": "atauni-20261214-dp01",
+      "title": "Destek personeli (DP 01)",
+      "institution": "Atatürk Üniversitesi",
+      "city": "Erzurum",
+      "quota": 2,
+      "year": 2026,
+      "min": 60,
+      "conditions": "Hastanede çalışmak üzere hasta ve yaşlı hizmetleri alanı ve dallarından lise mezunu kadın veya erkek. Son başvuru tarihinde 35 yaşını doldurmamış olmak ve gerektiğinde vardiyalı çalışabilmek gerekir. Kariyer Kapısı başvurusu saat 13.00’te sona erer.",
+      "start": "2026-12-14",
+      "end": "2026-12-28",
+      "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-7.pdf"
+    },
+    {
+      "id": "gazi-20261214-dp1",
+      "title": "Destek personeli (hastane temizlik hizmetleri)",
+      "institution": "Gazi Üniversitesi",
+      "city": "Ankara",
+      "quota": 6,
+      "year": 2026,
+      "min": 60,
+      "conditions": "Erkek lise mezunu, 01.01.1991 veya sonrasında doğmuş, vardiyalı çalışabilecek ve örgün yükseköğretimde aktif öğrenci kaydı bulunmayan adaylar başvurabilir. Kariyer Kapısı son başvuru saati 13.00.",
+      "start": "2026-12-14",
+      "end": "2026-12-29",
+      "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-8.pdf"
+    },
+    {
+      "id": "gazi-20261214-dp2",
+      "title": "Destek personeli (temizlik hizmetleri)",
+      "institution": "Gazi Üniversitesi",
+      "city": "Ankara",
+      "quota": 3,
+      "year": 2026,
+      "min": 60,
+      "conditions": "Erkek lise mezunu, 01.01.1991 veya sonrasında doğmuş, vardiyalı çalışabilecek ve örgün yükseköğretimde aktif öğrenci kaydı bulunmayan adaylar başvurabilir. Kariyer Kapısı son başvuru saati 13.00.",
+      "start": "2026-12-14",
+      "end": "2026-12-29",
+      "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-8.pdf"
+    },
+    {
+      "id": "artuklu-20261215-dpt",
+      "title": "Destek personeli (tespihçi)",
+      "institution": "Mardin Artuklu Üniversitesi",
+      "city": "Mardin",
+      "quota": 1,
+      "year": 2026,
+      "min": 60,
+      "conditions": "Lise mezuniyeti, tespihçilik ustalık yeterlilik belgesi, ilgili alanda yükseköğretim kurumunda belgeli eğitmenlik ve tespih imalatı ve işlenmesinde en az üç yıl belgeli deneyim gerekir. Kariyer Kapısı başvurusu saat 13.00’te kapanır. Aday Başvuru Bilgileri belgesi 05.01.2027 saat 17.00’ye kadar şahsen teslim edilmelidir.",
+      "start": "2026-12-15",
+      "end": "2026-12-29",
+      "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-14.pdf"
+    },
     {
       "id": "tob-2026-12-15-temizlik-cankiri",
       "title": "Destek Personeli (Temizlik Görevlisi)",
