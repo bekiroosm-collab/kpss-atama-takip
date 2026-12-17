@@ -1041,52 +1041,52 @@
   },
   "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-sinav-sonucu": {
     "status": "pending",
-    "checkedAt": "2026-12-17T09:08:08Z",
+    "checkedAt": "2026-12-17T10:09:40Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-sinav-sonucu",
-    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi."
+    "lastAttempt": "Resmî sayfa tekrar sorgulandı, içerik alınamadı."
   },
   "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-sozlu-sinavina-girmeye-hak-kazananlar": {
     "status": "pending",
-    "checkedAt": "2026-12-17T09:08:08Z",
+    "checkedAt": "2026-12-17T10:09:40Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-sozlu-sinavina-girmeye-hak-kazananlar",
-    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi."
+    "lastAttempt": "Resmî sayfa tekrar sorgulandı, içerik alınamadı."
   },
   "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-yazili-sinavina-girmeye-hak-kazananlar": {
     "status": "pending",
-    "checkedAt": "2026-12-17T09:08:08Z",
+    "checkedAt": "2026-12-17T10:09:40Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-yazili-sinavina-girmeye-hak-kazananlar",
-    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi."
+    "lastAttempt": "Resmî sayfa tekrar sorgulandı, içerik alınamadı."
   },
   "https://www.nvi.gov.tr/2024-yili-sozlesmeli-bilisim-personeli-sinav-duyurusu": {
     "status": "pending",
-    "checkedAt": "2026-12-17T09:08:08Z",
+    "checkedAt": "2026-12-17T10:09:40Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.nvi.gov.tr/2024-yili-sozlesmeli-bilisim-personeli-sinav-duyurusu",
-    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi."
+    "lastAttempt": "Resmî sayfa tekrar sorgulandı, içerik alınamadı."
   },
   "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-sinav-sonuc-duyuru": {
     "status": "pending",
-    "checkedAt": "2026-12-17T09:08:08Z",
+    "checkedAt": "2026-12-17T10:09:40Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-sinav-sonuc-duyuru",
-    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi."
+    "lastAttempt": "Resmî sayfa tekrar sorgulandı, içerik alınamadı."
   },
   "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-sozlu-sinavina-girmeye-hak-kazanan-aday-listesi": {
     "status": "pending",
-    "checkedAt": "2026-12-17T09:08:08Z",
+    "checkedAt": "2026-12-17T10:09:40Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-sozlu-sinavina-girmeye-hak-kazanan-aday-listesi",
-    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi."
+    "lastAttempt": "Resmî sayfa tekrar sorgulandı, içerik alınamadı."
   },
   "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-yazili-sinavina-girmeye-hak-kazanan-adaylar": {
     "status": "pending",
-    "checkedAt": "2026-12-17T09:08:08Z",
+    "checkedAt": "2026-12-17T10:09:40Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-yazili-sinavina-girmeye-hak-kazanan-adaylar",
-    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi."
+    "lastAttempt": "Resmî sayfa tekrar sorgulandı, içerik alınamadı."
   },
   "https://www.adapazari.bel.tr/sayfa/zabita-hizmetleri": {
     "status": "ineligible",
@@ -5421,9 +5421,9 @@
   "https://www.emirdag.bel.tr/ilan/mimar-muhendis-memur-alim-ilani": {
     "status": "pending",
     "reason": "Bu sayfadan açık P94 kadrosu ile başvuru dönemi birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T10:07:13Z",
+    "checkedAt": "2026-12-17T10:09:40Z",
     "evidence": "https://www.emirdag.bel.tr/ilan/mimar-muhendis-memur-alim-ilani",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî sayfa tekrar sorgulandı, içerik alınamadı."
   },
   "https://www.emirdag.bel.tr/ilan/emirdag-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani": {
     "status": "closed",
@@ -5989,23 +5989,23 @@
   "https://www.goc.gov.tr/sozlesmeli-bilisim-personeli-sinav-sonuclari26": {
     "status": "pending",
     "reason": "Resmî ilan sayfası okunamadı. Tekrar kontrol edilecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-17T10:09:40Z",
     "evidence": "https://www.goc.gov.tr/sozlesmeli-bilisim-personeli-sinav-sonuclari26",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî sayfa tekrar sorgulandı, içerik alınamadı."
   },
   "https://www.goc.gov.tr/sozlesmeli-bilisim-personeli-alimi-sozluuygulama-sinavi-hk": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-17T10:09:40Z",
     "evidence": "https://www.goc.gov.tr/sozlesmeli-bilisim-personeli-alimi-sozluuygulama-sinavi-hk",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî sayfa tekrar sorgulandı, içerik alınamadı."
   },
   "https://www.goc.gov.tr/sozlesmeli-bilisim-personeli-sinav-duyurusu2026": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-17T10:09:40Z",
     "evidence": "https://www.goc.gov.tr/sozlesmeli-bilisim-personeli-sinav-duyurusu2026",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî sayfa tekrar sorgulandı, içerik alınamadı."
   },
   "https://www.goc.gov.tr/il-goc-uzman-yardimciligi-giris-sinavi-basvuru-sonuclari-aciklanmistir1026": {
     "status": "pending",
@@ -6207,9 +6207,9 @@
   "https://www.gursu.bel.tr/duyurular/daimi-isci-alimi-sinav-sonucu-ilani": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-17T10:09:40Z",
     "evidence": "https://www.gursu.bel.tr/duyurular/daimi-isci-alimi-sinav-sonucu-ilani",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî sayfa tekrar sorgulandı, içerik alınamadı."
   },
   "https://www.gursu.bel.tr/duyurular/gursu-belediye-baskanligi-zabita-mudurlugu-emir-ve-yasaklarini-belirleyen-zabita-yonetmeligi": {
     "status": "pending",
@@ -6221,23 +6221,23 @@
   "https://www.gursu.bel.tr/duyurular/696-khk-yagore-gursu-belediyesi-personel-calistirilmasina-dayali-hizmet-alimi-personellerinden-sinava-girmeye-hak-kazananlarin-sinav-takvimi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-17T10:09:40Z",
     "evidence": "https://www.gursu.bel.tr/duyurular/696-khk-yagore-gursu-belediyesi-personel-calistirilmasina-dayali-hizmet-alimi-personellerinden-sinava-girmeye-hak-kazananlarin-sinav-takvimi",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî sayfa tekrar sorgulandı, içerik alınamadı."
   },
   "https://www.gursu.bel.tr/duyurular/696-khk-yagore-gursu-belediyesi-personel-calistirilmasina-dayali-hizmet-alimi-personellerinden-sinava-girmeye-hak-kazananlarin-kesin-listesi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-17T10:09:40Z",
     "evidence": "https://www.gursu.bel.tr/duyurular/696-khk-yagore-gursu-belediyesi-personel-calistirilmasina-dayali-hizmet-alimi-personellerinden-sinava-girmeye-hak-kazananlarin-kesin-listesi",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî sayfa tekrar sorgulandı, içerik alınamadı."
   },
   "https://www.gursu.bel.tr/duyurular/696-khk-ya-gore-gursu-belediyesi-personel-calistirilmasina-dayali-hizmet-alimi-personelinin-gecis-basvuru-sonuclari": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-17T10:09:40Z",
     "evidence": "https://www.gursu.bel.tr/duyurular/696-khk-ya-gore-gursu-belediyesi-personel-calistirilmasina-dayali-hizmet-alimi-personelinin-gecis-basvuru-sonuclari",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî sayfa tekrar sorgulandı, içerik alınamadı."
   },
   "https://halic.edu.tr/tr/duyurular/30-10-2026-tarihli-akademik-personel-alim-ilanina-ait-ogretim-elemani-on-degerlendirme-sonuclari": {
     "status": "closed",
@@ -6297,16 +6297,16 @@
   "https://www.icisleri.gov.tr/sozlesmeli-bilisim-personeli-sozlu-sinav-sonuc-listesi-26-2i": {
     "status": "pending",
     "reason": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-17T10:09:40Z",
     "evidence": "https://www.icisleri.gov.tr/sozlesmeli-bilisim-personeli-sozlu-sinav-sonuc-listesi-26-2i",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî sayfa tekrar sorgulandı, içerik alınamadı."
   },
   "https://www.icisleri.gov.tr/sozlesmeli-bilisim-personeli-sozlu-sinavina-girmeye-hak-kazananlar-26-1": {
     "status": "pending",
     "reason": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-17T10:09:40Z",
     "evidence": "https://www.icisleri.gov.tr/sozlesmeli-bilisim-personeli-sozlu-sinavina-girmeye-hak-kazananlar-26-1",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî sayfa tekrar sorgulandı, içerik alınamadı."
   },
   "http://www.ikizce.bel.tr/zabita-amirligi-586.aspx": {
     "status": "ineligible",
@@ -6747,9 +6747,9 @@
   "https://yerelyonetimler.csb.gov.tr/antalya-ili-gundogmus-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-478729": {
     "status": "pending",
     "reason": "Güncel ilanın P94 kadro şartı ve başvuru dönemi birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-17T10:09:40Z",
     "evidence": "https://yerelyonetimler.csb.gov.tr/antalya-ili-gundogmus-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-478729",
-    "lastAttempt": "Kaynak sorgulandı. Güncel P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Resmî sayfa tekrar sorgulandı, içerik alınamadı."
   },
   "https://yerelyonetimler.csb.gov.tr/tokat-ili-tanoba-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-478728": {
     "status": "ineligible",
@@ -20401,10 +20401,10 @@
   },
   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-17T07:08:13Z",
+    "checkedAt": "2026-12-17T10:09:40Z",
     "evidence": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204.pdf",
     "reason": "Tam dizin veya toplu sayı okunamadı. 16 numaralı personel alım eki ayrıca doğrulandı.",
-    "lastAttempt": "Resmî dosyaya yeniden erişilemedi."
+    "lastAttempt": "Resmî sayfa tekrar sorgulandı, içerik alınamadı."
   },
   "https://www.dap.gov.tr/duyuru/dicle-kalkinma-ajansi-personel-alim-ilani-4027/": {
     "checkedAt": "2026-12-03T22:03:13Z",
@@ -21144,9 +21144,9 @@
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-5.pdf": {
     "status": "pending",
     "reason": "Ekin kapsamı tam metinden doğrulanamadı.",
-    "checkedAt": "2026-12-17T08:08:06Z",
+    "checkedAt": "2026-12-17T10:09:40Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-5.pdf",
-    "lastAttempt": "Kaynak sayfası yeniden açılamadı."
+    "lastAttempt": "Resmî sayfa tekrar sorgulandı, içerik alınamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-6.pdf": {
     "status": "ineligible",
@@ -21338,9 +21338,9 @@
   },
   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-17T08:08:06Z",
+    "checkedAt": "2026-12-17T10:09:40Z",
     "reason": "5 Aralık toplu sayısının PDF içeriği doğrulanamadı.",
-    "lastAttempt": "Kaynak sayfası yeniden açılamadı."
+    "lastAttempt": "Resmî sayfa tekrar sorgulandı, içerik alınamadı."
   },
   "https://basyayla.bel.tr/tr/ilan/sozlesmeli-personel-alimi-40": {
     "status": "ineligible",
@@ -23635,10 +23635,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-8.pdf": {
     "status": "reviewed",
-    "reason": "İhaleye katılma yasağı kararı.",
+    "reason": "Kamu Hastaneleri Genel Müdürlüğünün ihalelere katılmaktan yasaklama kararları.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-8.pdf",
-    "checkedAt": "2026-12-17T09:08:08Z",
-    "lastAttempt": "Dizin bağlantısı yeniden denendi. Bu kontrolde ayrı ek PDF okunamadı."
+    "checkedAt": "2026-12-17T10:09:40Z",
+    "lastAttempt": "İki sayfalık ek okundu."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-9.pdf": {
     "status": "reviewed",
@@ -23765,5 +23765,68 @@
     "evidence": "https://osym.gov.tr/Sayfa/SinavTakvimi",
     "checkedAt": "2026-12-17T07:08:13Z",
     "lastAttempt": "KPSS-2026/2 için 17–24 Aralık tercih tarihleri doğrulandı. Ortaöğretim Tablo-1 ve nitelik kodları yeniden aranacak."
+  },
+  "https://yerelyonetimler.csb.gov.tr/istanbu-ili-kadikoy-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani-duyuru-479840": {
+    "status": "pending",
+    "reason": "17 Aralık duyurusu listede. Kurum sitesinde bulunan eski PDF Ocak 2026 başvurusuna ait. Yeni kadro tablosu bekleniyor.",
+    "evidence": "https://yerelyonetimler.csb.gov.tr/istanbu-ili-kadikoy-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani-duyuru-479840",
+    "checkedAt": "2026-12-17T10:09:40Z",
+    "lastAttempt": "17 Aralık duyurusu listede. Kurum sitesinde bulunan eski PDF Ocak 2026 başvurusuna ait. Yeni kadro tablosu bekleniyor."
+  },
+  "https://yerelyonetimler.csb.gov.tr/konya-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-479818": {
+    "status": "ineligible",
+    "reason": "Konya memur alımı tablosunda lisans P3 ve ön lisans P93 kadroları bulunuyor.",
+    "evidence": "https://files.konya.bel.tr/kbb/kbb/dosya/duyuru/77/to44hPRc58zKI7g0MdTM0d4PJiRCm9jitoM8bYK0.pdf",
+    "checkedAt": "2026-12-17T10:09:40Z",
+    "lastAttempt": "Konya memur alımı tablosunda lisans P3 ve ön lisans P93 kadroları bulunuyor."
+  },
+  "https://yerelyonetimler.csb.gov.tr/konya-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alim-ilani-duyuru-479817": {
+    "status": "ineligible",
+    "reason": "100 itfaiye eri için üç satırın tamamında ön lisans P93 ve en az 65 puan gerekiyor.",
+    "evidence": "https://files.konya.bel.tr/kbb/kbb/dosya/duyuru/76/DE09YHK3Y9a76rFX9xp1MxeEzYXiMYypUQFBiI6b.pdf",
+    "checkedAt": "2026-12-17T10:09:40Z",
+    "lastAttempt": "100 itfaiye eri için üç satırın tamamında ön lisans P93 ve en az 65 puan gerekiyor."
+  },
+  "https://yerelyonetimler.csb.gov.tr/adiyaman-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-479811": {
+    "status": "ineligible",
+    "reason": "Üç mimar kadrosu mimarlık lisansı gerektiriyor.",
+    "evidence": "https://webdepo.adiyaman.bel.tr/WEBYONETIM/PDF/adiyaman-belediye-baskanligi-insan-kaynaklari-ve-egitim-mudurlugu-duyurusu_20261216160240_f98ad8b1ba5227ca.pdf#page=1",
+    "checkedAt": "2026-12-17T10:09:40Z",
+    "lastAttempt": "Üç mimar kadrosu mimarlık lisansı gerektiriyor."
+  },
+  "https://yerelyonetimler.csb.gov.tr/afyonkarahisar-ili-emirdag-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani-duyuru-479801": {
+    "status": "pending",
+    "reason": "15 Aralık sözleşmeli personel ilanı listede. Kurumun güncel ek tablosuna erişilemedi.",
+    "evidence": "https://yerelyonetimler.csb.gov.tr/afyonkarahisar-ili-emirdag-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani-duyuru-479801",
+    "checkedAt": "2026-12-17T10:09:40Z",
+    "lastAttempt": "15 Aralık sözleşmeli personel ilanı listede. Kurumun güncel ek tablosuna erişilemedi."
+  },
+  "https://yerelyonetimler.csb.gov.tr/mersin-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alim-ilani-duyuru-479800": {
+    "status": "ineligible",
+    "reason": "40 itfaiye eri için ön lisans P93 en az 60 ve C sınıfı sürücü belgesi gerekiyor.",
+    "evidence": "https://www.mersin.bel.tr/uploads/files/mersinbsb40itfaiyeerialimiilan202742338087-462243.pdf",
+    "checkedAt": "2026-12-17T10:09:40Z",
+    "lastAttempt": "40 itfaiye eri için ön lisans P93 en az 60 ve C sınıfı sürücü belgesi gerekiyor."
+  },
+  "https://yerelyonetimler.csb.gov.tr/nigde-ili-bozkoy-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani-duyuru-479597": {
+    "status": "ineligible",
+    "reason": "Bozköy zabıta kadrosu lisans P3 ve en az 65 puan gerektiriyor.",
+    "evidence": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210.pdf#page=122",
+    "checkedAt": "2026-12-17T10:09:40Z",
+    "lastAttempt": "Bozköy zabıta kadrosu lisans P3 ve en az 65 puan gerektiriyor."
+  },
+  "https://yerelyonetimler.csb.gov.tr/mucur-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alimi-duzeltme-ilani-duyuru-479596": {
+    "status": "ineligible",
+    "reason": "Mucur memur kadrosu lisans P3 ve 55 puan gerektiriyor. Düzeltme yazılı sınav usulünü kapsıyor.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-14.pdf",
+    "checkedAt": "2026-12-17T10:09:40Z",
+    "lastAttempt": "Mucur memur kadrosu lisans P3 ve 55 puan gerektiriyor. Düzeltme yazılı sınav usulünü kapsıyor."
+  },
+  "https://yerelyonetimler.csb.gov.tr/safranbolu-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani-duyuru-479527": {
+    "status": "ineligible",
+    "reason": "Şehir plancısı için şehir ve bölge planlama lisansı ve P3 gerekiyor.",
+    "evidence": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210.pdf#page=122",
+    "checkedAt": "2026-12-17T10:09:40Z",
+    "lastAttempt": "Şehir plancısı için şehir ve bölge planlama lisansı ve P3 gerekiyor."
   }
 }
