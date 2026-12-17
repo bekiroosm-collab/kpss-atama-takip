@@ -23665,8 +23665,8 @@
     "status": "pending",
     "reason": "17 Aralık çeşitli ilanlar dizininde Kültür ve Turizm Bakanlığına ait 12. ek listeleniyor. PDF bağlantısı açılamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-12.pdf",
-    "checkedAt": "2026-12-17T09:08:08Z",
-    "lastAttempt": "Dizin bağlantısı yeniden denendi. Bu kontrolde ayrı ek PDF okunamadı."
+    "checkedAt": "2026-12-17T13:09:13Z",
+    "lastAttempt": "Resmî bağlantı yeniden denendi. Güncel ek metni okunamadı."
   },
   "https://www.kocaeli.gov.tr/bakanlik-merkez-ve-tasra-teskilatinda-calistirilmak-uzere-4b-sozlesmeli-personel-alimina-iliskin-basvuru-suresinin-uzatilmasi-hakkinda-duyuru-merkezicerik": {
     "status": "reviewed",
@@ -23760,18 +23760,18 @@
     "lastAttempt": "Mevcut zabıta sınavının fiziksel yeterlilik parkuru kılavuzu."
   },
   "https://osym.gov.tr/Sayfa/SinavTakvimi": {
-    "status": "pending",
-    "reason": "KPSS-2026/2 için 17–24 Aralık tercih tarihleri doğrulandı. Ortaöğretim Tablo-1 ve nitelik kodları yeniden aranacak.",
-    "evidence": "https://osym.gov.tr/Sayfa/SinavTakvimi",
-    "checkedAt": "2026-12-17T07:08:13Z",
-    "lastAttempt": "KPSS-2026/2 için 17–24 Aralık tercih tarihleri doğrulandı. Ortaöğretim Tablo-1 ve nitelik kodları yeniden aranacak."
+    "status": "verified",
+    "reason": "KPSS-2026/2 tercih kılavuzu ve ortaöğretim Tablo-1 açıldı. 17–24 Aralık tercihlerinde 184 ÖSYM kodu ve 568 kontenjan doğrulandı.",
+    "evidence": "https://dokuman.osym.gov.tr/web/2026/12/tablo-1ortaogretim-mezunlarinin-tercihleri-arasinda-gosterebilecegi-kadro-ve-pozisyonlar-wc0ydr-16151005.pdf",
+    "checkedAt": "2026-12-17T13:09:13Z",
+    "lastAttempt": "Kılavuzdaki P94 puan türü, tarih ve Tablo-1 satırları karşılaştırıldı."
   },
   "https://yerelyonetimler.csb.gov.tr/istanbu-ili-kadikoy-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani-duyuru-479840": {
     "status": "pending",
     "reason": "17 Aralık duyurusu listede. Kurum sitesinde bulunan eski PDF Ocak 2026 başvurusuna ait. Yeni kadro tablosu bekleniyor.",
     "evidence": "https://yerelyonetimler.csb.gov.tr/istanbu-ili-kadikoy-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani-duyuru-479840",
-    "checkedAt": "2026-12-17T10:09:40Z",
-    "lastAttempt": "17 Aralık duyurusu listede. Kurum sitesinde bulunan eski PDF Ocak 2026 başvurusuna ait. Yeni kadro tablosu bekleniyor."
+    "checkedAt": "2026-12-17T13:09:13Z",
+    "lastAttempt": "Resmî bağlantı yeniden denendi. Güncel ek metni okunamadı."
   },
   "https://yerelyonetimler.csb.gov.tr/konya-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-479818": {
     "status": "ineligible",
@@ -23798,8 +23798,8 @@
     "status": "pending",
     "reason": "15 Aralık sözleşmeli personel ilanı listede. Kurumun güncel ek tablosuna erişilemedi.",
     "evidence": "https://yerelyonetimler.csb.gov.tr/afyonkarahisar-ili-emirdag-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani-duyuru-479801",
-    "checkedAt": "2026-12-17T10:09:40Z",
-    "lastAttempt": "15 Aralık sözleşmeli personel ilanı listede. Kurumun güncel ek tablosuna erişilemedi."
+    "checkedAt": "2026-12-17T13:09:13Z",
+    "lastAttempt": "Resmî bağlantı yeniden denendi. Güncel ek metni okunamadı."
   },
   "https://yerelyonetimler.csb.gov.tr/mersin-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alim-ilani-duyuru-479800": {
     "status": "ineligible",
@@ -23828,5 +23828,12 @@
     "evidence": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210.pdf#page=122",
     "checkedAt": "2026-12-17T10:09:40Z",
     "lastAttempt": "Şehir plancısı için şehir ve bölge planlama lisansı ve P3 gerekiyor."
+  },
+  "https://dokuman.osym.gov.tr/web/2026/12/tablo-1ortaogretim-mezunlarinin-tercihleri-arasinda-gosterebilecegi-kadro-ve-pozisyonlar-wc0ydr-16151005.pdf": {
+    "status": "verified",
+    "checkedAt": "2026-12-17T13:09:13Z",
+    "evidence": "https://dokuman.osym.gov.tr/web/2026/12/tablo-1ortaogretim-mezunlarinin-tercihleri-arasinda-gosterebilecegi-kadro-ve-pozisyonlar-wc0ydr-16151005.pdf",
+    "reason": "KPSS-2026/2 tercih kılavuzu ve ortaöğretim Tablo-1 açıldı. 17–24 Aralık tercihlerinde 184 ÖSYM kodu ve 568 kontenjan doğrulandı.",
+    "lastAttempt": "Kılavuzdaki P94 puan türü, tarih ve Tablo-1 satırları karşılaştırıldı."
   }
 }
