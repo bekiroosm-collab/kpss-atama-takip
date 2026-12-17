@@ -5623,9 +5623,9 @@
   "https://www.erenler.bel.tr/guncel/duyurular/kres-gunduz-bakimevinde-istihdam-edilmek-uzere-personel-alimi": {
     "status": "pending",
     "reason": "Adreste kreş personeli için kadro tablosu yerine esnaf hak sahipliği bilgisi görüntülendi.",
-    "checkedAt": "2026-12-13T10:07:13Z",
+    "checkedAt": "2026-12-17T15:09:25Z",
     "evidence": "https://www.erenler.bel.tr/guncel/duyurular/kres-gunduz-bakimevinde-istihdam-edilmek-uzere-personel-alimi",
-    "lastAttempt": "Bağlantı açıldı. Güncel P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Güncel alım şartları doğrulanamadı."
   },
   "https://erzincan.bel.tr/haberler/zabita-mudurlugu-ekiplerimiz-unlu-mamul-uretimi-yapan-is-yerlerini-denetledi": {
     "status": "ineligible",
@@ -5883,9 +5883,9 @@
   "https://giresun.bel.tr/2026/11/04/zabita-ekipleri-koy-okullarinin-onunde-yaya-gecidi-calismasi-yapti/": {
     "status": "pending",
     "reason": "Resmî ilan sayfası okunamadı. Tekrar kontrol edilecek.",
-    "checkedAt": "2026-12-13T10:07:13Z",
+    "checkedAt": "2026-12-17T15:09:25Z",
     "evidence": "https://giresun.bel.tr/2026/11/04/zabita-ekipleri-koy-okullarinin-onunde-yaya-gecidi-calismasi-yapti/",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Güncel alım şartları doğrulanamadı."
   },
   "https://www.giresun.edu.tr/tr/announcement-detail/giresun-universitesi-4-b-sozlesmeli-personel-alim-ilanina-basvuran-yedek-adaylarin-basvuru-duyurusu/7959": {
     "status": "closed",
@@ -5915,9 +5915,9 @@
   "https://pdb.giresun.edu.tr/tr/page/idari-personel-alim-ilanlari/8504": {
     "status": "pending",
     "reason": "Gömülü ilan arşivine erişildi. Güncel P94 başvurusu arşivdeki belgelerden doğrulanamadı.",
-    "checkedAt": "2026-12-13T10:07:13Z",
+    "checkedAt": "2026-12-17T15:09:25Z",
     "evidence": "https://pdb.giresun.edu.tr/tr/page/idari-personel-alim-ilanlari/8504",
-    "lastAttempt": "Bağlantı açıldı. Güncel P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Güncel alım şartları doğrulanamadı."
   },
   "https://pdb.giresun.edu.tr/tr/news-detail/giresun-universitesi-4-b-sozlesmeli-personel-alim-ilanina-basvuran-yedek-adaylarin-basvuru-duyurusu/10707": {
     "status": "closed",
@@ -6010,9 +6010,9 @@
   "https://www.goc.gov.tr/il-goc-uzman-yardimciligi-giris-sinavi-basvuru-sonuclari-aciklanmistir1026": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-17T15:09:25Z",
     "evidence": "https://www.goc.gov.tr/il-goc-uzman-yardimciligi-giris-sinavi-basvuru-sonuclari-aciklanmistir1026",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Güncel alım şartları doğrulanamadı."
   },
   "https://www.goc.gov.tr/il-goc-uzman-yardimciligi-giris-sinavi-duyurusu26": {
     "status": "pending",
@@ -6064,9 +6064,9 @@
   "https://www.golyaka.bel.tr/detay/171/zabita-hizmetleri": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-17T15:09:25Z",
     "evidence": "https://www.golyaka.bel.tr/detay/171/zabita-hizmetleri",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Güncel alım şartları doğrulanamadı."
   },
   "https://www.gordes.bel.tr/birim/zabita-amirligi": {
     "status": "ineligible",
@@ -6077,16 +6077,16 @@
   "https://www.gordes.bel.tr/duyuru/birim/zabita-amirligi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-17T15:09:25Z",
     "evidence": "https://www.gordes.bel.tr/duyuru/birim/zabita-amirligi",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Güncel alım şartları doğrulanamadı."
   },
   "https://www.gorele.bel.tr/haberler/zabita-teskilatimizi-belediyemizde-misafir-etti": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "status": "ineligible",
+    "reason": "Görele Belediyesi zabıta teşkilatının ziyaretini duyuruyor.",
+    "checkedAt": "2026-12-17T15:09:25Z",
     "evidence": "https://www.gorele.bel.tr/haberler/zabita-teskilatimizi-belediyemizde-misafir-etti",
-    "lastAttempt": "Kaynak sorgulandı. Güncel P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Görele Belediyesi zabıta teşkilatının ziyaretini duyuruyor."
   },
   "https://www.guluc.bel.tr/portal/zabita-hizmetleri": {
     "status": "ineligible",
@@ -6103,9 +6103,9 @@
   "https://www.gumushane.edu.tr/hdetay/5769/sozlesmeli-personel-hk": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-17T15:09:25Z",
     "evidence": "https://www.gumushane.edu.tr/hdetay/5769/sozlesmeli-personel-hk",
-    "lastAttempt": "Kaynak sorgulandı. Güncel P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Güncel alım şartları doğrulanamadı."
   },
   "https://www.gundogmus.bel.tr/index.php?modul=8_4&lang=tr&ID=25&pID=1": {
     "status": "cancelled",
@@ -6214,9 +6214,9 @@
   "https://www.gursu.bel.tr/duyurular/gursu-belediye-baskanligi-zabita-mudurlugu-emir-ve-yasaklarini-belirleyen-zabita-yonetmeligi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-17T15:09:25Z",
     "evidence": "https://www.gursu.bel.tr/duyurular/gursu-belediye-baskanligi-zabita-mudurlugu-emir-ve-yasaklarini-belirleyen-zabita-yonetmeligi",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Güncel alım şartları doğrulanamadı."
   },
   "https://www.gursu.bel.tr/duyurular/696-khk-yagore-gursu-belediyesi-personel-calistirilmasina-dayali-hizmet-alimi-personellerinden-sinava-girmeye-hak-kazananlarin-sinav-takvimi": {
     "status": "pending",
@@ -6379,9 +6379,9 @@
   "https://www.isparta.bel.tr/zabita": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-17T15:09:25Z",
     "evidence": "https://www.isparta.bel.tr/zabita",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Güncel alım şartları doğrulanamadı."
   },
   "https://gonen.bel.tr/zabita-amirligi": {
     "status": "pending",
@@ -23665,8 +23665,8 @@
     "status": "pending",
     "reason": "17 Aralık çeşitli ilanlar dizininde Kültür ve Turizm Bakanlığına ait 12. ek listeleniyor. PDF bağlantısı açılamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-12.pdf",
-    "checkedAt": "2026-12-17T14:08:48Z",
-    "lastAttempt": "PDF yeniden açılamadı."
+    "checkedAt": "2026-12-17T15:09:25Z",
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Güncel alım şartları doğrulanamadı."
   },
   "https://www.kocaeli.gov.tr/bakanlik-merkez-ve-tasra-teskilatinda-calistirilmak-uzere-4b-sozlesmeli-personel-alimina-iliskin-basvuru-suresinin-uzatilmasi-hakkinda-duyuru-merkezicerik": {
     "status": "reviewed",
@@ -23768,10 +23768,10 @@
   },
   "https://yerelyonetimler.csb.gov.tr/istanbu-ili-kadikoy-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani-duyuru-479840": {
     "status": "pending",
-    "reason": "17 Aralık duyurusunun güncel resmî ek tablosu açılamadı. İkincil kaynakta ortaöğretim satırı bulunduğundan öncelikli tekrar kontrol edilecek.",
-    "evidence": "https://yerelyonetimler.csb.gov.tr/istanbu-ili-kadikoy-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani-duyuru-479840",
-    "checkedAt": "2026-12-17T14:08:48Z",
-    "lastAttempt": "17 Aralık duyurusunun güncel resmî ek tablosu açılamadı. İkincil kaynakta ortaöğretim satırı bulunduğundan öncelikli tekrar kontrol edilecek."
+    "reason": "Bakanlık dizinindeki güncel duyuru adresi bulundu. Kadro tablosu bu adresten izlenecek.",
+    "evidence": "https://yerelyonetimler.csb.gov.tr/istanbul-ili-kadikoy-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani-duyuru-479840",
+    "checkedAt": "2026-12-17T15:09:25Z",
+    "lastAttempt": "Bakanlık dizinindeki güncel duyuru adresi bulundu. Kadro tablosu bu adresten izlenecek."
   },
   "https://yerelyonetimler.csb.gov.tr/konya-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-479818": {
     "status": "ineligible",
@@ -23798,8 +23798,8 @@
     "status": "pending",
     "reason": "15 Aralık tarihli Bakanlık duyurusu açıldı. Mühendis unvanına ilişkin ikincil haberi doğrulayacak resmî kadro tablosu okunamadı.",
     "evidence": "https://yerelyonetimler.csb.gov.tr/afyonkarahisar-ili-emirdag-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani-duyuru-479801",
-    "checkedAt": "2026-12-17T14:08:48Z",
-    "lastAttempt": "15 Aralık tarihli Bakanlık duyurusu açıldı. Mühendis unvanına ilişkin ikincil haberi doğrulayacak resmî kadro tablosu okunamadı."
+    "checkedAt": "2026-12-17T15:09:25Z",
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Güncel alım şartları doğrulanamadı."
   },
   "https://yerelyonetimler.csb.gov.tr/mersin-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alim-ilani-duyuru-479800": {
     "status": "ineligible",
@@ -23845,16 +23845,30 @@
   },
   "https://www.haymana.bel.tr/hizmet-rehberi": {
     "status": "pending",
-    "checkedAt": "2026-12-17T14:08:48Z",
+    "checkedAt": "2026-12-17T15:09:25Z",
     "reason": "Kuyrukta belediye hizmet rehberi olarak görünüyor. Sayfa açılamadı.",
     "evidence": "https://www.haymana.bel.tr/hizmet-rehberi",
-    "lastAttempt": "Kuyrukta belediye hizmet rehberi olarak görünüyor. Sayfa açılamadı."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Güncel alım şartları doğrulanamadı."
   },
   "https://www.hekimhan.bel.tr/haber/zabita-ekiplerimizin-rutin-denetimleri-suruyor": {
     "status": "pending",
-    "checkedAt": "2026-12-17T14:08:48Z",
+    "checkedAt": "2026-12-17T15:09:25Z",
     "reason": "Kuyrukta zabıta denetimi haberi olarak görünüyor. Kurum sayfası açılamadı.",
     "evidence": "https://www.hekimhan.bel.tr/haber/zabita-ekiplerimizin-rutin-denetimleri-suruyor",
-    "lastAttempt": "Kuyrukta zabıta denetimi haberi olarak görünüyor. Kurum sayfası açılamadı."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Güncel alım şartları doğrulanamadı."
+  },
+  "https://yerelyonetimler.csb.gov.tr/istanbul-ili-kadikoy-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani-duyuru-479840": {
+    "status": "pending",
+    "checkedAt": "2026-12-17T15:09:25Z",
+    "reason": "Bakanlığın 17 Aralık duyurusu zabıta memuru alımını doğruluyor. İlan metni ekindeki kadro tablosu henüz okunamadı.",
+    "evidence": "https://yerelyonetimler.csb.gov.tr/istanbul-ili-kadikoy-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani-duyuru-479840",
+    "lastAttempt": "Bakanlığın 17 Aralık duyurusu zabıta memuru alımını doğruluyor. İlan metni ekindeki kadro tablosu henüz okunamadı."
+  },
+  "https://www.beu.edu.tr/idari/daire-baskanliklari/personel-daire-baskanligi/duyurular/bitlis-eren-universitesi-4-b-sozlesmeli-personel-alim-ilani-4213": {
+    "status": "closed",
+    "checkedAt": "2026-12-17T15:09:25Z",
+    "reason": "Bitlis Eren Üniversitesi başvuruları 6 Ekim 2026 saat 13.00’te kapandı.",
+    "evidence": "https://www.beu.edu.tr/idari/daire-baskanliklari/personel-daire-baskanligi/duyurular/bitlis-eren-universitesi-4-b-sozlesmeli-personel-alim-ilani-4213",
+    "lastAttempt": "Bitlis Eren Üniversitesi başvuruları 6 Ekim 2026 saat 13.00’te kapandı."
   }
 }
