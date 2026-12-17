@@ -5269,11 +5269,11 @@
     "lastAttempt": "Kaynak sayfası yeniden açılamadı."
   },
   "https://www.dortyol.bel.tr/kurum-disi-isci-alimi-sozlu-mulakat-tarih-ve-saati-duyurusu": {
-    "status": "pending",
-    "reason": "Bu adreste açık başvuru tarihleri ve ortaöğretim P94 koşulu birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T10:07:13Z",
+    "status": "closed",
+    "reason": "1 Ekim tarihli mülakat duyurusu, 10–11 Eylül 2026’da başvurmuş adaylara yönelik.",
+    "checkedAt": "2026-12-17T19:09:02Z",
     "evidence": "https://www.dortyol.bel.tr/kurum-disi-isci-alimi-sozlu-mulakat-tarih-ve-saati-duyurusu",
-    "lastAttempt": "Bağlantı açıldı. Güncel P94 başvurusu doğrulanamadı."
+    "lastAttempt": "1 Ekim tarihli mülakat duyurusu, 10–11 Eylül 2026’da başvurmuş adaylara yönelik."
   },
   "https://www.dortyol.bel.tr/dortyol-belediye-baskanligi-istiraki-belde-hizmetleri-imar-ticaret-ve-taahhut-limited-sirketi-mudurlugu-bunyesinde-calistirilmak-uzere-kurum-disi-isci-alimi-yapilacaktir": {
     "status": "closed",
@@ -5982,9 +5982,9 @@
   "https://www.goc.gov.tr/il-goc-uzman-yardimciligi-giris-sinavi-sozlu-sinav-tarihleri-hakkinda2026": {
     "status": "pending",
     "reason": "Resmî ilan sayfası okunamadı. Tekrar kontrol edilecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-17T19:09:02Z",
     "evidence": "https://www.goc.gov.tr/il-goc-uzman-yardimciligi-giris-sinavi-sozlu-sinav-tarihleri-hakkinda2026",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî sayfa yeniden denendi ancak ilan metni alınamadı."
   },
   "https://www.goc.gov.tr/sozlesmeli-bilisim-personeli-sinav-sonuclari26": {
     "status": "pending",
@@ -6017,37 +6017,37 @@
   "https://www.goc.gov.tr/il-goc-uzman-yardimciligi-giris-sinavi-duyurusu26": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-17T19:09:02Z",
     "evidence": "https://www.goc.gov.tr/il-goc-uzman-yardimciligi-giris-sinavi-duyurusu26",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî sayfa yeniden denendi ancak ilan metni alınamadı."
   },
   "https://www.golcuk.bel.tr/upload/tr/resim/haberyonetimi/1_03092025123653.jpg": {
     "status": "pending",
     "reason": "Bu bağlantıdan güncel P94 kadrosu ve başvuru tarihleri birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-12T13:07:48Z",
+    "checkedAt": "2026-12-17T19:09:02Z",
     "evidence": "https://www.golcuk.bel.tr/upload/tr/resim/haberyonetimi/1_03092025123653.jpg",
-    "lastAttempt": "Kaynağın ilan içeriği okunamadı. Yeniden denenecek."
+    "lastAttempt": "Görsel bağlantısı açıldı ancak okunabilir ilan metni alınamadı."
   },
   "https://www.golcuk.bel.tr/upload/tr/resim/haberyonetimi/7_27082024103854.jpg": {
     "status": "pending",
     "reason": "Bu bağlantıdan güncel P94 kadrosu ve başvuru tarihleri birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-12T13:07:48Z",
+    "checkedAt": "2026-12-17T19:09:02Z",
     "evidence": "https://www.golcuk.bel.tr/upload/tr/resim/haberyonetimi/7_27082024103854.jpg",
-    "lastAttempt": "Kaynağın ilan içeriği okunamadı. Yeniden denenecek."
+    "lastAttempt": "Görsel bağlantısı açıldı ancak okunabilir ilan metni alınamadı."
   },
   "https://www.golcuk.bel.tr/upload/tr/resim/haberyonetimi/218a9515_16112023171302.jpg": {
     "status": "pending",
     "reason": "Bu bağlantıdan güncel P94 kadrosu ve başvuru tarihleri birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-12T13:07:48Z",
+    "checkedAt": "2026-12-17T19:09:02Z",
     "evidence": "https://www.golcuk.bel.tr/upload/tr/resim/haberyonetimi/218a9515_16112023171302.jpg",
-    "lastAttempt": "Kaynağın ilan içeriği okunamadı. Yeniden denenecek."
+    "lastAttempt": "Görsel bağlantısı açıldı ancak okunabilir ilan metni alınamadı."
   },
   "https://www.golcuk.bel.tr/upload/tr/resim/haberyonetimi/2_04092023145916.jpg": {
     "status": "pending",
     "reason": "Bu bağlantıdan güncel P94 kadrosu ve başvuru tarihleri birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-12T13:07:48Z",
+    "checkedAt": "2026-12-17T19:09:02Z",
     "evidence": "https://www.golcuk.bel.tr/upload/tr/resim/haberyonetimi/2_04092023145916.jpg",
-    "lastAttempt": "Kaynağın ilan içeriği okunamadı. Yeniden denenecek."
+    "lastAttempt": "Görsel bağlantısı açıldı ancak okunabilir ilan metni alınamadı."
   },
   "https://golhisar.bel.tr/zabita.html": {
     "status": "ineligible",
@@ -6386,9 +6386,9 @@
   "https://gonen.bel.tr/zabita-amirligi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-17T19:09:02Z",
     "evidence": "https://gonen.bel.tr/zabita-amirligi",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî sayfa yeniden denendi ancak ilan metni alınamadı."
   },
   "https://www.isparta.edu.tr/duyuru/10157/16-eylul-2026-tarihli-sozlesmeli-personel-alim-ilanina-basvuru-yapan-adaylarin-basvuru-nihai-sonuclari": {
     "status": "closed",
@@ -18809,11 +18809,11 @@
     "lastAttempt": "Sahil Güvenlik Komutanlığının 10 kişilik açıktan memur alımı yalnızca P3 ve P93 kabul ediyor."
   },
   "https://www.zafer.gov.tr/duyurular/227": {
-    "status": "ineligible",
-    "reason": "İki uzman pozisyonu için ilanın 2.1(a) maddesi Tablo 1’deki bölümlerden lisans diploması istiyor.",
-    "evidence": "https://www.afyonkarahisartso.org.tr/mngr/ekler/zafer-personel-alim-ilani.pdf",
-    "checkedAt": "2026-11-26T20:49:54Z",
-    "lastAttempt": "İki uzman pozisyonu için ilanın 2.1(a) maddesi Tablo 1’deki bölümlerden lisans diploması istiyor."
+    "status": "closed",
+    "reason": "Kurumun ilanında son başvuru tarihi 14 Aralık 2026.",
+    "evidence": "https://zafer.gov.tr/duyurular/227",
+    "checkedAt": "2026-12-17T19:09:02Z",
+    "lastAttempt": "Kurumun ilanında son başvuru tarihi 14 Aralık 2026."
   },
   "https://www.afyonkarahisartso.org.tr/mngr/ekler/zafer-personel-alim-ilani.pdf": {
     "status": "ineligible",
@@ -23663,10 +23663,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-12.pdf": {
     "status": "pending",
-    "reason": "17 Aralık çeşitli ilanlar dizininde Kültür ve Turizm Bakanlığına ait 12. ek listeleniyor. PDF bağlantısı açılamadı.",
+    "reason": "17 Aralık çeşitli ilanlar dizini açıldı ancak 12. ek yeniden okunamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-12.pdf",
-    "checkedAt": "2026-12-17T15:09:25Z",
-    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Güncel alım şartları doğrulanamadı."
+    "checkedAt": "2026-12-17T19:09:02Z",
+    "lastAttempt": "17 Aralık çeşitli ilanlar dizini açıldı ancak 12. ek yeniden okunamadı."
   },
   "https://www.kocaeli.gov.tr/bakanlik-merkez-ve-tasra-teskilatinda-calistirilmak-uzere-4b-sozlesmeli-personel-alimina-iliskin-basvuru-suresinin-uzatilmasi-hakkinda-duyuru-merkezicerik": {
     "status": "reviewed",
@@ -23767,11 +23767,11 @@
     "lastAttempt": "Kılavuzdaki P94 puan türü, tarih ve Tablo-1 satırları karşılaştırıldı."
   },
   "https://yerelyonetimler.csb.gov.tr/istanbu-ili-kadikoy-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani-duyuru-479840": {
-    "status": "pending",
-    "reason": "Bakanlık dizinindeki güncel duyuru adresi bulundu. Kadro tablosu bu adresten izlenecek.",
-    "evidence": "https://yerelyonetimler.csb.gov.tr/istanbul-ili-kadikoy-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani-duyuru-479840",
-    "checkedAt": "2026-12-17T15:09:25Z",
-    "lastAttempt": "Bakanlık dizinindeki güncel duyuru adresi bulundu. Kadro tablosu bu adresten izlenecek."
+    "status": "verified",
+    "reason": "Belediyenin 2027 ilanındaki 1 ve 2 numaralı satırlar 2026 P94 için en az 65 puan, 9 erkek ve 2 kadın kontenjanı gösteriyor. Şahsen başvuru 15–19 Mart 2027.",
+    "evidence": "https://kadikoyapi.kadikoy.bel.tr/ea02b30bc3ee4bdc87c02d0bfb7747fb.pdf",
+    "checkedAt": "2026-12-17T19:09:02Z",
+    "lastAttempt": "Belediyenin 2027 ilanındaki 1 ve 2 numaralı satırlar 2026 P94 için en az 65 puan, 9 erkek ve 2 kadın kontenjanı gösteriyor. Şahsen başvuru 15–19 Mart 2027."
   },
   "https://yerelyonetimler.csb.gov.tr/konya-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-479818": {
     "status": "ineligible",
@@ -23796,10 +23796,10 @@
   },
   "https://yerelyonetimler.csb.gov.tr/afyonkarahisar-ili-emirdag-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani-duyuru-479801": {
     "status": "pending",
-    "reason": "15 Aralık tarihli Bakanlık duyurusu açıldı. Mühendis unvanına ilişkin ikincil haberi doğrulayacak resmî kadro tablosu okunamadı.",
+    "reason": "15 Aralık Bakanlık ilanı açıldı. Sayfadaki ilan metni ekinden kadro ve öğrenim şartları doğrulanamadı.",
     "evidence": "https://yerelyonetimler.csb.gov.tr/afyonkarahisar-ili-emirdag-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani-duyuru-479801",
-    "checkedAt": "2026-12-17T15:09:25Z",
-    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Güncel alım şartları doğrulanamadı."
+    "checkedAt": "2026-12-17T19:09:02Z",
+    "lastAttempt": "15 Aralık Bakanlık ilanı açıldı. Sayfadaki ilan metni ekinden kadro ve öğrenim şartları doğrulanamadı."
   },
   "https://yerelyonetimler.csb.gov.tr/mersin-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alim-ilani-duyuru-479800": {
     "status": "ineligible",
@@ -23858,11 +23858,11 @@
     "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Güncel alım şartları doğrulanamadı."
   },
   "https://yerelyonetimler.csb.gov.tr/istanbul-ili-kadikoy-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani-duyuru-479840": {
-    "status": "pending",
-    "checkedAt": "2026-12-17T15:09:25Z",
-    "reason": "Bakanlığın 17 Aralık duyurusu zabıta memuru alımını doğruluyor. İlan metni ekindeki kadro tablosu henüz okunamadı.",
-    "evidence": "https://yerelyonetimler.csb.gov.tr/istanbul-ili-kadikoy-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani-duyuru-479840",
-    "lastAttempt": "Bakanlığın 17 Aralık duyurusu zabıta memuru alımını doğruluyor. İlan metni ekindeki kadro tablosu henüz okunamadı."
+    "status": "verified",
+    "checkedAt": "2026-12-17T19:09:02Z",
+    "reason": "Belediyenin 2027 ilanındaki 1 ve 2 numaralı satırlar 2026 P94 için en az 65 puan, 9 erkek ve 2 kadın kontenjanı gösteriyor. Şahsen başvuru 15–19 Mart 2027.",
+    "evidence": "https://kadikoyapi.kadikoy.bel.tr/ea02b30bc3ee4bdc87c02d0bfb7747fb.pdf",
+    "lastAttempt": "Belediyenin 2027 ilanındaki 1 ve 2 numaralı satırlar 2026 P94 için en az 65 puan, 9 erkek ve 2 kadın kontenjanı gösteriyor. Şahsen başvuru 15–19 Mart 2027."
   },
   "https://www.beu.edu.tr/idari/daire-baskanliklari/personel-daire-baskanligi/duyurular/bitlis-eren-universitesi-4-b-sozlesmeli-personel-alim-ilani-4213": {
     "status": "closed",
@@ -23870,5 +23870,19 @@
     "reason": "Bitlis Eren Üniversitesi başvuruları 6 Ekim 2026 saat 13.00’te kapandı.",
     "evidence": "https://www.beu.edu.tr/idari/daire-baskanliklari/personel-daire-baskanligi/duyurular/bitlis-eren-universitesi-4-b-sozlesmeli-personel-alim-ilani-4213",
     "lastAttempt": "Bitlis Eren Üniversitesi başvuruları 6 Ekim 2026 saat 13.00’te kapandı."
+  },
+  "https://kadikoyapi.kadikoy.bel.tr/ea02b30bc3ee4bdc87c02d0bfb7747fb.pdf": {
+    "status": "verified",
+    "reason": "Belediyenin 2027 ilanındaki 1 ve 2 numaralı satırlar 2026 P94 için en az 65 puan, 9 erkek ve 2 kadın kontenjanı gösteriyor. Şahsen başvuru 15–19 Mart 2027.",
+    "evidence": "https://kadikoyapi.kadikoy.bel.tr/ea02b30bc3ee4bdc87c02d0bfb7747fb.pdf",
+    "checkedAt": "2026-12-17T19:09:02Z",
+    "lastAttempt": "Belediyenin 2027 ilanındaki 1 ve 2 numaralı satırlar 2026 P94 için en az 65 puan, 9 erkek ve 2 kadın kontenjanı gösteriyor. Şahsen başvuru 15–19 Mart 2027."
+  },
+  "https://www.kadikoy.bel.tr/tr/duyuru-detay/2027-yili-zabita-memuru-alim-ilani-1506": {
+    "status": "verified",
+    "reason": "Belediyenin 2027 ilanındaki 1 ve 2 numaralı satırlar 2026 P94 için en az 65 puan, 9 erkek ve 2 kadın kontenjanı gösteriyor. Şahsen başvuru 15–19 Mart 2027.",
+    "evidence": "https://kadikoyapi.kadikoy.bel.tr/ea02b30bc3ee4bdc87c02d0bfb7747fb.pdf",
+    "checkedAt": "2026-12-17T19:09:02Z",
+    "lastAttempt": "Belediyenin 2027 ilanındaki 1 ve 2 numaralı satırlar 2026 P94 için en az 65 puan, 9 erkek ve 2 kadın kontenjanı gösteriyor. Şahsen başvuru 15–19 Mart 2027."
   }
 }
