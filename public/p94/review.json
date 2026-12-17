@@ -1041,52 +1041,52 @@
   },
   "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-sinav-sonucu": {
     "status": "pending",
-    "checkedAt": "2026-12-16T20:08:30Z",
+    "checkedAt": "2026-12-17T09:08:08Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-sinav-sonucu",
-    "lastAttempt": "Bu denemede ilan metnine erişilemedi."
+    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi."
   },
   "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-sozlu-sinavina-girmeye-hak-kazananlar": {
     "status": "pending",
-    "checkedAt": "2026-12-16T20:08:30Z",
+    "checkedAt": "2026-12-17T09:08:08Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-sozlu-sinavina-girmeye-hak-kazananlar",
-    "lastAttempt": "Bu denemede ilan metnine erişilemedi."
+    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi."
   },
   "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-yazili-sinavina-girmeye-hak-kazananlar": {
     "status": "pending",
-    "checkedAt": "2026-12-16T20:08:30Z",
+    "checkedAt": "2026-12-17T09:08:08Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-yazili-sinavina-girmeye-hak-kazananlar",
-    "lastAttempt": "Bu denemede ilan metnine erişilemedi."
+    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi."
   },
   "https://www.nvi.gov.tr/2024-yili-sozlesmeli-bilisim-personeli-sinav-duyurusu": {
     "status": "pending",
-    "checkedAt": "2026-12-16T20:08:30Z",
+    "checkedAt": "2026-12-17T09:08:08Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.nvi.gov.tr/2024-yili-sozlesmeli-bilisim-personeli-sinav-duyurusu",
-    "lastAttempt": "Bu denemede ilan metnine erişilemedi."
+    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi."
   },
   "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-sinav-sonuc-duyuru": {
     "status": "pending",
-    "checkedAt": "2026-12-16T20:08:30Z",
+    "checkedAt": "2026-12-17T09:08:08Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-sinav-sonuc-duyuru",
-    "lastAttempt": "Bu denemede ilan metnine erişilemedi."
+    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi."
   },
   "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-sozlu-sinavina-girmeye-hak-kazanan-aday-listesi": {
     "status": "pending",
-    "checkedAt": "2026-12-16T20:08:30Z",
+    "checkedAt": "2026-12-17T09:08:08Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-sozlu-sinavina-girmeye-hak-kazanan-aday-listesi",
-    "lastAttempt": "Bu denemede ilan metnine erişilemedi."
+    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi."
   },
   "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-yazili-sinavina-girmeye-hak-kazanan-adaylar": {
     "status": "pending",
-    "checkedAt": "2026-12-16T20:08:30Z",
+    "checkedAt": "2026-12-17T09:08:08Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.nvi.gov.tr/sozlesmeli-bilisim-personeli-yazili-sinavina-girmeye-hak-kazanan-adaylar",
-    "lastAttempt": "Bu denemede ilan metnine erişilemedi."
+    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi."
   },
   "https://www.adapazari.bel.tr/sayfa/zabita-hizmetleri": {
     "status": "ineligible",
@@ -5043,10 +5043,10 @@
   },
   "https://ula.bel.tr/media/docs/duyuru/zabita-memuru-alim-ilani-2026.pdf": {
     "status": "ineligible",
-    "reason": "Dört zabıta memuru kadrosunda ön lisans ve en az 70 KPSS P93 gerekiyor.",
-    "checkedAt": "2026-12-02T08:40:27Z",
+    "reason": "Zabıta kadro tablosu ön lisans P93 şartı içeriyor.",
+    "checkedAt": "2026-12-17T09:08:08Z",
     "evidence": "https://ula.bel.tr/media/docs/duyuru/zabita-memuru-alim-ilani-2026.pdf",
-    "lastAttempt": "Dört zabıta memuru kadrosunda ön lisans ve en az 70 KPSS P93 gerekiyor."
+    "lastAttempt": "Zabıta kadro tablosu ön lisans P93 şartı içeriyor."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261116-4-4.pdf": {
     "status": "ineligible",
@@ -5478,23 +5478,23 @@
   "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-38-surekli-isci-alimi-yedek-aday-sozluuygulamali-sinav-sonucu": {
     "status": "pending",
     "reason": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T10:07:13Z",
+    "checkedAt": "2026-12-17T09:08:08Z",
     "evidence": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-38-surekli-isci-alimi-yedek-aday-sozluuygulamali-sinav-sonucu",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi."
   },
   "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-38-surekli-isci-alimi-sozluuygulamali-sinav-sonucu": {
     "status": "pending",
     "reason": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T10:07:13Z",
+    "checkedAt": "2026-12-17T09:08:08Z",
     "evidence": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-38-surekli-isci-alimi-sozluuygulamali-sinav-sonucu",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi."
   },
   "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-38-surekli-isci-alimi-sozluuygulamali-mulakat-yeri-ve-tarihi-sonucu": {
     "status": "pending",
     "reason": "Resmî bağlantıdan metin alınamadı. Kadro şartları ve tarihler yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T10:07:13Z",
+    "checkedAt": "2026-12-17T09:08:08Z",
     "evidence": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-38-surekli-isci-alimi-sozluuygulamali-mulakat-yeri-ve-tarihi-sonucu",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi."
   },
   "https://enez.bel.tr/enez-belediyesi-personel-ltd-sti-isci-alimi-sozlu-sonucu-basari-listesi_19208.html": {
     "status": "ineligible",
@@ -5547,9 +5547,9 @@
   "https://www.erbaa.bel.tr/haberler/birim/zabita-mudurlugu": {
     "status": "pending",
     "reason": "Resmî ilan sayfası okunamadı. Tekrar kontrol edilecek.",
-    "checkedAt": "2026-12-13T10:07:13Z",
+    "checkedAt": "2026-12-17T09:08:08Z",
     "evidence": "https://www.erbaa.bel.tr/haberler/birim/zabita-mudurlugu",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi."
   },
   "https://erbaa.bel.tr/birim/zabita-mudurlugu": {
     "status": "ineligible",
@@ -5808,16 +5808,16 @@
   "https://gazipasa.bel.tr/zabita-mudurlugu-toner-alimi": {
     "status": "pending",
     "reason": "Resmî ilan sayfası okunamadı. Tekrar kontrol edilecek.",
-    "checkedAt": "2026-12-13T10:07:13Z",
+    "checkedAt": "2026-12-17T09:08:08Z",
     "evidence": "https://gazipasa.bel.tr/zabita-mudurlugu-toner-alimi",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi."
   },
   "https://gediz.bel.tr/zabita": {
     "status": "pending",
     "reason": "Resmî ilan sayfası okunamadı. Tekrar kontrol edilecek.",
-    "checkedAt": "2026-12-13T10:07:13Z",
+    "checkedAt": "2026-12-17T09:08:08Z",
     "evidence": "https://gediz.bel.tr/zabita",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi."
   },
   "https://www.gsb.gov.tr/tr/duyuru/305326-2026-yili-sozlesmeli-bilisim-personeli-alimi-sozluuygulamali-sinav-duyurusu": {
     "status": "closed",
@@ -5862,9 +5862,9 @@
   "https://www.canakkalegeyikli.bel.tr/ilanlar/detay/5078/29062026-1-adet-beden-iscisitemizlik-gecici-isci-alimi-nihai-basari-listesi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T10:07:13Z",
+    "checkedAt": "2026-12-17T09:08:08Z",
     "evidence": "https://www.canakkalegeyikli.bel.tr/ilanlar/detay/5078/29062026-1-adet-beden-iscisitemizlik-gecici-isci-alimi-nihai-basari-listesi",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi."
   },
   "https://www.canakkalegeyikli.bel.tr/ilanlar/detay/5075/20022026-1-adet-zeytin-agaci-budamacisi-gecici-isci-alimi-nihai-basari-listesi": {
     "status": "closed",
@@ -20263,10 +20263,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-3.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-17T07:08:13Z",
+    "checkedAt": "2026-12-17T09:08:08Z",
     "reason": "Bu kontrolde ekin tam metni doğrulanamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-3.pdf",
-    "lastAttempt": "Resmî dosyaya yeniden erişilemedi."
+    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-5.pdf": {
     "status": "ineligible",
@@ -22642,18 +22642,18 @@
     "lastAttempt": "33458 sayılı Resmî Gazete’deki 12957/1-1 sayılı Bakanlık ilanı 23 Kasım’da ilan edilen 4/B alımının başvurusunu 18 Aralık 2026 saat 16.00’ya uzattı. Resmî dizindeki ek ile metnin iki yayındaki kopyası karşılaştırıldı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-2.pdf": {
-    "status": "pending",
-    "reason": "33458 sayılı Resmî Gazete çeşitli ilanlar dizininde yer alıyor. PDF doğrudan okunamadı.",
+    "status": "reviewed",
+    "reason": "2019 tarihli araştırma görevlisi kadrosunun iptali.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-2.pdf",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "lastAttempt": "Kaynak yeniden sorgulandı. Önceki belirsizliği giderecek ilan ve ek doğrulaması tamamlanamadı."
+    "checkedAt": "2026-12-17T09:08:08Z",
+    "lastAttempt": "2019 tarihli araştırma görevlisi kadrosunun iptali."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-3.pdf": {
-    "status": "pending",
-    "reason": "33458 sayılı Resmî Gazete çeşitli ilanlar dizininde yer alıyor. PDF doğrudan okunamadı.",
+    "status": "reviewed",
+    "reason": "Bilgisayar mühendisliği doktor öğretim üyesi ilanının düzeltmesi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-3.pdf",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "lastAttempt": "Kaynak yeniden sorgulandı. Önceki belirsizliği giderecek ilan ve ek doğrulaması tamamlanamadı."
+    "checkedAt": "2026-12-17T09:08:08Z",
+    "lastAttempt": "Bilgisayar mühendisliği doktor öğretim üyesi ilanının düzeltmesi."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-4.pdf": {
     "status": "ineligible",
@@ -22663,36 +22663,36 @@
     "lastAttempt": "Ulaştırma ve Altyapı Bakanlığının ihale yasağı kararının iptaliyle ilgili."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-5.pdf": {
-    "status": "pending",
-    "reason": "33458 sayılı Resmî Gazete çeşitli ilanlar dizininde yer alıyor. PDF doğrudan okunamadı.",
+    "status": "reviewed",
+    "reason": "Millî Eğitim Bakanlığının ihalelere katılmaktan yasaklama kararları.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-5.pdf",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "lastAttempt": "Kaynak yeniden sorgulandı. Önceki belirsizliği giderecek ilan ve ek doğrulaması tamamlanamadı."
+    "checkedAt": "2026-12-17T09:08:08Z",
+    "lastAttempt": "Millî Eğitim Bakanlığının ihalelere katılmaktan yasaklama kararları."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-6.pdf": {
-    "status": "pending",
-    "reason": "33458 sayılı Resmî Gazete çeşitli ilanlar dizininde yer alıyor. PDF doğrudan okunamadı.",
+    "status": "reviewed",
+    "reason": "Yapı denetimiyle ilgili idari kararlar.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-6.pdf",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "lastAttempt": "Kaynak yeniden sorgulandı. Önceki belirsizliği giderecek ilan ve ek doğrulaması tamamlanamadı.",
+    "checkedAt": "2026-12-17T09:08:08Z",
+    "lastAttempt": "Yapı denetimiyle ilgili idari kararlar.",
     "copies": [
       "https://freshsignal.net/tr/haberler/rg-20261212-4-6",
       "https://www.resmigazeteoku.com/belge/doc-41073"
     ]
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-7.pdf": {
-    "status": "pending",
-    "reason": "33458 sayılı Resmî Gazete çeşitli ilanlar dizininde yer alıyor. PDF doğrudan okunamadı.",
+    "status": "reviewed",
+    "reason": "Ceyhan Enerji İhtisas Endüstri Bölgesine alan eklenmesi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-7.pdf",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "lastAttempt": "Kaynak yeniden sorgulandı. Önceki belirsizliği giderecek ilan ve ek doğrulaması tamamlanamadı."
+    "checkedAt": "2026-12-17T09:08:08Z",
+    "lastAttempt": "Ceyhan Enerji İhtisas Endüstri Bölgesine alan eklenmesi."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-8.pdf": {
-    "status": "pending",
-    "reason": "33458 sayılı Resmî Gazete çeşitli ilanlar dizininde yer alıyor. PDF doğrudan okunamadı.",
+    "status": "reviewed",
+    "reason": "Kırklareli Üniversitesi akademik personel alımı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-8.pdf",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "lastAttempt": "Kaynak yeniden sorgulandı. Önceki belirsizliği giderecek ilan ve ek doğrulaması tamamlanamadı."
+    "checkedAt": "2026-12-17T09:08:08Z",
+    "lastAttempt": "Kırklareli Üniversitesi akademik personel alımı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-9.pdf": {
     "status": "pending",
@@ -22745,9 +22745,9 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261213-4-4.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-16T19:10:04Z",
+    "checkedAt": "2026-12-17T09:08:08Z",
     "reason": "İkincil kopyada Çanakkale Kültür Varlıklarını Koruma Bölge Kurulunun Ajax Tümülüsü hakkında 12756 sayılı kararı okundu. Resmî PDF üzerinden ekin tamamı henüz doğrulanamadı.",
-    "lastAttempt": "Kaynak yeniden sorgulandı. Önceki belirsizliği giderecek ilan ve ek doğrulaması tamamlanamadı.",
+    "lastAttempt": "Resmî adresteki metne yeniden erişilemedi.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261213-4-4.pdf"
   },
   "https://www.hakkari.bel.tr/zabita-mudurlugu": {
@@ -23637,8 +23637,8 @@
     "status": "reviewed",
     "reason": "İhaleye katılma yasağı kararı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-8.pdf",
-    "checkedAt": "2026-12-17T01:08:08Z",
-    "lastAttempt": "İhaleye katılma yasağı kararı."
+    "checkedAt": "2026-12-17T09:08:08Z",
+    "lastAttempt": "Dizin bağlantısı yeniden denendi. Bu kontrolde ayrı ek PDF okunamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-9.pdf": {
     "status": "reviewed",
@@ -23665,8 +23665,8 @@
     "status": "pending",
     "reason": "17 Aralık çeşitli ilanlar dizininde Kültür ve Turizm Bakanlığına ait 12. ek listeleniyor. PDF bağlantısı açılamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-12.pdf",
-    "checkedAt": "2026-12-17T08:08:06Z",
-    "lastAttempt": "Dizindeki bağlantı ve günlük tam sayı PDF’si tekrar denendi. Ek okunamadı."
+    "checkedAt": "2026-12-17T09:08:08Z",
+    "lastAttempt": "Dizin bağlantısı yeniden denendi. Bu kontrolde ayrı ek PDF okunamadı."
   },
   "https://www.kocaeli.gov.tr/bakanlik-merkez-ve-tasra-teskilatinda-calistirilmak-uzere-4b-sozlesmeli-personel-alimina-iliskin-basvuru-suresinin-uzatilmasi-hakkinda-duyuru-merkezicerik": {
     "status": "reviewed",
