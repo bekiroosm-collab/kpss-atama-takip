@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-19T00:01:55+03:00",
-  "coverage": "17 Aralık 2026 saat 18.09 TSİ. ÖSYM KPSS-2026/2 ortaöğretim tablosu, Yerel Yönetimler duyuruları, Adalet Personel Genel Müdürlüğü ile Çankırı ve Samsun adliyelerinin arşivleri kontrol edildi. Samsun’daki 9 Aralık kâtiplik duyurusu nihai sonuç ilanıdır. Kadıköy’ün 17 Aralık tarihli güncel Bakanlık duyurusu bulundu. Kadıköy ve Emirdağ kadro tabloları bekliyor. İncelenen kaynaklarda yeni P94 ilanı, düzeltme veya iptal doğrulanamadı. 19 Kasım–17 Aralık döneminde Resmî Gazete’nin 17 Aralık tarihli 12. eki ve bazı eski belgeler eksik. Kariyer Kapısı, SBB, İŞKUR, ilan.gov.tr, OGM ve Nüfus/İçişleri ana listeleri tam doğrulanamadı. Diğer kurumların ve yerel idarelerin dönem taraması kısmi.",
+  "coverage": "17 Aralık 2026 saat 22:09 TSİ. Kadıköy Belediyesinin 2027 zabıta alımında P94 için 9 erkek ve 2 kadın kontenjanı belediyenin kadro tablosundan doğrulandı. ÖSYM’nin 17–24 Aralık tercih duyurusu, Adalet ve Çankırı adliyesi duyuruları, üniversite ve belediye ilanları ile önceki açık ilanların resmî bağlantıları kontrol edildi. Çankırı kâtiplik duyurusu sınav sonucudur. 19 Kasım–17 Aralık dönem taraması kısmi. ÖSYM’nin güncel kadro tablosunun yeniden kontrolü, Kariyer Kapısı, SBB, İŞKUR, ilan.gov.tr, OGM, Nüfus/İçişleri ve Yerel Yönetimler ana listelerinin tamamı, Emirdağ kadro eki, Resmî Gazete’nin 17 Aralık tarihli 12. eki ve bazı eski belgeler doğrulanamadı. Yerel idare, adliye, KİT ve üniversite arşivlerinde eksikler var.",
   "notices": [
     {
       "id": "osym-2026-2-102010290",
@@ -3927,6 +3927,32 @@
       "start": "2026-12-14",
       "end": "2026-12-18",
       "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261129-4-4.pdf"
+    },
+    {
+      "id": "kadikoy-2027-03-zabita-p94-erkek",
+      "title": "Zabıta memuru (Erkek)",
+      "institution": "Kadıköy Belediyesi",
+      "city": "İstanbul",
+      "quota": 9,
+      "year": 2026,
+      "min": 65,
+      "conditions": "Mesleki ve teknik Anadolu lisesi veya teknik ve endüstri meslek lisesinin herhangi bir alanından mezuniyet, en az B sınıfı sürücü belgesi ve 657 sayılı Kanun’un 48/A şartları aranır. Sınav tarihinde 30 yaşını doldurmamış olmak gerekir. Asgari boy 167 cm’dir. Kilo ile santimetre cinsinden boyun 100’ü aşan kısmı arasındaki fark en fazla 10 olmalıdır. Belgelerle şahsen başvuru ve boy-kilo ölçümü hafta içi 08.30–16.00 arasında Hasanpaşa Mahallesi, Fahrettin Kerim Gökay Caddesi No. 2’deki İnsan Kaynakları ve Eğitim Müdürlüğünde yapılır. Sözlü ve uygulamalı sınav vardır.",
+      "start": "2027-03-15",
+      "end": "2027-03-19",
+      "url": "https://kadikoyapi.kadikoy.bel.tr/ea02b30bc3ee4bdc87c02d0bfb7747fb.pdf"
+    },
+    {
+      "id": "kadikoy-2027-03-zabita-p94-kadin",
+      "title": "Zabıta memuru (Kadın)",
+      "institution": "Kadıköy Belediyesi",
+      "city": "İstanbul",
+      "quota": 2,
+      "year": 2026,
+      "min": 65,
+      "conditions": "Mesleki ve teknik Anadolu lisesi veya teknik ve endüstri meslek lisesinin herhangi bir alanından mezuniyet, en az B sınıfı sürücü belgesi ve 657 sayılı Kanun’un 48/A şartları aranır. Sınav tarihinde 30 yaşını doldurmamış olmak gerekir. Asgari boy 160 cm’dir. Kilo ile santimetre cinsinden boyun 100’ü aşan kısmı arasındaki fark en fazla 10 olmalıdır. Belgelerle şahsen başvuru ve boy-kilo ölçümü hafta içi 08.30–16.00 arasında Hasanpaşa Mahallesi, Fahrettin Kerim Gökay Caddesi No. 2’deki İnsan Kaynakları ve Eğitim Müdürlüğünde yapılır. Sözlü ve uygulamalı sınav vardır.",
+      "start": "2027-03-15",
+      "end": "2027-03-19",
+      "url": "https://kadikoyapi.kadikoy.bel.tr/ea02b30bc3ee4bdc87c02d0bfb7747fb.pdf"
     }
   ]
 }
