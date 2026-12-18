@@ -20588,10 +20588,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-17.pdf": {
     "status": "ineligible",
-    "checkedAt": "2026-12-04T08:54:20Z",
-    "reason": "Çankırı, Kastamonu ve Sinop için dört uzman personel kadrosunun tamamında dört yıllık lisans şartı var. Bu şart KPSS ve iş tecrübesiyle başvuru yollarının ikisinde de geçerli.",
+    "checkedAt": "2026-12-18T22:07:03Z",
+    "reason": "Dört uzman kadrosuna başvurmak için en az dört yıllık lisans mezuniyeti gerekiyor.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-17.pdf",
-    "lastAttempt": "Çankırı, Kastamonu ve Sinop için dört uzman personel kadrosunun tamamında dört yıllık lisans şartı var. Bu şart KPSS ve iş tecrübesiyle başvuru yollarının ikisinde de geçerli."
+    "lastAttempt": "Dört uzman kadrosuna başvurmak için en az dört yıllık lisans mezuniyeti gerekiyor."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-18.pdf": {
     "status": "ineligible",
@@ -24363,10 +24363,17 @@
     "evidence": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214.pdf#page=89"
   },
   "http://www.bilecik.edu.tr/main/Icerik/kuzey-anadolu-kalkinma-ajansi-personel-alim-duyurusu": {
-    "status": "pending",
-    "checkedAt": "2026-12-18T21:08:25Z",
-    "reason": "18 Aralık tarihli kurum duyurusu bulundu. 4 Aralık Resmî Gazete kadro ekinin metnine erişilemedi. Öğrenim şartı tekrar doğrulanacak.",
-    "lastAttempt": "18 Aralık tarihli kurum duyurusu bulundu. 4 Aralık Resmî Gazete kadro ekinin metnine erişilemedi. Öğrenim şartı tekrar doğrulanacak.",
+    "status": "ineligible",
+    "checkedAt": "2026-12-18T22:07:03Z",
+    "reason": "Çankırı, Kastamonu ve Sinop için dört uzman alınacak. 4 Aralık tarihli ilanın 2. sayfasında dört yıllık lisans şartı yer alıyor.",
+    "lastAttempt": "Çankırı, Kastamonu ve Sinop için dört uzman alınacak. 4 Aralık tarihli ilanın 2. sayfasında dört yıllık lisans şartı yer alıyor.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-17.pdf"
+  },
+  "https://www.aydindere.bel.tr/?pnum=5&pt=Zab%C4%B1ta+Memuru+Al%C4%B1m+%C4%B0lan%C4%B1": {
+    "checkedAt": "2026-12-18T22:07:03Z",
+    "status": "ineligible",
+    "reason": "Belediyenin zabıta memuru kadrosunda lisans mezuniyeti aranıyor.",
+    "lastAttempt": "Belediyenin zabıta memuru kadrosunda lisans mezuniyeti aranıyor.",
+    "evidence": "https://www.aydindere.bel.tr/?pnum=5&pt=Zab%C4%B1ta+Memuru+Al%C4%B1m+%C4%B0lan%C4%B1"
   }
 }
