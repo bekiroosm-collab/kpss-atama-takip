@@ -7816,11 +7816,11 @@
     "lastAttempt": "Üniversite, 7 Ağustos 2026 tarihli alımı 15 Ağustos’ta iptal etti. İptal edilen alım güncel akışta yer almıyor."
   },
   "https://kmu.edu.tr/personel/duyuru/48741/07082026-tarihli-sozlesmeli-personel-alim-ilani/tr": {
-    "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-18T02:08:09Z",
-    "evidence": "https://kmu.edu.tr/personel/duyuru/48741/07082026-tarihli-sozlesmeli-personel-alim-ilani/tr",
-    "lastAttempt": "Resmî duyuru bağlantısı yeniden kontrol edildi. Güncel P94 başvurusu teyit edilemedi."
+    "status": "cancelled",
+    "reason": "7 Ağustos 2026 tarihli alımı üniversite 15 Ağustos 2026’da iptal etti.",
+    "checkedAt": "2026-12-18T15:07:39Z",
+    "evidence": "https://www.kmu.edu.tr/personel/duyuru/48793/sozlesmeli-personel-ilani-iptali/tr",
+    "lastAttempt": "7 Ağustos 2026 tarihli alımı üniversite 15 Ağustos 2026’da iptal etti."
   },
   "https://kmu.edu.tr/personel/duyuru/45138/sozlesmeli-personel-yedek-aday-duyurusu/tr": {
     "status": "closed",
@@ -7882,25 +7882,25 @@
     "checkedAt": "2026-11-21T01:52:24Z"
   },
   "https://kmu.edu.tr/personel/duyuru/44325/18_10_2024-tarihli-sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
-    "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-18T02:08:09Z",
-    "evidence": "https://kmu.edu.tr/personel/duyuru/44325/18_10_2024-tarihli-sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr",
-    "lastAttempt": "Resmî duyuru bağlantısı yeniden kontrol edildi. Güncel P94 başvurusu teyit edilemedi."
+    "status": "closed",
+    "reason": "Üniversite arşivinde 2024 alımının değerlendirme sonucu veya yedek aday çağrısı olarak doğrulandı.",
+    "checkedAt": "2026-12-18T15:07:39Z",
+    "evidence": "https://www.kmu.edu.tr/tumduyurular/tr",
+    "lastAttempt": "Üniversite arşivinde 2024 alımının değerlendirme sonucu veya yedek aday çağrısı olarak doğrulandı."
   },
   "https://kmu.edu.tr/personel/duyuru/44283/01_12_2024-tarihli-4_b-sozlesmeli-personel-alim-ilani-degerlendirme-sonuclari/tr": {
-    "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-18T02:08:09Z",
-    "evidence": "https://kmu.edu.tr/personel/duyuru/44283/01_12_2024-tarihli-4_b-sozlesmeli-personel-alim-ilani-degerlendirme-sonuclari/tr",
-    "lastAttempt": "Resmî duyuru bağlantısı yeniden kontrol edildi. Güncel P94 başvurusu teyit edilemedi."
+    "status": "closed",
+    "reason": "Üniversite arşivinde 2024 alımının değerlendirme sonucu veya yedek aday çağrısı olarak doğrulandı.",
+    "checkedAt": "2026-12-18T15:07:39Z",
+    "evidence": "https://www.kmu.edu.tr/tumduyurular/tr",
+    "lastAttempt": "Üniversite arşivinde 2024 alımının değerlendirme sonucu veya yedek aday çağrısı olarak doğrulandı."
   },
   "https://kmu.edu.tr/personel/duyuru/44162/18_10_2024-tarihli-sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
-    "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-18T02:08:09Z",
-    "evidence": "https://kmu.edu.tr/personel/duyuru/44162/18_10_2024-tarihli-sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr",
-    "lastAttempt": "Resmî duyuru bağlantısı yeniden kontrol edildi. Güncel P94 başvurusu teyit edilemedi."
+    "status": "closed",
+    "reason": "Üniversite arşivinde 2024 alımının değerlendirme sonucu veya yedek aday çağrısı olarak doğrulandı.",
+    "checkedAt": "2026-12-18T15:07:39Z",
+    "evidence": "https://www.kmu.edu.tr/tumduyurular/tr",
+    "lastAttempt": "Üniversite arşivinde 2024 alımının değerlendirme sonucu veya yedek aday çağrısı olarak doğrulandı."
   },
   "https://kmu.edu.tr/personel/duyuru/44106/01122024-tarihli-sozlesmeli-personel-(4_b-)-alim-ilani/tr": {
     "status": "closed",
@@ -24102,10 +24102,10 @@
   },
   "https://turkeli.bel.tr/?p=4723": {
     "status": "pending",
-    "reason": "Aday kuyruğunda sözlü sınav sonucu olarak geçiyor. Asıl duyuru ve eki okunamadı.",
+    "reason": "Asıl sonuç duyurusuna erişilemedi. Belediyenin 10 Aralık işçi ilanı ayrı bir belgedir.",
     "evidence": "https://turkeli.bel.tr/?p=4723",
-    "checkedAt": "2026-12-18T14:08:02Z",
-    "lastAttempt": "Aday kuyruğunda sözlü sınav sonucu olarak geçiyor. Asıl duyuru ve eki okunamadı."
+    "checkedAt": "2026-12-18T15:07:39Z",
+    "lastAttempt": "Asıl sonuç duyurusuna erişilemedi. Belediyenin 10 Aralık işçi ilanı ayrı bir belgedir."
   },
   "https://www.yenisehir.bel.tr/uploads/ars_duy_002_kurum_ici_zabita_memuru_sinavina_katilacak_persone.pdf": {
     "status": "ineligible",
@@ -24197,5 +24197,19 @@
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/10/20261031-4-22.pdf",
     "checkedAt": "2026-12-18T14:08:02Z",
     "lastAttempt": "Dokuz zabıta memuru kadrosunun tamamında ön lisans mezuniyeti ve P93 en az 60 şartı aranıyor."
+  },
+  "https://samsun.adalet.gov.tr/amp/2026-yili-sozlesmeli-zabit-katibi-sozlesmeli-mubasir-ve-sozlesmeli-destek-personeli-hizmetli": {
+    "status": "closed",
+    "reason": "Nihai başarı duyurusu. 20 Aralık, önceden seçilen asıl adayların evrak teslim süresidir.",
+    "evidence": "https://samsun.adalet.gov.tr/amp/2026-yili-sozlesmeli-zabit-katibi-sozlesmeli-mubasir-ve-sozlesmeli-destek-personeli-hizmetli",
+    "checkedAt": "2026-12-18T15:07:39Z",
+    "lastAttempt": "Nihai başarı duyurusu. 20 Aralık, önceden seçilen asıl adayların evrak teslim süresidir."
+  },
+  "https://cankiri.adalet.gov.tr/amp/ilan-sozlesmeli-destek-personeli-hizmetli": {
+    "status": "closed",
+    "reason": "Başvuranlar arasından sözlü sınava çağrılan adayların puan sıralaması açıklanmış.",
+    "evidence": "https://cankiri.adalet.gov.tr/amp/ilan-sozlesmeli-destek-personeli-hizmetli",
+    "checkedAt": "2026-12-18T15:07:39Z",
+    "lastAttempt": "Başvuranlar arasından sözlü sınava çağrılan adayların puan sıralaması açıklanmış."
   }
 }
