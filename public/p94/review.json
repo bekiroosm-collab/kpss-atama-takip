@@ -23219,10 +23219,11 @@
     "lastAttempt": "Resmî duyurunun konusu: 12 ENGELLİ İŞÇİ PERSONEL ALIMI SÖZLÜ/MÜLAKAT SINAVI SONUÇLARI. Yeni P94 başvurusu içermiyor."
   },
   "https://www.tssf.gov.tr/buro-personeli-ise-alim-ilani-4/": {
-    "status": "pending",
-    "reason": "Resmî sayfanın içeriği alınamadı. Sonraki kontrolde kurumun ilanı ve ekleri yeniden aranacak.",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "lastAttempt": "Resmî sayfanın içeriği alınamadı. Sonraki kontrolde kurumun ilanı ve ekleri yeniden aranacak."
+    "status": "ineligible",
+    "reason": "1 Ocak 2027’ye kadar özgeçmişle başvuru ve mülakat öngörülüyor. Kurumun yayımladığı ilan P94 puanı istemiyor.",
+    "checkedAt": "2026-12-18T23:07:32Z",
+    "lastAttempt": "1 Ocak 2027’ye kadar özgeçmişle başvuru ve mülakat öngörülüyor. Kurumun yayımladığı ilan P94 puanı istemiyor.",
+    "evidence": "https://www.tssf.gov.tr/buro-personeli-ise-alim-ilani-4/"
   },
   "https://www.taskomuru.gov.tr/ttk/ttk/duyuru-detay/?ihale_id=146": {
     "status": "pending",
@@ -23231,10 +23232,11 @@
     "lastAttempt": "Resmî sayfanın içeriği alınamadı. Sonraki kontrolde kurumun ilanı ve ekleri yeniden aranacak."
   },
   "https://www.uab.gov.tr/duyurular/tcdd-isletmesi-genel-mudurlugu-engelli-eski-hukumlu-isci-alimi/": {
-    "status": "pending",
-    "reason": "Kaynak açıldı. Bu adreste P94 kontenjanı ve başvuru şartlarının birlikte doğrulanması bekleniyor.",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "lastAttempt": "Kaynak açıldı. Bu adreste P94 kontenjanı ve başvuru şartlarının birlikte doğrulanması bekleniyor."
+    "status": "closed",
+    "reason": "67 işçi noter kurasıyla alınacak. İŞKUR başvuru dönemi 14–18 Aralık 2026.",
+    "checkedAt": "2026-12-18T23:07:32Z",
+    "lastAttempt": "67 işçi noter kurasıyla alınacak. İŞKUR başvuru dönemi 14–18 Aralık 2026.",
+    "evidence": "https://www.uab.gov.tr/media/eq4bomga/tcdd-engelli-eski-hukumlu-alim-ilani.pdf"
   },
   "https://www.uab.gov.tr/duyurular/tcdd-isletmesi-genel-mudurlugu-mufettis-yardimciligi-giris-sinavi-ilani/": {
     "status": "pending",
@@ -23292,9 +23294,10 @@
   },
   "https://hakkari.bel.tr/personel-alimi": {
     "status": "pending",
-    "reason": "Resmî sayfanın içeriği alınamadı. Sonraki kontrolde kurumun ilanı ve ekleri yeniden aranacak.",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "lastAttempt": "Resmî sayfanın içeriği alınamadı. Sonraki kontrolde kurumun ilanı ve ekleri yeniden aranacak."
+    "reason": "İlanın aslına iki resmî adresten erişilemedi. Farklı tarihli sonuç listesiyle eşleştirilemedi.",
+    "checkedAt": "2026-12-18T23:07:32Z",
+    "lastAttempt": "İlanın aslına iki resmî adresten erişilemedi. Farklı tarihli sonuç listesiyle eşleştirilemedi.",
+    "evidence": "https://hakkari.bel.tr/personel-alimi"
   },
   "https://www.19mayis.bel.tr/duyuru/19-mayis-belediyesi-gecici-isci-alim-mulakat-ve-uygulamali-mulakat-sonuc-listesi": {
     "status": "reviewed",
@@ -23303,16 +23306,18 @@
     "lastAttempt": "Resmî duyurunun konusu: 19 mayis beledi̇yesi̇ geçi̇ci̇ i̇şçi̇ alim mülakat ve uygulamali mülakat sonuç li̇stesi̇. Yeni P94 başvurusu içermiyor."
   },
   "https://www.19mayis.bel.tr/duyuru/19-mayis-belediyesi-gecici-isci-alimi-yedek-liste-mulakat-duyurusu": {
-    "status": "pending",
-    "reason": "Resmî sayfanın içeriği alınamadı. Sonraki kontrolde kurumun ilanı ve ekleri yeniden aranacak.",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "lastAttempt": "Resmî sayfanın içeriği alınamadı. Sonraki kontrolde kurumun ilanı ve ekleri yeniden aranacak."
+    "status": "closed",
+    "reason": "11 Aralık duyurusu mevcut yedek adayların mülakatı hakkında.",
+    "checkedAt": "2026-12-18T23:07:32Z",
+    "lastAttempt": "11 Aralık duyurusu mevcut yedek adayların mülakatı hakkında.",
+    "evidence": "https://www.19mayis.bel.tr/duyuru/19-mayis-belediyesi-gecici-isci-alimi-yedek-liste-mulakat-duyurusu"
   },
   "https://www.19mayis.bel.tr/duyuru/19-mayis-belediyesi-gecici-isci-alimi-ile-ilgili-mulakat-ve-uygulama-mulakatina-katilacak-kisilerin-listesi": {
-    "status": "pending",
-    "reason": "Kaynak açıldı. Bu adreste P94 kontenjanı ve başvuru şartlarının birlikte doğrulanması bekleniyor.",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "lastAttempt": "Kaynak açıldı. Bu adreste P94 kontenjanı ve başvuru şartlarının birlikte doğrulanması bekleniyor."
+    "status": "closed",
+    "reason": "9 Aralık duyurusu, üç beden işçisi için yapılan kuradan sonra mülakata çağrılanların listesini içeriyor.",
+    "checkedAt": "2026-12-18T23:07:32Z",
+    "lastAttempt": "9 Aralık duyurusu, üç beden işçisi için yapılan kuradan sonra mülakata çağrılanların listesini içeriyor.",
+    "evidence": "https://www.19mayis.bel.tr/duyuru/19-mayis-belediyesi-gecici-isci-alimi-ile-ilgili-mulakat-ve-uygulama-mulakatina-katilacak-kisilerin-listesi"
   },
   "https://adiyaman.bel.tr/adiyaman-belediye-baskanligina": {
     "status": "pending",
@@ -23565,11 +23570,11 @@
     "lastAttempt": "Belediyenin uzatma duyurusuna göre işçi alımı başvuruları 15 Aralık’ta kapandı."
   },
   "https://www.bismil.bel.tr/duyuru/bismil-belediye-baskanligi-kurum-disi-isci-alimi-ilani": {
-    "status": "pending",
-    "reason": "İlan ve eklerinde güncel başvuru şartları ile P94 kapsamı birlikte doğrulanamadı.",
-    "evidence": "https://www.bismil.bel.tr/duyuru/bismil-belediye-baskanligi-kurum-disi-isci-alimi-ilani",
-    "checkedAt": "2026-12-17T01:08:08Z",
-    "lastAttempt": "İlan ve eklerinde güncel başvuru şartları ile P94 kapsamı birlikte doğrulanamadı."
+    "status": "closed",
+    "reason": "29 Eylül duyurusunun ekinde başvuru aralığı 30 Eylül–2 Ekim 2026 olarak belirtilmiş.",
+    "evidence": "https://www.bismil.bel.tr/uploads/files/B%C4%B0SM%C4%B0L%20BELED%C4%B0YE%20BA%C5%9EKANLI%C4%9EI%20KURUM%20DI%C5%9EI%20KAMU%20%C4%B0%C5%9E%C3%87%C4%B0%20ALIMI%20%281%29.pdf",
+    "checkedAt": "2026-12-18T23:07:32Z",
+    "lastAttempt": "29 Eylül duyurusunun ekinde başvuru aralığı 30 Eylül–2 Ekim 2026 olarak belirtilmiş."
   },
   "https://www.bismil.bel.tr/icerik/birim/zabita-amirligi": {
     "status": "pending",
