@@ -18258,11 +18258,11 @@
     "evidence": "https://tunceliovacik.bel.tr/personel-alim-duyurulari/"
   },
   "https://turkeli.bel.tr/?p=4705": {
-    "checkedAt": "2026-12-13T19:07:52Z",
-    "status": "closed",
-    "reason": "Belediye 475841 duyuru numaralı mühendis alımını 5 Ağustos 2026’da iptal etti.",
+    "checkedAt": "2026-12-18T18:08:03Z",
+    "status": "cancelled",
+    "reason": "Belediye, 475841 numaralı mühendis alımını 5 Ağustos tarihinde iptal ederek başvuruları geçersiz saydı.",
     "evidence": "https://turkeli.bel.tr/?p=4705",
-    "lastAttempt": "Belediyenin iptal kararı okundu."
+    "lastAttempt": "Belediye, 475841 numaralı mühendis alımını 5 Ağustos tarihinde iptal ederek başvuruları geçersiz saydı."
   },
   "https://turkeli.bel.tr/?p=4696": {
     "checkedAt": "2026-12-03T01:27:34Z",
@@ -18291,11 +18291,11 @@
     "evidence": "https://turkeli.bel.tr/?p=4705"
   },
   "http://turkeli.bel.tr/wp-content/uploads/2026/06/Sinop-İli-Türkeli-Belediye-Başkanlığına-İlk-Defa-Atanmak-Üzere-Memur-Alım-İlanı.docx": {
-    "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "evidence": "http://turkeli.bel.tr/wp-content/uploads/2026/06/Sinop-İli-Türkeli-Belediye-Başkanlığına-İlk-Defa-Atanmak-Üzere-Memur-Alım-İlanı.docx",
-    "checkedAt": "2026-12-13T15:07:20Z",
-    "lastAttempt": "Bu kontrolde resmî bağlantıya erişilemedi."
+    "status": "cancelled",
+    "reason": "Belediye, 475841 numaralı mühendis alımını 5 Ağustos tarihinde iptal ederek başvuruları geçersiz saydı.",
+    "evidence": "https://turkeli.bel.tr/?p=4705",
+    "checkedAt": "2026-12-18T18:08:03Z",
+    "lastAttempt": "Belediye, 475841 numaralı mühendis alımını 5 Ağustos tarihinde iptal ederek başvuruları geçersiz saydı."
   },
   "https://www.tuzluca.bel.tr/birim/zabita-amirligi": {
     "status": "ineligible",
@@ -23915,10 +23915,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-4.pdf": {
     "status": "ineligible",
-    "checkedAt": "2026-12-18T01:08:41Z",
-    "reason": "Mimar kadrosu için lisans ve P3 aranıyor.",
+    "checkedAt": "2026-12-18T18:08:03Z",
+    "reason": "Üç mimar için lisans ve P3 en az 65 şartı var.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-4.pdf",
-    "lastAttempt": "Mimar kadrosu için lisans ve P3 aranıyor."
+    "lastAttempt": "Üç mimar için lisans ve P3 en az 65 şartı var."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-5.pdf": {
     "status": "ineligible",
@@ -23943,10 +23943,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-8.pdf": {
     "status": "ineligible",
-    "checkedAt": "2026-12-18T01:08:41Z",
-    "reason": "40 itfaiye eri için ön lisans ve P93 şartı var.",
+    "checkedAt": "2026-12-18T18:08:03Z",
+    "reason": "Kırk itfaiye eri için ön lisans ve P93 en az 60 şartı var.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-8.pdf",
-    "lastAttempt": "40 itfaiye eri için ön lisans ve P93 şartı var."
+    "lastAttempt": "Kırk itfaiye eri için ön lisans ve P93 en az 60 şartı var."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-9.pdf": {
     "status": "ineligible",
@@ -24103,11 +24103,11 @@
     "lastAttempt": "Zabıtanın 2026 yılı saha ve araç denetimlerine ilişkin faaliyet haberi."
   },
   "https://turkeli.bel.tr/?p=4723": {
-    "status": "pending",
-    "reason": "Asıl sonuç duyurusuna erişilemedi. Belediyenin 10 Aralık işçi ilanı ayrı bir belgedir.",
+    "status": "closed",
+    "reason": "18 Aralık tarihli duyuru belediye şirketinin işçi alımı sözlü sınav sonuçlarını yayımlıyor.",
     "evidence": "https://turkeli.bel.tr/?p=4723",
-    "checkedAt": "2026-12-18T15:07:39Z",
-    "lastAttempt": "Asıl sonuç duyurusuna erişilemedi. Belediyenin 10 Aralık işçi ilanı ayrı bir belgedir."
+    "checkedAt": "2026-12-18T18:08:03Z",
+    "lastAttempt": "18 Aralık tarihli duyuru belediye şirketinin işçi alımı sözlü sınav sonuçlarını yayımlıyor."
   },
   "https://www.yenisehir.bel.tr/uploads/ars_duy_002_kurum_ici_zabita_memuru_sinavina_katilacak_persone.pdf": {
     "status": "ineligible",
@@ -24276,5 +24276,12 @@
     "checkedAt": "2026-12-18T17:08:05Z",
     "evidence": "https://rize.meb.gov.tr/www/2026-yili-aralik-ayi-sozlesmeli-personel-istihdami-duyurusu/icerik/6405/tr",
     "lastAttempt": "Ataması yapılan adayların evrak teslim duyurusu."
+  },
+  "https://yerelyonetimler.csb.gov.tr/sinop-ili-turkeli-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-475841": {
+    "status": "cancelled",
+    "reason": "Belediye, 475841 numaralı mühendis alımını 5 Ağustos tarihinde iptal ederek başvuruları geçersiz saydı.",
+    "checkedAt": "2026-12-18T18:08:03Z",
+    "evidence": "https://turkeli.bel.tr/?p=4705",
+    "lastAttempt": "Belediye, 475841 numaralı mühendis alımını 5 Ağustos tarihinde iptal ederek başvuruları geçersiz saydı."
   }
 }
