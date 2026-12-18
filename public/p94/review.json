@@ -8034,11 +8034,11 @@
     "lastAttempt": "Kaynak açılamadı."
   },
   "https://kmu.edu.tr/personel/duyuru/41332/28022023-tarihli-sozlesmeli-personel-alim-ilani-degerlendirme-sonuclari/tr": {
-    "status": "pending",
-    "reason": "Resmî metne bu kontrolde erişilemedi. Yeniden incelenecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
-    "evidence": "https://kmu.edu.tr/personel/duyuru/41332/28022023-tarihli-sozlesmeli-personel-alim-ilani-degerlendirme-sonuclari/tr",
-    "lastAttempt": "Kaynak açılamadı."
+    "status": "ineligible",
+    "reason": "Üniversitenin arşivinde bu başlık, geçmiş alımın sonuç veya yedek aday duyurusu olarak kayıtlı.",
+    "checkedAt": "2026-12-18T09:12:17Z",
+    "evidence": "https://www.kmu.edu.tr/tumduyurular/tr",
+    "lastAttempt": "Üniversitenin arşivinde bu başlık, geçmiş alımın sonuç veya yedek aday duyurusu olarak kayıtlı."
   },
   "https://kmu.edu.tr/personel/duyuru/41234/sozlesmeli-personel-(4/b)-alim-ilani/tr": {
     "status": "closed",
@@ -8066,16 +8066,18 @@
     "lastAttempt": "Kaynak açılamadı."
   },
   "https://kmu.edu.tr/personel/duyuru/40777/22072022-tarihli-sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
-    "status": "closed",
-    "reason": "Duyuru, daha önce başvurmuş adayların sınav, değerlendirme veya yerleştirme aşamasına ilişkin.",
-    "checkedAt": "2026-11-21T01:52:24Z"
+    "status": "ineligible",
+    "reason": "Üniversitenin arşivinde bu başlık, geçmiş alımın sonuç veya yedek aday duyurusu olarak kayıtlı.",
+    "checkedAt": "2026-12-18T09:12:17Z",
+    "evidence": "https://www.kmu.edu.tr/tumduyurular/tr",
+    "lastAttempt": "Üniversitenin arşivinde bu başlık, geçmiş alımın sonuç veya yedek aday duyurusu olarak kayıtlı."
   },
   "https://kmu.edu.tr/personel/duyuru/40730/22072022-tarihli-sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
-    "status": "pending",
-    "reason": "Resmî metne bu kontrolde erişilemedi. Yeniden incelenecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
-    "evidence": "https://kmu.edu.tr/personel/duyuru/40730/22072022-tarihli-sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr",
-    "lastAttempt": "Kaynak açılamadı."
+    "status": "ineligible",
+    "reason": "Üniversitenin arşivinde bu başlık, geçmiş alımın sonuç veya yedek aday duyurusu olarak kayıtlı.",
+    "checkedAt": "2026-12-18T09:12:17Z",
+    "evidence": "https://www.kmu.edu.tr/tumduyurular/tr",
+    "lastAttempt": "Üniversitenin arşivinde bu başlık, geçmiş alımın sonuç veya yedek aday duyurusu olarak kayıtlı."
   },
   "https://kmu.edu.tr/personel/duyuru/40661/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
     "status": "pending",
@@ -8085,11 +8087,11 @@
     "lastAttempt": "Kaynak açılamadı."
   },
   "https://kmu.edu.tr/personel/duyuru/40503/22072022-tarihli-sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
-    "status": "pending",
-    "reason": "Resmî metne bu kontrolde erişilemedi. Yeniden incelenecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
-    "evidence": "https://kmu.edu.tr/personel/duyuru/40503/22072022-tarihli-sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr",
-    "lastAttempt": "Kaynak açılamadı."
+    "status": "ineligible",
+    "reason": "Üniversitenin arşivinde bu başlık, geçmiş alımın sonuç veya yedek aday duyurusu olarak kayıtlı.",
+    "checkedAt": "2026-12-18T09:12:17Z",
+    "evidence": "https://www.kmu.edu.tr/tumduyurular/tr",
+    "lastAttempt": "Üniversitenin arşivinde bu başlık, geçmiş alımın sonuç veya yedek aday duyurusu olarak kayıtlı."
   },
   "https://kmu.edu.tr/personel/duyuru/40402/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
     "status": "pending",
@@ -8099,11 +8101,11 @@
     "lastAttempt": "Kaynak açılamadı."
   },
   "https://kmu.edu.tr/personel/duyuru/40304/22072022-tarihli-sozlesmeli-personel-alim-ilani-degerlendirme-sonuclari/tr": {
-    "status": "pending",
-    "reason": "Resmî metne bu kontrolde erişilemedi. Yeniden incelenecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
-    "evidence": "https://kmu.edu.tr/personel/duyuru/40304/22072022-tarihli-sozlesmeli-personel-alim-ilani-degerlendirme-sonuclari/tr",
-    "lastAttempt": "Kaynak açılamadı."
+    "status": "ineligible",
+    "reason": "Üniversitenin arşivinde bu başlık, geçmiş alımın sonuç veya yedek aday duyurusu olarak kayıtlı.",
+    "checkedAt": "2026-12-18T09:12:17Z",
+    "evidence": "https://www.kmu.edu.tr/tumduyurular/tr",
+    "lastAttempt": "Üniversitenin arşivinde bu başlık, geçmiş alımın sonuç veya yedek aday duyurusu olarak kayıtlı."
   },
   "https://www.kmu.edu.tr/duyuru/40238/05012022-tarihli-sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
     "status": "closed",
@@ -23665,11 +23667,11 @@
     "lastAttempt": "Samsun Üniversitesinde öğretim üyesi alımı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-12.pdf": {
-    "status": "pending",
-    "reason": "Çeşitli ilanlar dizinindeki Kültür ve Turizm Bakanlığı eki ve günlük tam sayı yeniden denendi. İlan metnine erişilemedi.",
-    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-12.pdf",
-    "checkedAt": "2026-12-18T09:08:07Z",
-    "lastAttempt": "Çeşitli ilanlar dizinindeki Kültür ve Turizm Bakanlığı eki ve günlük tam sayı yeniden denendi. İlan metnine erişilemedi."
+    "status": "ineligible",
+    "reason": "Ek, kültür varlıklarını koruma kurulu kararlarını içeriyor. Metinde KPSS geçmiyor.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-12.pdf#page=4",
+    "checkedAt": "2026-12-18T09:12:17Z",
+    "lastAttempt": "Ek, kültür varlıklarını koruma kurulu kararlarını içeriyor. Metinde KPSS geçmiyor."
   },
   "https://www.kocaeli.gov.tr/bakanlik-merkez-ve-tasra-teskilatinda-calistirilmak-uzere-4b-sozlesmeli-personel-alimina-iliskin-basvuru-suresinin-uzatilmasi-hakkinda-duyuru-merkezicerik": {
     "status": "reviewed",
@@ -23988,10 +23990,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-15.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-18T09:08:07Z",
-    "reason": "Çeşitli ilanlar dizinindeki Kültür ve Turizm Bakanlığı eki ve günlük tam sayı yeniden denendi. İlan metnine erişilemedi.",
-    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-15.pdf",
-    "lastAttempt": "Çeşitli ilanlar dizinindeki Kültür ve Turizm Bakanlığı eki ve günlük tam sayı yeniden denendi. İlan metnine erişilemedi."
+    "checkedAt": "2026-12-18T09:12:17Z",
+    "reason": "Tam sayıda 92, 115 ve 117. sayfalarda kültür varlıklarını koruma kararları okundu. Ayrı ekin tamamı yeniden kontrol edilecek.",
+    "evidence": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218.pdf#page=92",
+    "lastAttempt": "Tam sayıda 92, 115 ve 117. sayfalarda kültür varlıklarını koruma kararları okundu. Ayrı ekin tamamı yeniden kontrol edilecek."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-16.pdf": {
     "status": "ineligible",
