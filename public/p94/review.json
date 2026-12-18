@@ -2531,15 +2531,15 @@
     "status": "pending",
     "reason": "Bu kontrolde açık bir P94 kadrosu ile başvuru süresi birlikte doğrulanamadı.",
     "evidence": "https://pdb.amasya.edu.tr/4b-sozlesmeli-personel-alim-ilani-sonuclari.aspx",
-    "checkedAt": "2026-12-16T20:08:30Z",
-    "lastAttempt": "Bu denemede ilan metnine erişilemedi."
+    "checkedAt": "2026-12-18T16:07:40Z",
+    "lastAttempt": "Bağlantı Kariyer Kapısı ana sayfasına yönlendi; ilgili ilanın metni okunamadı."
   },
   "https://pdb.amasya.edu.tr/amasya-üniversitesi-4b-sozlesmeli-personel-alim-ilani.aspx": {
     "status": "pending",
     "reason": "Bu kontrolde açık bir P94 kadrosu ile başvuru süresi birlikte doğrulanamadı.",
     "evidence": "https://pdb.amasya.edu.tr/amasya-üniversitesi-4b-sozlesmeli-personel-alim-ilani.aspx",
-    "checkedAt": "2026-12-16T20:08:30Z",
-    "lastAttempt": "Bu denemede ilan metnine erişilemedi."
+    "checkedAt": "2026-12-18T16:07:40Z",
+    "lastAttempt": "Bağlantı Kariyer Kapısı ana sayfasına yönlendi; ilgili ilanın metni okunamadı."
   },
   "https://ankarabilim.edu.tr/duyuru/ankara-bilim-universitesi-akademik-personel-alim-ilani": {
     "status": "ineligible",
@@ -3089,11 +3089,11 @@
     "lastAttempt": "Belediyenin zabıta hizmet sayfası."
   },
   "https://bakka.gov.tr/duyuru/dogu-karadeniz-kalkinma-ajansi-personel-alim-ilani": {
-    "status": "pending",
-    "reason": "Bu kontrolde açık bir P94 kadrosu ile başvuru süresi birlikte doğrulanamadı.",
-    "evidence": "https://bakka.gov.tr/duyuru/dogu-karadeniz-kalkinma-ajansi-personel-alim-ilani",
-    "checkedAt": "2026-12-17T01:08:08Z",
-    "lastAttempt": "Kaynak yeniden sorgulandı. Önceki incelemede eksik kalan şartlar ve tarihler doğrulanamadı."
+    "status": "closed",
+    "reason": "Doğu Karadeniz Kalkınma Ajansı, bir uzman kadrosu için başvuruların 6 Aralık 2026 saat 23.59’da sona erdiğini duyurdu.",
+    "evidence": "https://doka.org.tr/announcement-detail.php?id=1229",
+    "checkedAt": "2026-12-18T16:07:40Z",
+    "lastAttempt": "Doğu Karadeniz Kalkınma Ajansı, bir uzman kadrosu için başvuruların 6 Aralık 2026 saat 23.59’da sona erdiğini duyurdu."
   },
   "https://bakka.gov.tr/duyuru/zafer-kalkinma-ajansi-personel-alim-ilani": {
     "status": "ineligible",
@@ -3103,11 +3103,11 @@
     "lastAttempt": "Zafer Kalkınma Ajansının iki uzman kadrosu için ilgili alanlarda lisans mezuniyeti gerekiyor."
   },
   "https://bakka.gov.tr/duyuru/orta-anadolu-kalkinma-ajansi-personel-alim-ilani-15246": {
-    "status": "pending",
-    "reason": "Bu kontrolde açık bir P94 kadrosu ile başvuru süresi birlikte doğrulanamadı.",
-    "evidence": "https://bakka.gov.tr/duyuru/orta-anadolu-kalkinma-ajansi-personel-alim-ilani-15246",
-    "checkedAt": "2026-12-17T01:08:08Z",
-    "lastAttempt": "Kaynak yeniden sorgulandı. Önceki incelemede eksik kalan şartlar ve tarihler doğrulanamadı."
+    "status": "closed",
+    "reason": "Orta Anadolu Kalkınma Ajansının yayımladığı son başvuru tarihi 3 Aralık 2026.",
+    "evidence": "https://oran.org.tr/haber/t-c--orta-anadolu-kalkinma-ajansi-oran-personel-alim-ilani",
+    "checkedAt": "2026-12-18T16:07:40Z",
+    "lastAttempt": "Orta Anadolu Kalkınma Ajansının yayımladığı son başvuru tarihi 3 Aralık 2026."
   },
   "https://bakka.gov.tr/duyuru/istanbul-kalkinma-ajansi-personel-alim-ilani-15245": {
     "status": "closed",
@@ -3525,11 +3525,11 @@
     "lastAttempt": "Kadro bilgileri ve uzatılmış son tarih ajansın duyurusuyla eşleştirildi."
   },
   "https://bakka.gov.tr/duyuru/karacag-kalkinma-ajansi-personel-alim-ilani": {
-    "status": "pending",
-    "reason": "Bu kontrolde açık bir P94 kadrosu ile başvuru süresi birlikte doğrulanamadı.",
-    "evidence": "https://bakka.gov.tr/duyuru/karacag-kalkinma-ajansi-personel-alim-ilani",
-    "checkedAt": "2026-12-17T01:08:08Z",
-    "lastAttempt": "Kaynak yeniden sorgulandı. Önceki incelemede eksik kalan şartlar ve tarihler doğrulanamadı."
+    "status": "closed",
+    "reason": "İki uzman kadrosu için başvurular 20 Mayıs 2026’da sona erdi.",
+    "evidence": "https://www.karacadag.gov.tr/duyuru/27473/karacadag-kalkinma-ajansi-personel-alimi-ilani/",
+    "checkedAt": "2026-12-18T16:07:40Z",
+    "lastAttempt": "İki uzman kadrosu için başvurular 20 Mayıs 2026’da sona erdi."
   },
   "https://batman.edu.tr/duyurular/sozlesmeli-personel-alim-ilani---on-degerlendirme-sonuclari-2026-1/19877": {
     "status": "closed",
@@ -5133,8 +5133,8 @@
     "status": "pending",
     "reason": "Bu adresteki resmî metin okunamadı. Bağlantı yeniden denenecek.",
     "evidence": "https://www.dap.gov.tr/duyuru/mevlana-kalkinma-ajansi-mevka-personel-alim-ilani-4025/",
-    "checkedAt": "2026-12-17T01:08:08Z",
-    "lastAttempt": "Kaynak yeniden sorgulandı. Önceki incelemede eksik kalan şartlar ve tarihler doğrulanamadı."
+    "checkedAt": "2026-12-18T16:07:40Z",
+    "lastAttempt": "Duyuru sayfasından başvuru takvimi ve kadro şartları teyit edilemedi."
   },
   "https://www.dap.gov.tr/duyuru/dogu-marmara-kalkinma-ajansi-marka-personel-alim-ilani-4024/": {
     "status": "closed",
@@ -5147,15 +5147,15 @@
     "status": "pending",
     "reason": "Bu adresteki resmî metin okunamadı. Bağlantı yeniden denenecek.",
     "evidence": "https://www.dap.gov.tr/duyuru/tc-bati-akdeniz-kalkinma-ajansi-baka-personel-alim-ilani-4023/",
-    "checkedAt": "2026-12-17T01:08:08Z",
-    "lastAttempt": "Asıl adres bu kontrolde açılamadı."
+    "checkedAt": "2026-12-18T16:07:40Z",
+    "lastAttempt": "Duyuru adresi yeniden denendi, asıl metin okunamadı."
   },
   "https://www.dap.gov.tr/duyuru/bursa-eskisehir-bilecik-kalkinma-ajansi-bebka-personel-alim-ilani-3021/": {
     "status": "pending",
     "reason": "Bu adresteki resmî metin okunamadı. Bağlantı yeniden denenecek.",
-    "checkedAt": "2026-12-17T01:08:08Z",
+    "checkedAt": "2026-12-18T16:07:40Z",
     "evidence": "https://www.dap.gov.tr/duyuru/bursa-eskisehir-bilecik-kalkinma-ajansi-bebka-personel-alim-ilani-3021/",
-    "lastAttempt": "Asıl adres bu kontrolde açılamadı."
+    "lastAttempt": "Duyuru adresi yeniden denendi, asıl metin okunamadı."
   },
   "https://www.dap.gov.tr/duyuru/ahiler-kalkinma-ajansi-ahika-personel-alim-ilani-basvuru-suresi-uzatildi-2019/": {
     "status": "closed",
@@ -24211,5 +24211,12 @@
     "evidence": "https://cankiri.adalet.gov.tr/amp/ilan-sozlesmeli-destek-personeli-hizmetli",
     "checkedAt": "2026-12-18T15:07:39Z",
     "lastAttempt": "Başvuranlar arasından sözlü sınava çağrılan adayların puan sıralaması açıklanmış."
+  },
+  "https://omerhalisdemir.edu.tr/personel/duyuru/97590": {
+    "status": "ineligible",
+    "reason": "16 Aralık 2026 tarihli iptal Ebelik Anabilim Dalı doçent kadrosuna ait.",
+    "evidence": "https://omerhalisdemir.edu.tr/personel/duyuru/97590",
+    "checkedAt": "2026-12-18T16:07:40Z",
+    "lastAttempt": "16 Aralık 2026 tarihli iptal Ebelik Anabilim Dalı doçent kadrosuna ait."
   }
 }
