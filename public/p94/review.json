@@ -6415,16 +6415,16 @@
   "https://www.esenyurt.edu.tr/icerik/1295-personel-daire-baskanligi-akademik-personel-ise-alim-ilanlari": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-18T01:08:41Z",
     "evidence": "https://www.esenyurt.edu.tr/icerik/1295-personel-daire-baskanligi-akademik-personel-ise-alim-ilanlari",
-    "lastAttempt": "Kaynak sorgulandı. Güncel P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.esenyurt.edu.tr/icerik/1297-personel-daire-baskanligi-idari-personel-ise-alim-ilanlari": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-18T01:08:41Z",
     "evidence": "https://www.esenyurt.edu.tr/icerik/1297-personel-daire-baskanligi-idari-personel-ise-alim-ilanlari",
-    "lastAttempt": "Kaynak sorgulandı. Güncel P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.esenyurt.edu.tr/duyuru/1107-ogretim-uyesi-disindaki-ogretim-elemani-kadrolarina-personel-alim-ilaninin-on-degerlendirme-sonuclari-aciklanmistir-5": {
     "status": "closed",
@@ -6689,10 +6689,10 @@
   },
   "https://www.ilan.gov.tr/ilan/2290254/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-personel-alimi-yapilacaktir": {
     "status": "pending",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-18T01:08:41Z",
     "reason": "Güncel ilanın P94 kadro şartı ve başvuru dönemi birlikte doğrulanamadı.",
     "evidence": "https://www.ilan.gov.tr/ilan/2290254/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-personel-alimi-yapilacaktir",
-    "lastAttempt": "Kaynak sorgulandı. Güncel P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://batman.bel.tr/duyuru/batman-belediyesi-personel-a-s-kapsaminda-personel-alimi": {
     "status": "ineligible",
@@ -6975,9 +6975,9 @@
   "https://personel.ikcu.edu.tr/Duyuru/40650/izmir-katip-celebi-universitesi-rektorlugu-ogretim-uyesi-duzeltme-ve-iptal-ilani": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-18T01:08:41Z",
     "evidence": "https://personel.ikcu.edu.tr/Duyuru/40650/izmir-katip-celebi-universitesi-rektorlugu-ogretim-uyesi-duzeltme-ve-iptal-ilani",
-    "lastAttempt": "Kaynak sorgulandı. Güncel P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://ikcu.edu.tr/": {
     "status": "ineligible",
@@ -7054,9 +7054,9 @@
   "https://personeltemin.jandarma.gov.tr/": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-18T01:08:41Z",
     "evidence": "https://personeltemin.jandarma.gov.tr/",
-    "lastAttempt": "Kaynak sorgulandı. Güncel P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.jandarma.gov.tr/2026-yili-sozlesmeli-pilot-ucak-temini": {
     "status": "closed",
@@ -7186,9 +7186,9 @@
   "https://www.kangal.bel.tr/duyuru/birim/zabita-amirligi": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "checkedAt": "2026-12-18T01:08:41Z",
     "evidence": "https://www.kangal.bel.tr/duyuru/birim/zabita-amirligi",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "Bağlantı yeniden kontrol edildi. Açık P94 başvurusu doğrulanamadı."
   },
   "https://www.karabiga.bel.tr/guncel-ilan-karabiga-belediyesi-personel-ltd.-sti.-isci-alim-ilani": {
     "status": "closed",
@@ -7232,11 +7232,11 @@
     "checkedAt": "2026-11-20T11:19:41Z"
   },
   "https://www.karacadag.gov.tr/duyuru/27503/zafer-kalkinma-ajansi-personel-alim-ilani/": {
-    "status": "pending",
-    "reason": "Güncel ilanın P94 kadro şartı ve başvuru dönemi birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T11:07:27Z",
-    "evidence": "https://www.karacadag.gov.tr/duyuru/27503/zafer-kalkinma-ajansi-personel-alim-ilani/",
-    "lastAttempt": "Kaynak sorgulandı. Güncel P94 başvurusu doğrulanamadı."
+    "status": "closed",
+    "reason": "Karacadağ duyurusu Zafer Kalkınma Ajansı ilanını aktarıyor. Asıl ilanın son başvuru tarihi 14 Aralık 2026.",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "evidence": "https://zafer.gov.tr/duyurular/227",
+    "lastAttempt": "Karacadağ duyurusu Zafer Kalkınma Ajansı ilanını aktarıyor. Asıl ilanın son başvuru tarihi 14 Aralık 2026."
   },
   "https://www.karacadag.gov.tr/duyuru/27502/tc-dogu-karadeniz-kalkinma-ajansi-doka-personel-alim-ilani/": {
     "status": "pending",
@@ -23665,8 +23665,8 @@
     "status": "pending",
     "reason": "17 Aralık çeşitli ilanlar dizini açıldı ancak 12. ek yeniden okunamadı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-12.pdf",
-    "checkedAt": "2026-12-17T19:09:02Z",
-    "lastAttempt": "17 Aralık çeşitli ilanlar dizini açıldı ancak 12. ek yeniden okunamadı."
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "lastAttempt": "17 Aralık dizininden ek bağlantısı yeniden açıldı ancak belgeye erişilemedi."
   },
   "https://www.kocaeli.gov.tr/bakanlik-merkez-ve-tasra-teskilatinda-calistirilmak-uzere-4b-sozlesmeli-personel-alimina-iliskin-basvuru-suresinin-uzatilmasi-hakkinda-duyuru-merkezicerik": {
     "status": "reviewed",
@@ -23798,8 +23798,8 @@
     "status": "pending",
     "reason": "15 Aralık Bakanlık ilanı açıldı. Sayfadaki ilan metni ekinden kadro ve öğrenim şartları doğrulanamadı.",
     "evidence": "https://yerelyonetimler.csb.gov.tr/afyonkarahisar-ili-emirdag-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani-duyuru-479801",
-    "checkedAt": "2026-12-17T19:09:02Z",
-    "lastAttempt": "15 Aralık Bakanlık ilanı açıldı. Sayfadaki ilan metni ekinden kadro ve öğrenim şartları doğrulanamadı."
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "lastAttempt": "Belediyenin ilan dizininde Aralık 2026 kadro tablosu bulunamadı. İki mühendis pozisyonuna dair bilgiler resmî ekten teyit bekliyor."
   },
   "https://yerelyonetimler.csb.gov.tr/mersin-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alim-ilani-duyuru-479800": {
     "status": "ineligible",
@@ -23884,5 +23884,173 @@
     "evidence": "https://kadikoyapi.kadikoy.bel.tr/ea02b30bc3ee4bdc87c02d0bfb7747fb.pdf",
     "checkedAt": "2026-12-17T19:09:02Z",
     "lastAttempt": "Belediyenin 2027 ilanındaki 1 ve 2 numaralı satırlar 2026 P94 için en az 65 puan, 9 erkek ve 2 kadın kontenjanı gösteriyor. Şahsen başvuru 15–19 Mart 2027."
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-1.pdf": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "Müfettiş yardımcılığı giriş sınavı.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-1.pdf",
+    "lastAttempt": "Müfettiş yardımcılığı giriş sınavı."
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-2.pdf": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "Öğretim üyesi alımı.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-2.pdf",
+    "lastAttempt": "Öğretim üyesi alımı."
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-3.pdf": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "İmha edilmiş icra dosyası hakkında adli duyuru.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-3.pdf",
+    "lastAttempt": "İmha edilmiş icra dosyası hakkında adli duyuru."
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-4.pdf": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "Mimar kadrosu için lisans ve P3 aranıyor.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-4.pdf",
+    "lastAttempt": "Mimar kadrosu için lisans ve P3 aranıyor."
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-5.pdf": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "Öğretim üyesi, öğretim görevlisi ve araştırma görevlisi alımı.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-5.pdf",
+    "lastAttempt": "Öğretim üyesi, öğretim görevlisi ve araştırma görevlisi alımı."
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-6.pdf": {
+    "status": "pending",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "PDF metninde yalnız kurum başlığı okunabildi. Kadro tablosu teyit bekliyor.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-6.pdf",
+    "lastAttempt": "PDF metninde yalnız kurum başlığı okunabildi. Kadro tablosu teyit bekliyor."
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-7.pdf": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "Öğretim üyesi alımı.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-7.pdf",
+    "lastAttempt": "Öğretim üyesi alımı."
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-8.pdf": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "40 itfaiye eri için ön lisans ve P93 şartı var.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-8.pdf",
+    "lastAttempt": "40 itfaiye eri için ön lisans ve P93 şartı var."
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-9.pdf": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "OGM ihale yasaklama kararı.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-9.pdf",
+    "lastAttempt": "OGM ihale yasaklama kararı."
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-10.pdf": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "İmar planı değişikliği.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-10.pdf",
+    "lastAttempt": "İmar planı değişikliği."
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-11.pdf": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "Öğretim üyesi alımı.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-11.pdf",
+    "lastAttempt": "Öğretim üyesi alımı."
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-12.pdf": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "Petrol hakkına ilişkin karar.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-12.pdf",
+    "lastAttempt": "Petrol hakkına ilişkin karar."
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-13.pdf": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "Vakıf tescili.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-13.pdf",
+    "lastAttempt": "Vakıf tescili."
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-14.pdf": {
+    "status": "pending",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "PDF’nin kadro tablosu metin olarak okunamadı.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-14.pdf",
+    "lastAttempt": "PDF’nin kadro tablosu metin olarak okunamadı."
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-15.pdf": {
+    "status": "pending",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "Kültür ve Turizm Bakanlığı eki açılamadı.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-15.pdf",
+    "lastAttempt": "Kültür ve Turizm Bakanlığı eki açılamadı."
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-16.pdf": {
+    "status": "pending",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "Merkez Bankası ekinde yalnız kurum adı ve ilan numarası okunabildi.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-16.pdf",
+    "lastAttempt": "Merkez Bankası ekinde yalnız kurum adı ve ilan numarası okunabildi."
+  },
+  "https://www.inegol.bel.tr/haber/genel/inegol-belediyesi-zabita-ekiplerinden-market-ve-bakkallara-denetim": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "İnegöl Belediyesi 15 Aralık tarihli market ve bakkal denetimi haberini yayımlamış.",
+    "evidence": "https://www.inegol.bel.tr/haber/genel/inegol-belediyesi-zabita-ekiplerinden-market-ve-bakkallara-denetim",
+    "lastAttempt": "İnegöl Belediyesi 15 Aralık tarihli market ve bakkal denetimi haberini yayımlamış."
+  },
+  "https://www.kadikoy.bel.tr/duyuru-detay/2027-yili-zabita-memuru-alim-ilani-1506": {
+    "status": "verified",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "Aynı 1506 numaralı Kadıköy duyurusunun alternatif bağlantısı. İki P94 satırı akışta mevcut. Bu bağlantı bu kontrolde açılamadı.",
+    "evidence": "https://kadikoyapi.kadikoy.bel.tr/ea02b30bc3ee4bdc87c02d0bfb7747fb.pdf",
+    "lastAttempt": "Aynı 1506 numaralı Kadıköy duyurusunun alternatif bağlantısı. İki P94 satırı akışta mevcut. Bu bağlantı bu kontrolde açılamadı."
+  },
+  "https://www.kilimli.bel.tr/duyuru/birim/zabita-mudurlugu": {
+    "status": "pending",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "Zabıta müdürlüğü bağlantısından okunabilir metin alınamadı.",
+    "evidence": "https://www.kilimli.bel.tr/duyuru/birim/zabita-mudurlugu",
+    "lastAttempt": "Zabıta müdürlüğü bağlantısından okunabilir metin alınamadı."
+  },
+  "https://www.konya.bel.tr/duyuru/konya-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alim-ilani": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "100 itfaiye eri için üç satırın tamamında ön lisans P93 ve en az 65 puan gerekiyor.",
+    "evidence": "https://files.konya.bel.tr/kbb/kbb/dosya/duyuru/76/DE09YHK3Y9a76rFX9xp1MxeEzYXiMYypUQFBiI6b.pdf",
+    "lastAttempt": "100 itfaiye eri için üç satırın tamamında ön lisans P93 ve en az 65 puan gerekiyor."
+  },
+  "https://www.konya.bel.tr/duyuru/konya-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-2": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "Konya memur alımı tablosunda lisans P3 ve ön lisans P93 kadroları bulunuyor.",
+    "evidence": "https://files.konya.bel.tr/kbb/kbb/dosya/duyuru/77/to44hPRc58zKI7g0MdTM0d4PJiRCm9jitoM8bYK0.pdf",
+    "lastAttempt": "Konya memur alımı tablosunda lisans P3 ve ön lisans P93 kadroları bulunuyor."
+  },
+  "https://www.mersin.bel.tr/duyuru/mersin-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alim-ilani-1797342020": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "40 itfaiye eri için ön lisans P93 en az 60 ve C sınıfı sürücü belgesi gerekiyor.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-8.pdf",
+    "lastAttempt": "40 itfaiye eri için ön lisans P93 en az 60 ve C sınıfı sürücü belgesi gerekiyor."
+  },
+  "https://www.mersin.bel.tr/ilan/mersin-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-40-adet-itfaiye-eri-alim-ilani": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "40 itfaiye eri için ön lisans P93 en az 60 ve C sınıfı sürücü belgesi gerekiyor.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-8.pdf",
+    "lastAttempt": "40 itfaiye eri için ön lisans P93 en az 60 ve C sınıfı sürücü belgesi gerekiyor."
+  },
+  "https://oltu.bel.tr/duyuru/personel-alimi-sonuc-ilani": {
+    "status": "pending",
+    "checkedAt": "2026-12-18T01:08:41Z",
+    "reason": "Kuyrukta sonuç ilanı olarak geçiyor. Belediyenin ilan metni açılamadı.",
+    "evidence": "https://oltu.bel.tr/duyuru/personel-alimi-sonuc-ilani",
+    "lastAttempt": "Kuyrukta sonuç ilanı olarak geçiyor. Belediyenin ilan metni açılamadı."
   }
 }
