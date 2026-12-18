@@ -22637,11 +22637,11 @@
     "lastAttempt": "Kadrolar iki resmî PDF ile doğrulandı. Ana sayfa ilan alanlarını boş döndürdü. 14–20 Aralık tarihleri yayımlanan başvuru metninin kopyalarından okundu. Sonraki kontrolde asıl sayfada takvimi ve düzeltmeleri yeniden denetle."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-1.pdf": {
-    "status": "verified",
-    "reason": "33458 sayılı Resmî Gazete’deki 12957/1-1 sayılı Bakanlık ilanı 23 Kasım’da ilan edilen 4/B alımının başvurusunu 18 Aralık 2026 saat 16.00’ya uzattı. Resmî dizindeki ek ile metnin iki yayındaki kopyası karşılaştırıldı.",
+    "status": "closed",
+    "reason": "İçişleri 4/B başvuruları, uzatma ilanında belirtilen 18 Aralık 2026 saat 16.00 itibarıyla kapandı.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-1.pdf",
-    "checkedAt": "2026-12-12T14:08:36Z",
-    "lastAttempt": "33458 sayılı Resmî Gazete’deki 12957/1-1 sayılı Bakanlık ilanı 23 Kasım’da ilan edilen 4/B alımının başvurusunu 18 Aralık 2026 saat 16.00’ya uzattı. Resmî dizindeki ek ile metnin iki yayındaki kopyası karşılaştırıldı."
+    "checkedAt": "2026-12-18T14:08:02Z",
+    "lastAttempt": "İçişleri 4/B başvuruları, uzatma ilanında belirtilen 18 Aralık 2026 saat 16.00 itibarıyla kapandı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-2.pdf": {
     "status": "reviewed",
@@ -24092,5 +24092,110 @@
     "reason": "17–18 Aralık başvuruları yalnız belediyenin mevcut memurlarına açık.",
     "evidence": "https://bursa-yenisehir.bel.tr/duyurular/guncel/kurum-ici-zabita-memurluguna-gecis-sinavi-duyurusu",
     "lastAttempt": "17–18 Aralık başvuruları yalnız belediyenin mevcut memurlarına açık."
+  },
+  "https://www.tekirdag.bel.tr/haber/51580": {
+    "status": "ineligible",
+    "reason": "Zabıtanın 2026 yılı saha ve araç denetimlerine ilişkin faaliyet haberi.",
+    "evidence": "https://www.tekirdag.bel.tr/haber/51580",
+    "checkedAt": "2026-12-18T14:08:02Z",
+    "lastAttempt": "Zabıtanın 2026 yılı saha ve araç denetimlerine ilişkin faaliyet haberi."
+  },
+  "https://turkeli.bel.tr/?p=4723": {
+    "status": "pending",
+    "reason": "Aday kuyruğunda sözlü sınav sonucu olarak geçiyor. Asıl duyuru ve eki okunamadı.",
+    "evidence": "https://turkeli.bel.tr/?p=4723",
+    "checkedAt": "2026-12-18T14:08:02Z",
+    "lastAttempt": "Aday kuyruğunda sözlü sınav sonucu olarak geçiyor. Asıl duyuru ve eki okunamadı."
+  },
+  "https://www.yenisehir.bel.tr/uploads/ars_duy_002_kurum_ici_zabita_memuru_sinavina_katilacak_persone.pdf": {
+    "status": "ineligible",
+    "reason": "Kurum içi zabıta sınavına katılacak personel listesi.",
+    "evidence": "https://www.yenisehir.bel.tr/dokumanlar?slug=duyurular",
+    "checkedAt": "2026-12-18T14:08:02Z",
+    "lastAttempt": "Kurum içi zabıta sınavına katılacak personel listesi."
+  },
+  "https://www.yenisehir.bel.tr/uploads/ars_duy_007_gecici_isci_alim_mulakat_duyurusu.pdf": {
+    "status": "ineligible",
+    "reason": "Temmuz 2026 tarihli geçici işçi mülakat duyurusu.",
+    "evidence": "https://www.yenisehir.bel.tr/dokumanlar?slug=duyurular",
+    "checkedAt": "2026-12-18T14:08:02Z",
+    "lastAttempt": "Temmuz 2026 tarihli geçici işçi mülakat duyurusu."
+  },
+  "https://www.yenisehir.bel.tr/uploads/ars_duy_008_2026_yili_kurum_ici_zabita_memuru_sinavina_katilac.pdf": {
+    "status": "ineligible",
+    "reason": "Belediye arşivindeki kurum içi zabıta sınavı katılımcı listesi.",
+    "evidence": "https://www.yenisehir.bel.tr/dokumanlar?slug=duyurular",
+    "checkedAt": "2026-12-18T14:08:02Z",
+    "lastAttempt": "Belediye arşivindeki kurum içi zabıta sınavı katılımcı listesi."
+  },
+  "https://www.yenisehir.bel.tr/uploads/ars_duy_013_adsiz.pdf": {
+    "status": "ineligible",
+    "reason": "Belediye arşivindeki kurum içi zabıta sınavı katılımcı listesi.",
+    "evidence": "https://www.yenisehir.bel.tr/dokumanlar?slug=duyurular",
+    "checkedAt": "2026-12-18T14:08:02Z",
+    "lastAttempt": "Belediye arşivindeki kurum içi zabıta sınavı katılımcı listesi."
+  },
+  "https://www.yenisehir.bel.tr/uploads/ars_duy_014_kurum_ici_zabita_memuru_sinavina_katilacak_persone.pdf": {
+    "status": "ineligible",
+    "reason": "Belediye arşivindeki kurum içi zabıta sınavı katılımcı listesi.",
+    "evidence": "https://www.yenisehir.bel.tr/dokumanlar?slug=duyurular",
+    "checkedAt": "2026-12-18T14:08:02Z",
+    "lastAttempt": "Belediye arşivindeki kurum içi zabıta sınavı katılımcı listesi."
+  },
+  "https://www.yenisehir.bel.tr/uploads/ars_duy_016_kurum_ici_zabita_memuru_sinavina_katilacak_persone.pdf": {
+    "status": "ineligible",
+    "reason": "Belediye arşivindeki kurum içi zabıta sınavı katılımcı listesi.",
+    "evidence": "https://www.yenisehir.bel.tr/dokumanlar?slug=duyurular",
+    "checkedAt": "2026-12-18T14:08:02Z",
+    "lastAttempt": "Belediye arşivindeki kurum içi zabıta sınavı katılımcı listesi."
+  },
+  "https://www.yenisehir.bel.tr/uploads/ars_duy_018_sozlesmeli_personel_ilan_iptali.pdf": {
+    "status": "ineligible",
+    "reason": "Belediye arşivinde iptal duyurusunun tarihi 10 Kasım 2023.",
+    "evidence": "https://www.yenisehir.bel.tr/dokumanlar?slug=duyurular",
+    "checkedAt": "2026-12-18T14:08:02Z",
+    "lastAttempt": "Belediye arşivinde iptal duyurusunun tarihi 10 Kasım 2023."
+  },
+  "https://www.yenisehir.bel.tr/uploads/ars_duy_020_2023_yili_kurum_ici_zabita_memuru_sinavina_katilac.pdf": {
+    "status": "ineligible",
+    "reason": "Belediye arşivindeki kurum içi zabıta sınavı katılımcı listesi.",
+    "evidence": "https://www.yenisehir.bel.tr/dokumanlar?slug=duyurular",
+    "checkedAt": "2026-12-18T14:08:02Z",
+    "lastAttempt": "Belediye arşivindeki kurum içi zabıta sınavı katılımcı listesi."
+  },
+  "https://pgm.adalet.gov.tr/Home/SayfaDetay/sozlesmeli-bilisim-personeli-alimi-ilani14122026022516": {
+    "status": "ineligible",
+    "reason": "Dört yıllık fakülte mezuniyeti aranıyor.",
+    "evidence": "https://pgm.adalet.gov.tr/Home/SayfaDetay/sozlesmeli-bilisim-personeli-alimi-ilani14122026022516",
+    "checkedAt": "2026-12-18T14:08:02Z",
+    "lastAttempt": "Dört yıllık fakülte mezuniyeti aranıyor."
+  },
+  "https://pgm.adalet.gov.tr/Home/SayfaDetay/2026-yili-sozlesmeli-muhendis-alimi-ilani14122026041148": {
+    "status": "ineligible",
+    "reason": "18 mühendis pozisyonunun tamamı için KPSS P3 en az 60 şartı var.",
+    "evidence": "https://pgm.adalet.gov.tr/Home/SayfaDetay/2026-yili-sozlesmeli-muhendis-alimi-ilani14122026041148",
+    "checkedAt": "2026-12-18T14:08:02Z",
+    "lastAttempt": "18 mühendis pozisyonunun tamamı için KPSS P3 en az 60 şartı var."
+  },
+  "https://www.karatekin.edu.tr/t-c-kuzey-anadolu-kalkinma-ajansi-personel-alim-ilani-69653-duyurusu-icerigi.karatekin": {
+    "status": "closed",
+    "reason": "Dört uzman için son başvuru 21 Eylül 2026.",
+    "evidence": "https://www.karatekin.edu.tr/t-c-kuzey-anadolu-kalkinma-ajansi-personel-alim-ilani-69653-duyurusu-icerigi.karatekin",
+    "checkedAt": "2026-12-18T14:08:02Z",
+    "lastAttempt": "Dört uzman için son başvuru 21 Eylül 2026."
+  },
+  "https://www.atk.gov.tr/haber14.12.26.html": {
+    "status": "ineligible",
+    "reason": "Önceden başvuran adayların sıralaması ve sözlü sınav tarihleri açıklandı.",
+    "evidence": "https://www.atk.gov.tr/haber14.12.26.html",
+    "checkedAt": "2026-12-18T14:08:02Z",
+    "lastAttempt": "Önceden başvuran adayların sıralaması ve sözlü sınav tarihleri açıklandı."
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/10/20261031-4-22.pdf": {
+    "status": "ineligible",
+    "reason": "Dokuz zabıta memuru kadrosunun tamamında ön lisans mezuniyeti ve P93 en az 60 şartı aranıyor.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/10/20261031-4-22.pdf",
+    "checkedAt": "2026-12-18T14:08:02Z",
+    "lastAttempt": "Dokuz zabıta memuru kadrosunun tamamında ön lisans mezuniyeti ve P93 en az 60 şartı aranıyor."
   }
 }
