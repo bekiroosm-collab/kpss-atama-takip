@@ -24284,5 +24284,89 @@
     "checkedAt": "2026-12-18T18:08:03Z",
     "evidence": "https://turkeli.bel.tr/?p=4705",
     "lastAttempt": "Belediye, 475841 numaralı mühendis alımını 5 Ağustos tarihinde iptal ederek başvuruları geçersiz saydı."
+  },
+  "https://www.ardahan.edu.tr/Home/Duyuru/7198": {
+    "status": "closed",
+    "checkedAt": "2026-12-18T21:08:25Z",
+    "reason": "Üniversite önceki 4/B alımının yedek yerleştirme sonuçlarını yayımladı.",
+    "lastAttempt": "Üniversite önceki 4/B alımının yedek yerleştirme sonuçlarını yayımladı.",
+    "evidence": "https://www.ardahan.edu.tr/Home/Duyuru/7198"
+  },
+  "https://atauni.edu.tr/sozlesmeli-personel-alim-ilani-2026-2/": {
+    "status": "verified",
+    "checkedAt": "2026-12-18T21:08:25Z",
+    "reason": "14 Aralık tarihli tablodaki DP 01 için iki kontenjan ve en az 60 P94 şartı var. Son başvuru 28 Aralık saat 13.00. Akışta kayıtlı.",
+    "lastAttempt": "14 Aralık tarihli tablodaki DP 01 için iki kontenjan ve en az 60 P94 şartı var. Son başvuru 28 Aralık saat 13.00. Akışta kayıtlı.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-7.pdf"
+  },
+  "https://www.ab.gov.tr/54328.html": {
+    "status": "closed",
+    "checkedAt": "2026-12-18T21:08:25Z",
+    "reason": "AB Başkanlığı 18 Aralık’ta destek personeli (şoför) alım sonuçlarını duyurdu.",
+    "lastAttempt": "AB Başkanlığı 18 Aralık’ta destek personeli (şoför) alım sonuçlarını duyurdu.",
+    "evidence": "https://ab.gov.tr/"
+  },
+  "https://www.ab.gov.tr/4b-sozlesmeli-destek-personeli-alim-sonuclari_54328.html": {
+    "status": "closed",
+    "checkedAt": "2026-12-18T21:08:25Z",
+    "reason": "AB Başkanlığının 18 Aralık tarihli şoför alım sonuç duyurusu.",
+    "lastAttempt": "AB Başkanlığının 18 Aralık tarihli şoför alım sonuç duyurusu.",
+    "evidence": "https://ab.gov.tr/"
+  },
+  "https://haber.adu.edu.tr/duyuru/4-b-sozlesmeli-personel-alim-ilani-osym-merkezi-yerlestirme-duyurusu-300123210/": {
+    "status": "verified",
+    "checkedAt": "2026-12-18T21:08:25Z",
+    "reason": "17–24 Aralık ÖSYM merkezi yerleştirmesi. Ortaöğretim teknisyen ve destek personeli kadroları akışta kayıtlı.",
+    "lastAttempt": "17–24 Aralık ÖSYM merkezi yerleştirmesi. Ortaöğretim teknisyen ve destek personeli kadroları akışta kayıtlı.",
+    "evidence": "https://haber.adu.edu.tr/duyuru/4-b-sozlesmeli-personel-alim-ilani-osym-merkezi-yerlestirme-duyurusu-300123210/"
+  },
+  "https://haber.adu.edu.tr/duyuru/4-b-sozlesmeli-personel-alim-ilani-osym-merkezi-yerlestirme-duyurusu-300123210": {
+    "status": "verified",
+    "checkedAt": "2026-12-18T21:08:25Z",
+    "reason": "Aynı ÖSYM merkezi yerleştirme duyurusunun ikinci adresi.",
+    "lastAttempt": "Aynı ÖSYM merkezi yerleştirme duyurusunun ikinci adresi.",
+    "evidence": "https://haber.adu.edu.tr/duyuru/4-b-sozlesmeli-personel-alim-ilani-osym-merkezi-yerlestirme-duyurusu-300123210/"
+  },
+  "https://haber.adu.edu.tr/duyuru/1416-burslari-basvuru-ve-tercih-kilavuzu-300123185": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-18T21:08:25Z",
+    "reason": "1416 sayılı Kanun kapsamındaki burs başvuru ve tercih kılavuzu.",
+    "lastAttempt": "1416 sayılı Kanun kapsamındaki burs başvuru ve tercih kılavuzu.",
+    "evidence": "https://haber.adu.edu.tr/duyuru/1416-burslari-basvuru-ve-tercih-kilavuzu-300123185"
+  },
+  "https://www.bandirma.edu.tr/tr/www/h/Rektorumuzden-Izmir-Katip-Celebi-Universitesi-Rektorune-Nezaket-Ziyareti-41690": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-18T21:08:25Z",
+    "reason": "İki üniversitenin rektörleri arasındaki nezaket ziyaretinin haberi.",
+    "lastAttempt": "İki üniversitenin rektörleri arasındaki nezaket ziyaretinin haberi.",
+    "evidence": "https://bandirma.edu.tr/tr/www/h/Rektorumuzden-Izmir-Katip-Celebi-Universitesi-Rektorune-Nezaket-Ziyareti-41690"
+  },
+  "https://www.bartin.edu.tr/duyurular/sozlesmelipersonelalimilaniondegerlendirmesonuclari202604.html": {
+    "status": "closed",
+    "checkedAt": "2026-12-18T21:08:25Z",
+    "reason": "2026-04 alımının ön değerlendirme sonuçları. 25 Aralık mevcut adayların itiraz süresinin son günü.",
+    "lastAttempt": "2026-04 alımının ön değerlendirme sonuçları. 25 Aralık mevcut adayların itiraz süresinin son günü.",
+    "evidence": "https://onceinsan.bartin.edu.tr/duyurular/sozlesmelipersonelalimilaniondegerlendirmesonuclari202604.html"
+  },
+  "https://onceinsan.bartin.edu.tr/duyurular/sozlesmelipersonelalimilaniondegerlendirmesonuclari202604.html": {
+    "status": "closed",
+    "checkedAt": "2026-12-18T21:08:25Z",
+    "reason": "2026-04 ön değerlendirme sonuçlarının personel dairesindeki nüshası.",
+    "lastAttempt": "2026-04 ön değerlendirme sonuçlarının personel dairesindeki nüshası.",
+    "evidence": "https://onceinsan.bartin.edu.tr/duyurular/sozlesmelipersonelalimilaniondegerlendirmesonuclari202604.html"
+  },
+  "https://bakka.gov.tr/duyuru/ipekyolu-kalkinma-ajansi-personel-alimi-ilani": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-18T21:08:25Z",
+    "reason": "İpekyolu büro görevlisi için lisans şartı var. Diğer pozisyon uzman personel.",
+    "lastAttempt": "İpekyolu büro görevlisi için lisans şartı var. Diğer pozisyon uzman personel.",
+    "evidence": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214.pdf#page=89"
+  },
+  "http://www.bilecik.edu.tr/main/Icerik/kuzey-anadolu-kalkinma-ajansi-personel-alim-duyurusu": {
+    "status": "pending",
+    "checkedAt": "2026-12-18T21:08:25Z",
+    "reason": "18 Aralık tarihli kurum duyurusu bulundu. 4 Aralık Resmî Gazete kadro ekinin metnine erişilemedi. Öğrenim şartı tekrar doğrulanacak.",
+    "lastAttempt": "18 Aralık tarihli kurum duyurusu bulundu. 4 Aralık Resmî Gazete kadro ekinin metnine erişilemedi. Öğrenim şartı tekrar doğrulanacak.",
+    "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-17.pdf"
   }
 }
