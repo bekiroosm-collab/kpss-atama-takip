@@ -21779,10 +21779,10 @@
   },
   "https://bergama.bel.tr/wp-content/uploads/2026/12/duzeltme-ilani.pdf": {
     "status": "ineligible",
-    "reason": "Düzeltilen tabloda iki memur ve iki evlendirme memuru için lisans ve en az 80 P3 şartı bulunuyor.",
+    "reason": "Düzeltilmiş kadro tablosunda iki memur ve iki evlendirme memuru için lisans ve 2026 P3 en az 80 şartı var.",
     "evidence": "https://bergama.bel.tr/wp-content/uploads/2026/12/duzeltme-ilani.pdf",
-    "checkedAt": "2026-12-10T09:08:59Z",
-    "lastAttempt": "Düzeltilen tabloda iki memur ve iki evlendirme memuru için lisans ve en az 80 P3 şartı bulunuyor."
+    "checkedAt": "2026-12-18T20:07:09Z",
+    "lastAttempt": "Düzeltilmiş kadro tablosunda iki memur ve iki evlendirme memuru için lisans ve 2026 P3 en az 80 şartı var."
   },
   "https://www.bismil.bel.tr/duyuru/kurum-disi-isci-alimi-mulakat-sinav-sonuclari": {
     "status": "ineligible",
@@ -23340,10 +23340,11 @@
     "evidence": "https://www.amasra.bel.tr/BartinAmasra/Duyurular"
   },
   "https://www.atakum.bel.tr/hizmetlerimiz/zabita-hizmetleri": {
-    "status": "pending",
-    "reason": "Kaynak açıldı. Bu adreste P94 kontenjanı ve başvuru şartlarının birlikte doğrulanması bekleniyor.",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "lastAttempt": "Kaynak açıldı. Bu adreste P94 kontenjanı ve başvuru şartlarının birlikte doğrulanması bekleniyor."
+    "status": "ineligible",
+    "reason": "Hizmet sayfası zabıta müdürlüğünün görevlerini ve denetimlerini anlatıyor.",
+    "checkedAt": "2026-12-18T20:07:09Z",
+    "lastAttempt": "Hizmet sayfası zabıta müdürlüğünün görevlerini ve denetimlerini anlatıyor.",
+    "evidence": "https://www.atakum.bel.tr/hizmetlerimiz/zabita-hizmetleri"
   },
   "https://www.avanos.bel.tr/haberler/belediyemizin-2027-yili-takvimleri-esnaflarimiza-ve-hemserilerimize-hediye-edildi-2208": {
     "status": "pending",
@@ -23550,11 +23551,11 @@
     "lastAttempt": "Zabıta hizmetleri sayfası."
   },
   "https://bergama.bel.tr/wp-content/uploads/2026/12/Basvuru-Formu-ve-dilekce.pdf": {
-    "status": "pending",
-    "reason": "İlan ve eklerinde güncel başvuru şartları ile P94 kapsamı birlikte doğrulanamadı.",
-    "evidence": "https://bergama.bel.tr/wp-content/uploads/2026/12/Basvuru-Formu-ve-dilekce.pdf",
-    "checkedAt": "2026-12-17T01:08:08Z",
-    "lastAttempt": "İlan ve eklerinde güncel başvuru şartları ile P94 kapsamı birlikte doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Düzeltilmiş kadro tablosunda iki memur ve iki evlendirme memuru için lisans ve 2026 P3 en az 80 şartı var.",
+    "evidence": "https://bergama.bel.tr/wp-content/uploads/2026/12/duzeltme-ilani.pdf",
+    "checkedAt": "2026-12-18T20:07:09Z",
+    "lastAttempt": "Düzeltilmiş kadro tablosunda iki memur ve iki evlendirme memuru için lisans ve 2026 P3 en az 80 şartı var."
   },
   "https://www.bismil.bel.tr/duyuru/bismil-belediyesi-kurum-disi-kamu-isci-alimi-ilani": {
     "status": "reviewed",
@@ -23873,10 +23874,10 @@
   },
   "https://www.beu.edu.tr/idari/daire-baskanliklari/personel-daire-baskanligi/duyurular/bitlis-eren-universitesi-4-b-sozlesmeli-personel-alim-ilani-4213": {
     "status": "closed",
-    "checkedAt": "2026-12-17T15:09:25Z",
-    "reason": "Bitlis Eren Üniversitesi başvuruları 6 Ekim 2026 saat 13.00’te kapandı.",
+    "checkedAt": "2026-12-18T20:07:09Z",
+    "reason": "Üniversitenin dokuz destek personeli ve bir tekniker için başvuruları 6 Ekim 2026 tarihinde sona erdi.",
     "evidence": "https://www.beu.edu.tr/idari/daire-baskanliklari/personel-daire-baskanligi/duyurular/bitlis-eren-universitesi-4-b-sozlesmeli-personel-alim-ilani-4213",
-    "lastAttempt": "Bitlis Eren Üniversitesi başvuruları 6 Ekim 2026 saat 13.00’te kapandı."
+    "lastAttempt": "Üniversitenin dokuz destek personeli ve bir tekniker için başvuruları 6 Ekim 2026 tarihinde sona erdi."
   },
   "https://kadikoyapi.kadikoy.bel.tr/ea02b30bc3ee4bdc87c02d0bfb7747fb.pdf": {
     "status": "verified",
@@ -24054,11 +24055,11 @@
     "lastAttempt": "40 itfaiye eri için ön lisans P93 en az 60 ve C sınıfı sürücü belgesi gerekiyor."
   },
   "https://oltu.bel.tr/duyuru/personel-alimi-sonuc-ilani": {
-    "status": "pending",
-    "checkedAt": "2026-12-18T01:08:41Z",
-    "reason": "Kuyrukta sonuç ilanı olarak geçiyor. Belediyenin ilan metni açılamadı.",
+    "status": "closed",
+    "checkedAt": "2026-12-18T20:07:09Z",
+    "reason": "Oltu Belediyesi Personel Ltd. Şti. 17 Aralık’ta veteriner hekim mülakatının sonuçlarını yayımladı.",
     "evidence": "https://oltu.bel.tr/duyuru/personel-alimi-sonuc-ilani",
-    "lastAttempt": "Kuyrukta sonuç ilanı olarak geçiyor. Belediyenin ilan metni açılamadı."
+    "lastAttempt": "Oltu Belediyesi Personel Ltd. Şti. 17 Aralık’ta veteriner hekim mülakatının sonuçlarını yayımladı."
   },
   "https://ankaraka.org.tr/ankara-kalkinma-ajansi-personel-alim-ilani-4": {
     "status": "ineligible",
