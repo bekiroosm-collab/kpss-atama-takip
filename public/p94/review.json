@@ -22135,10 +22135,10 @@
   },
   "https://personel.sivas.edu.tr/uploads/announcements/attachments/c76f7deb2625725134cdfc992a16dafc.pdf": {
     "status": "verified",
-    "checkedAt": "2026-12-10T14:08:37Z",
+    "checkedAt": "2026-12-18T17:08:05Z",
     "evidence": "https://personel.sivas.edu.tr/uploads/announcements/attachments/c76f7deb2625725134cdfc992a16dafc.pdf",
-    "reason": "TS1 ve TS2 için birer erkek teknisyen. 2026 P94 tabanı 60; başvuru 22 Aralık saat 13.00’te kapanıyor.",
-    "lastAttempt": "TS1 ve TS2 için birer erkek teknisyen. 2026 P94 tabanı 60; başvuru 22 Aralık saat 13.00’te kapanıyor."
+    "reason": "TS1 ve TS2 pozisyonlarının her biri bir erkek teknisyen için. 2026 P94 alt sınırı 60. İki kadro da akışta mevcut.",
+    "lastAttempt": "TS1 ve TS2 pozisyonlarının her biri bir erkek teknisyen için. 2026 P94 alt sınırı 60. İki kadro da akışta mevcut."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-16.pdf": {
     "status": "verified",
@@ -23091,16 +23091,18 @@
     "lastAttempt": "Resmî duyurunun konusu: 2026 Yılı 1416 Bursları Başvuru ve Tercih Kılavuzu. Yeni P94 başvurusu içermiyor."
   },
   "https://www.sivas.edu.tr/hdetay/08122026-tarihli-sozlesmeli-personel-alim-ilani-1748": {
-    "status": "pending",
-    "reason": "Kaynak açıldı. Bu adreste P94 kontenjanı ve başvuru şartlarının birlikte doğrulanması bekleniyor.",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "lastAttempt": "Kaynak açıldı. Bu adreste P94 kontenjanı ve başvuru şartlarının birlikte doğrulanması bekleniyor."
+    "status": "verified",
+    "reason": "TS1 ve TS2 pozisyonlarının her biri bir erkek teknisyen için. 2026 P94 alt sınırı 60. İki kadro da akışta mevcut.",
+    "checkedAt": "2026-12-18T17:08:05Z",
+    "lastAttempt": "TS1 ve TS2 pozisyonlarının her biri bir erkek teknisyen için. 2026 P94 alt sınırı 60. İki kadro da akışta mevcut.",
+    "evidence": "https://personel.sivas.edu.tr/uploads/announcements/attachments/c76f7deb2625725134cdfc992a16dafc.pdf"
   },
   "https://personel.sivas.edu.tr/duyurular/08-12-2026-tarihli-sozlesmeli-personel-alim-ilani-c0d5410579d3542e": {
-    "status": "pending",
-    "reason": "Kaynak açıldı. Bu adreste P94 kontenjanı ve başvuru şartlarının birlikte doğrulanması bekleniyor.",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "lastAttempt": "Kaynak açıldı. Bu adreste P94 kontenjanı ve başvuru şartlarının birlikte doğrulanması bekleniyor."
+    "status": "verified",
+    "reason": "TS1 ve TS2 pozisyonlarının her biri bir erkek teknisyen için. 2026 P94 alt sınırı 60. İki kadro da akışta mevcut.",
+    "checkedAt": "2026-12-18T17:08:05Z",
+    "lastAttempt": "TS1 ve TS2 pozisyonlarının her biri bir erkek teknisyen için. 2026 P94 alt sınırı 60. İki kadro da akışta mevcut.",
+    "evidence": "https://personel.sivas.edu.tr/uploads/announcements/attachments/c76f7deb2625725134cdfc992a16dafc.pdf"
   },
   "https://www.sbb.gov.tr/sozlesmeli-bilisim-personeli-sozlu-uygulamali-sinav-sonuclari-aciklanmistir-10122026/": {
     "status": "reviewed",
@@ -24218,5 +24220,61 @@
     "evidence": "https://omerhalisdemir.edu.tr/personel/duyuru/97590",
     "checkedAt": "2026-12-18T16:07:40Z",
     "lastAttempt": "16 Aralık 2026 tarihli iptal Ebelik Anabilim Dalı doçent kadrosuna ait."
+  },
+  "https://www.agri.edu.tr/detail.aspx?id=67031&bid=1&tid=17": {
+    "status": "ineligible",
+    "reason": "Öğretim görevlisi giriş sınavı sonuçlarına ilişkin güncelleme.",
+    "checkedAt": "2026-12-18T17:08:05Z",
+    "evidence": "https://www.agri.edu.tr/haberduyuru.aspx?bid=1&tid=2",
+    "lastAttempt": "Öğretim görevlisi giriş sınavı sonuçlarına ilişkin güncelleme."
+  },
+  "https://www.agri.edu.tr/detail.aspx?id=67005&bid=1&tid=17": {
+    "status": "ineligible",
+    "reason": "Öğretim görevlisi giriş sınavı sonuçlarına ilişkin güncelleme.",
+    "checkedAt": "2026-12-18T17:08:05Z",
+    "evidence": "https://www.agri.edu.tr/haberduyuru.aspx?bid=1&tid=2",
+    "lastAttempt": "Öğretim görevlisi giriş sınavı sonuçlarına ilişkin güncelleme."
+  },
+  "https://www.agri.edu.tr/detail.aspx?id=67029&bid=265&tid=17": {
+    "status": "ineligible",
+    "reason": "Öğretim görevlisi giriş sınavı sonuçlarına ilişkin güncelleme.",
+    "checkedAt": "2026-12-18T17:08:05Z",
+    "evidence": "https://www.agri.edu.tr/haberduyuru.aspx?bid=265&tid=2",
+    "lastAttempt": "Öğretim görevlisi giriş sınavı sonuçlarına ilişkin güncelleme."
+  },
+  "https://www.agri.edu.tr/detail.aspx?id=67004&bid=265&tid=17": {
+    "status": "ineligible",
+    "reason": "Öğretim görevlisi giriş sınavı sonuçlarına ilişkin güncelleme.",
+    "checkedAt": "2026-12-18T17:08:05Z",
+    "evidence": "https://www.agri.edu.tr/haberduyuru.aspx?bid=265&tid=2",
+    "lastAttempt": "Öğretim görevlisi giriş sınavı sonuçlarına ilişkin güncelleme."
+  },
+  "https://personel.aksaray.edu.tr/sozlesmeli-personel-4-b-alimi-8--yedek-liste": {
+    "status": "closed",
+    "reason": "22 Temmuz alımının sekizinci yedek listesi. 23 Aralık mevcut yedek adayın evrak teslim süresi.",
+    "checkedAt": "2026-12-18T17:08:05Z",
+    "evidence": "https://personel.aksaray.edu.tr/sozlesmeli-personel-4-b-alimi-8--yedek-liste",
+    "lastAttempt": "22 Temmuz alımının sekizinci yedek listesi. 23 Aralık mevcut yedek adayın evrak teslim süresi."
+  },
+  "https://www.anadolu.edu.tr/duyurular/4b-sozlesmeli-personel-alimi-sonuclari-cevre-muhendisi-1796996857": {
+    "status": "closed",
+    "reason": "Çevre mühendisi pozisyonunun alım sonuçları yayımlandı.",
+    "checkedAt": "2026-12-18T17:08:05Z",
+    "evidence": "https://www.anadolu.edu.tr/duyurular/4b-sozlesmeli-personel-alimi-sonuclari-cevre-muhendisi-1796996857",
+    "lastAttempt": "Çevre mühendisi pozisyonunun alım sonuçları yayımlandı."
+  },
+  "https://www.belek.edu.tr/Home/NewsOne/767": {
+    "status": "ineligible",
+    "reason": "İlan ekindeki kadro tablosu akademik personele ait.",
+    "checkedAt": "2026-12-18T17:08:05Z",
+    "evidence": "https://admin.belek.edu.tr/kalite/909c129676cf4f6eb70a41a38f065983.pdf",
+    "lastAttempt": "İlan ekindeki kadro tablosu akademik personele ait."
+  },
+  "https://rize.meb.gov.tr/www/2026-yili-aralik-ayi-sozlesmeli-personel-istihdami-duyurusu/icerik/6405/tr": {
+    "status": "closed",
+    "reason": "Ataması yapılan adayların evrak teslim duyurusu.",
+    "checkedAt": "2026-12-18T17:08:05Z",
+    "evidence": "https://rize.meb.gov.tr/www/2026-yili-aralik-ayi-sozlesmeli-personel-istihdami-duyurusu/icerik/6405/tr",
+    "lastAttempt": "Ataması yapılan adayların evrak teslim duyurusu."
   }
 }
