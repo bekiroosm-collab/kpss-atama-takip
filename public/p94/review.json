@@ -9215,11 +9215,11 @@
     "checkedAt": "2026-11-20T19:16:11Z"
   },
   "https://kudaka.gov.tr/duyuru/t-c-doazu-karadena-z-kalkinma-ajansi-personel-alim-a-lani/269": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T12:07:06Z",
-    "evidence": "https://kudaka.gov.tr/duyuru/t-c-doazu-karadena-z-kalkinma-ajansi-personel-alim-a-lani/269",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "status": "closed",
+    "reason": "Uzman alımının resmî ekinde son başvuru tarihi 6 Aralık 2026.",
+    "checkedAt": "2026-12-19T03:07:38Z",
+    "evidence": "https://kudaka.gov.tr/assets/upload/dosyalar/e1_personelalimilanidoka.pdf",
+    "lastAttempt": "Uzman alımının resmî ekinde son başvuru tarihi 6 Aralık 2026."
   },
   "https://kudaka.gov.tr/duyuru/t-c-orta-anadolu-kalkinma-ajansi-oran-personel-alim-ilani/267": {
     "status": "ineligible",
@@ -9228,11 +9228,11 @@
     "evidence": "https://oran.org.tr/dokuman/fcff3eca-5f37-4a33-890d-822aa9bec77f.pdf"
   },
   "https://kudaka.gov.tr/duyuru/t-c-orta-karadeniz-kalkinma-ajansi-oka-personel-alim-ilani/265": {
-    "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T12:07:06Z",
-    "evidence": "https://kudaka.gov.tr/duyuru/t-c-orta-karadeniz-kalkinma-ajansi-oka-personel-alim-ilani/265",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "status": "closed",
+    "reason": "Dört uzman ve bir büro görevlisi için son başvuru tarihi 22 Kasım 2026.",
+    "checkedAt": "2026-12-19T03:07:38Z",
+    "evidence": "https://kudaka.gov.tr/assets/upload/dosyalar/oka-2026-personel-alim-ilani.pdf",
+    "lastAttempt": "Dört uzman ve bir büro görevlisi için son başvuru tarihi 22 Kasım 2026."
   },
   "https://kudaka.gov.tr/duyuru/t-c-istanbul-kalkinma-ajansi-istka-personel-alim-ilani/264": {
     "status": "ineligible",
@@ -17813,9 +17813,9 @@
   },
   "https://www.sarayduzu.bel.tr/haber/personel-alimi-mulakat-duyurusu": {
     "status": "pending",
-    "reason": "Kurumun mülakat duyurusu yeniden denendi. Metne erişilemedi.",
-    "checkedAt": "2026-12-13T19:07:52Z",
-    "lastAttempt": "Belge içeriğine erişilemedi.",
+    "reason": "Mülakat duyurusunun metni alınamadı.",
+    "checkedAt": "2026-12-19T03:07:38Z",
+    "lastAttempt": "Mülakat duyurusunun metni alınamadı.",
     "evidence": "https://www.sarayduzu.bel.tr/haber/personel-alimi-mulakat-duyurusu"
   },
   "https://www.sarayduzu.bel.tr/haber/birim/zabita-amirligi": {
@@ -18120,9 +18120,9 @@
   },
   "https://taskent.bel.tr/haberler.php?seo=memur-alim-ilan-iptali": {
     "status": "pending",
-    "reason": "Belediye iptal duyurusunu yayımlamış. Ekteki paylaşım bağlantısı okunamadığı için iptalin hangi kadroya ait olduğu kesinleştirilemedi.",
-    "checkedAt": "2026-12-13T19:07:52Z",
-    "lastAttempt": "Açık P94 başvurusu doğrulanamadı. Bağlantı yeniden incelenecek.",
+    "reason": "Belediyenin iptal duyurusu açıldı. İptal edilen alımın tarih ve kadro bilgileri sayfada belirtilmiyor.",
+    "checkedAt": "2026-12-19T03:07:38Z",
+    "lastAttempt": "Belediyenin iptal duyurusu açıldı. İptal edilen alımın tarih ve kadro bilgileri sayfada belirtilmiyor.",
     "evidence": "https://taskent.bel.tr/haberler.php?seo=memur-alim-ilan-iptali"
   },
   "https://www.tavas.bel.tr/birim/zabita-mudurlugu": {
@@ -18252,9 +18252,9 @@
   },
   "https://tunceliovacik.bel.tr/personel-alim-duyurulari/": {
     "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T19:07:52Z",
-    "lastAttempt": "Açık P94 başvurusu doğrulanamadı. Bağlantı yeniden incelenecek.",
+    "reason": "İŞKUR üzerinden başvuru bilgisi görüldü. Başvuru tarihleri ve P94 şartı doğrulanamadı.",
+    "checkedAt": "2026-12-19T03:07:38Z",
+    "lastAttempt": "İŞKUR üzerinden başvuru bilgisi görüldü. Başvuru tarihleri ve P94 şartı doğrulanamadı.",
     "evidence": "https://tunceliovacik.bel.tr/personel-alim-duyurulari/"
   },
   "https://turkeli.bel.tr/?p=4705": {
@@ -22761,10 +22761,10 @@
   },
   "https://www.hakkari.bel.tr/personel-alimi": {
     "status": "pending",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "reason": "Duyuru 24 Aralık 2025 tarihli. Güncel başvuru süresi doğrulanamadı.",
+    "checkedAt": "2026-12-19T03:07:38Z",
+    "reason": "Belediyenin sayfası açıldı. Güncel başvuru takvimi ve P94 şartı doğrulanamadı.",
     "evidence": "https://www.hakkari.bel.tr/personel-alimi",
-    "lastAttempt": "Kaynak yeniden sorgulandı. Önceki belirsizliği giderecek ilan ve ek doğrulaması tamamlanamadı."
+    "lastAttempt": "Belediyenin sayfası açıldı. Güncel başvuru takvimi ve P94 şartı doğrulanamadı."
   },
   "https://www.harran.edu.tr/Duyurular/31-07-2026-tarihli-sozlesmeli-personel-alim-ilani-yedek-kazananlarin-listesi-6-4795": {
     "status": "ineligible",
@@ -22981,9 +22981,9 @@
   },
   "https://kudaka.gov.tr/duyuru/t-c-ankara-kalkinma-ajansi-personel-alim-ilani/274": {
     "status": "pending",
-    "reason": "Kaynak açıldı. Bu adreste P94 kontenjanı ve başvuru şartlarının birlikte doğrulanması bekleniyor.",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "lastAttempt": "Kaynak açıldı. Bu adreste P94 kontenjanı ve başvuru şartlarının birlikte doğrulanması bekleniyor."
+    "reason": "İlan sayfası erişim denetimi gösterdi. Ankara Kalkınma Ajansı ilanının şartları doğrulanamadı.",
+    "checkedAt": "2026-12-19T03:07:38Z",
+    "lastAttempt": "İlan sayfası erişim denetimi gösterdi. Ankara Kalkınma Ajansı ilanının şartları doğrulanamadı."
   },
   "https://www.manisa.bel.tr/Duyurular/3396_zabita-dairesi-baskanligi-ilanen-tebligat.aspx": {
     "status": "pending",
@@ -23295,9 +23295,9 @@
   },
   "https://hakkari.bel.tr/personel-alimi": {
     "status": "pending",
-    "reason": "İlanın aslına iki resmî adresten erişilemedi. Farklı tarihli sonuç listesiyle eşleştirilemedi.",
-    "checkedAt": "2026-12-18T23:07:32Z",
-    "lastAttempt": "İlanın aslına iki resmî adresten erişilemedi. Farklı tarihli sonuç listesiyle eşleştirilemedi.",
+    "reason": "Belediyenin bu adresinde güncel ilan metni alınamadı.",
+    "checkedAt": "2026-12-19T03:07:38Z",
+    "lastAttempt": "Belediyenin bu adresinde güncel ilan metni alınamadı.",
     "evidence": "https://hakkari.bel.tr/personel-alimi"
   },
   "https://www.19mayis.bel.tr/duyuru/19-mayis-belediyesi-gecici-isci-alim-mulakat-ve-uygulamali-mulakat-sonuc-listesi": {
