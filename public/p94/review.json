@@ -3754,10 +3754,10 @@
   },
   "https://kamuilan.sbb.gov.tr/": {
     "status": "pending",
-    "checkedAt": "2026-12-13T14:07:39Z",
+    "checkedAt": "2026-12-19T15:08:05Z",
     "reason": "Resmî bağlantı yeniden denendi. İlanın güncel başvuru şartları doğrulanamadı.",
     "evidence": "https://kamuilan.sbb.gov.tr/",
-    "lastAttempt": "Resmî bağlantı yeniden denendi. Belge içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden açılmaya çalışıldı. Okunabilir metne erişilemedi."
   },
   "https://www.bolu.bel.tr/zabita/": {
     "status": "ineligible",
@@ -10884,59 +10884,59 @@
   },
   "https://www.ssb.gov.tr/duyuru/savunma-sanayii-uzman-yardimciligi-giris-sinavina-katilmaya-hak-kazanan-adaylara-duyuru-twONkw": {
     "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "checkedAt": "2026-12-19T15:08:05Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/savunma-sanayii-uzman-yardimciligi-giris-sinavina-katilmaya-hak-kazanan-adaylara-duyuru-twONkw",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden açılmaya çalışıldı. Okunabilir metne erişilemedi."
   },
   "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-ilani-kapsaminda-yazili-sinava-katilmaya-hak-kazanan-adaylara-duy-JiWZTO": {
     "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "checkedAt": "2026-12-19T15:08:05Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-ilani-kapsaminda-yazili-sinava-katilmaya-hak-kazanan-adaylara-duy-JiWZTO",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden açılmaya çalışıldı. Okunabilir metne erişilemedi."
   },
   "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-giris-sinavi-vpARGJ": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-giris-sinavi-vpARGJ",
-    "checkedAt": "2026-12-13T13:07:12Z",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "checkedAt": "2026-12-19T15:08:05Z",
+    "lastAttempt": "Resmî bağlantı yeniden açılmaya çalışıldı. Okunabilir metne erişilemedi."
   },
   "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-savunma-sanayii-uzman-yardimciligi-giris-sinavi-R0pmHZ": {
     "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "checkedAt": "2026-12-19T15:08:05Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-savunma-sanayii-uzman-yardimciligi-giris-sinavi-R0pmHZ",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden açılmaya çalışıldı. Okunabilir metne erişilemedi."
   },
   "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-sinav-duyurusu-oY68EI": {
     "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "checkedAt": "2026-12-19T15:08:05Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-sinav-duyurusu-oY68EI",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden açılmaya çalışıldı. Okunabilir metne erişilemedi."
   },
   "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-giris-sinavi-fRbueG": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-giris-sinavi-fRbueG",
-    "checkedAt": "2026-12-13T13:07:12Z",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "checkedAt": "2026-12-19T15:08:05Z",
+    "lastAttempt": "Resmî bağlantı yeniden açılmaya çalışıldı. Okunabilir metne erişilemedi."
   },
   "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-alimi-giris-sinavi-oJDTva": {
     "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "checkedAt": "2026-12-19T15:08:05Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-alimi-giris-sinavi-oJDTva",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden açılmaya çalışıldı. Okunabilir metne erişilemedi."
   },
   "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-alimi-giris-sinavi-son-basvuru-tarihinin-uzatilmasi-3Z41vI": {
     "status": "pending",
-    "checkedAt": "2026-12-13T14:07:39Z",
+    "checkedAt": "2026-12-19T15:08:05Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-alimi-giris-sinavi-son-basvuru-tarihinin-uzatilmasi-3Z41vI",
-    "lastAttempt": "Resmî bağlantı yeniden denendi. Belge içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden açılmaya çalışıldı. Okunabilir metne erişilemedi."
   },
   "https://www.ssb.gov.tr/duyuru/savunma-sanayii-uzman-yardimciligi-giris-sinavina-katilmaya-hak-kazanan-adaylara-duyuru-N451fN": {
     "status": "closed",
@@ -10945,52 +10945,52 @@
   },
   "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-alimi-giris-sinavi-VDblOj": {
     "status": "pending",
-    "checkedAt": "2026-12-13T14:07:39Z",
+    "checkedAt": "2026-12-19T15:08:05Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/proje-bazli-sozlesmeli-personel-alimi-giris-sinavi-VDblOj",
-    "lastAttempt": "Resmî bağlantı yeniden denendi. Belge içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden açılmaya çalışıldı. Okunabilir metne erişilemedi."
   },
   "https://www.ssb.gov.tr/duyuru/savunma-sanayii-uzman-yardimciligi-pozisyonu-icin-yapilan-giris-sinavi-sonucunda-yerlestirilmeye-hak-4A9Kn4": {
     "status": "pending",
-    "checkedAt": "2026-12-13T14:07:39Z",
+    "checkedAt": "2026-12-19T15:08:05Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/savunma-sanayii-uzman-yardimciligi-pozisyonu-icin-yapilan-giris-sinavi-sonucunda-yerlestirilmeye-hak-4A9Kn4",
-    "lastAttempt": "Resmî bağlantı yeniden denendi. Belge içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden açılmaya çalışıldı. Okunabilir metne erişilemedi."
   },
   "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-savunma-sanayii-uzman-yardimciligi-giris-sinavi-tfU0CQ": {
     "status": "pending",
-    "checkedAt": "2026-12-13T14:07:39Z",
+    "checkedAt": "2026-12-19T15:08:05Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-savunma-sanayii-uzman-yardimciligi-giris-sinavi-tfU0CQ",
-    "lastAttempt": "Resmî bağlantı yeniden denendi. Belge içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden açılmaya çalışıldı. Okunabilir metne erişilemedi."
   },
   "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-pozisyonu-icin-yapilan-giris-sinavi-sonucu-istihdam-edilmeye-hak-kazana-Jx2gTt": {
     "status": "pending",
-    "checkedAt": "2026-12-13T14:07:39Z",
+    "checkedAt": "2026-12-19T15:08:05Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-pozisyonu-icin-yapilan-giris-sinavi-sonucu-istihdam-edilmeye-hak-kazana-Jx2gTt",
-    "lastAttempt": "Resmî bağlantı yeniden denendi. Belge içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden açılmaya çalışıldı. Okunabilir metne erişilemedi."
   },
   "https://www.ssb.gov.tr/duyuru/savunma-sanayii-uzman-yardimciligi-giris-sinavina-katilmaya-hak-kazanan-adaylara-duyuru-qhdIkb": {
     "status": "pending",
-    "checkedAt": "2026-12-13T14:07:39Z",
+    "checkedAt": "2026-12-19T15:08:05Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/savunma-sanayii-uzman-yardimciligi-giris-sinavina-katilmaya-hak-kazanan-adaylara-duyuru-qhdIkb",
-    "lastAttempt": "Resmî bağlantı yeniden denendi. Belge içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden açılmaya çalışıldı. Okunabilir metne erişilemedi."
   },
   "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-pozisyonu-icin-sozlu-sinava-katilmaya-hak-kazanan-adaylara-duyuru-ty0xMC": {
     "status": "pending",
-    "checkedAt": "2026-12-13T14:07:39Z",
+    "checkedAt": "2026-12-19T15:08:05Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-pozisyonu-icin-sozlu-sinava-katilmaya-hak-kazanan-adaylara-duyuru-ty0xMC",
-    "lastAttempt": "Resmî bağlantı yeniden denendi. Belge içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden açılmaya çalışıldı. Okunabilir metne erişilemedi."
   },
   "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-savunma-sanayii-uzman-yardimciligi-giris-sinavi-0xxxIp": {
     "status": "pending",
-    "checkedAt": "2026-12-13T14:07:39Z",
+    "checkedAt": "2026-12-19T15:08:05Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.ssb.gov.tr/duyuru/tc-cumhurbaskanligi-savunma-sanayii-baskanligi-savunma-sanayii-uzman-yardimciligi-giris-sinavi-0xxxIp",
-    "lastAttempt": "Resmî bağlantı yeniden denendi. Belge içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden açılmaya çalışıldı. Okunabilir metne erişilemedi."
   },
   "https://www.ssb.gov.tr/duyuru/sozlesmeli-bilisim-personeli-alimi-ilani-kapsaminda-yazili-sinava-katilmaya-hak-kazanan-adaylara-duy-rS1qcA": {
     "status": "closed",
@@ -20609,9 +20609,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-20.pdf": {
     "status": "verified",
-    "checkedAt": "2026-12-04T04:21:44Z",
+    "checkedAt": "2026-12-19T15:08:05Z",
     "reason": "Kurumun üç sayfalık ilan metni ve kadro tablosu incelendi. 4 ve 5 numaralı pozisyonlar 2026 P94 en az 60 istiyor.",
-    "evidence": "https://kamuilantakip.com/belge/3736"
+    "evidence": "https://kamuilantakip.com/belge/3736",
+    "lastAttempt": "Aynı PDF yeniden açıldı. Görsel tablonun içeriği metinden doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-21.pdf": {
     "status": "reviewed",
@@ -21230,9 +21231,10 @@
   },
   "https://www.gerede.bel.tr/duyuru/1/72/2026-yili-zabita-memuru-alim-ilani": {
     "status": "verified",
-    "checkedAt": "2026-12-04T18:51:39Z",
+    "checkedAt": "2026-12-19T15:08:05Z",
     "reason": "Belediyenin kadro tablosu 1 zabıta memuru için 2026 P94 türünde en az 70 puan istiyor. Şahsen başvuru 6–8 Ocak 2027.",
-    "evidence": "https://www.gerede.bel.tr/duyuru/1/72/2026-yili-zabita-memuru-alim-ilani"
+    "evidence": "https://www.gerede.bel.tr/duyuru/1/72/2026-yili-zabita-memuru-alim-ilani",
+    "lastAttempt": "Aynı resmî bağlantı yeniden açıldı. İlanın okunabilen kısmında yeni bir düzeltme doğrulanmadı."
   },
   "https://ikcu.edu.tr/Haber/21342": {
     "status": "ineligible",
@@ -22125,8 +22127,8 @@
     "status": "verified",
     "reason": "2–6 numaralı beş pozisyonda sekiz P94 kontenjanı. Elektronik başvuru 23 Aralık saat 13.00, şahsen belge teslimi 25 Aralık saat 17.00.",
     "evidence": "https://cdn.munzur.edu.tr/www/media/sozlesmeli-personel-alim-ilani.pdf",
-    "checkedAt": "2026-12-10T08:11:36Z",
-    "lastAttempt": "2–6 numaralı beş pozisyonda sekiz P94 kontenjanı. Elektronik başvuru 23 Aralık saat 13.00, şahsen belge teslimi 25 Aralık saat 17.00."
+    "checkedAt": "2026-12-19T15:08:05Z",
+    "lastAttempt": "Aynı resmî bağlantı yeniden açıldı. İlanın okunabilen kısmında yeni bir düzeltme doğrulanmadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-13.pdf": {
     "status": "verified",
@@ -22136,17 +22138,17 @@
   },
   "https://personel.sivas.edu.tr/uploads/announcements/attachments/c76f7deb2625725134cdfc992a16dafc.pdf": {
     "status": "verified",
-    "checkedAt": "2026-12-18T17:08:05Z",
+    "checkedAt": "2026-12-19T15:08:05Z",
     "evidence": "https://personel.sivas.edu.tr/uploads/announcements/attachments/c76f7deb2625725134cdfc992a16dafc.pdf",
     "reason": "TS1 ve TS2 pozisyonlarının her biri bir erkek teknisyen için. 2026 P94 alt sınırı 60. İki kadro da akışta mevcut.",
-    "lastAttempt": "TS1 ve TS2 pozisyonlarının her biri bir erkek teknisyen için. 2026 P94 alt sınırı 60. İki kadro da akışta mevcut."
+    "lastAttempt": "Aynı resmî bağlantı yeniden açıldı. İlanın okunabilen kısmında yeni bir düzeltme doğrulanmadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-16.pdf": {
     "status": "verified",
-    "checkedAt": "2026-12-10T14:08:37Z",
+    "checkedAt": "2026-12-19T15:08:05Z",
     "evidence": "https://api.kadrobul.com/api/v1/postings/2020/source-document",
     "reason": "Rektörlük ilanının PDF kopyasında bir hasta bakımı ve temizliği destek personeli ve iki makine bakım onarım teknisyeni doğrulandı. Çevrim içi başvurudan sonra 25 Aralık saat 17.00’ye kadar şahsen belge teslimi gerekiyor. Resmî Gazete ekine doğrudan erişilemedi.",
-    "lastAttempt": "Rektörlük ilanının PDF kopyasında bir hasta bakımı ve temizliği destek personeli ve iki makine bakım onarım teknisyeni doğrulandı. Çevrim içi başvurudan sonra 25 Aralık saat 17.00’ye kadar şahsen belge teslimi gerekiyor. Resmî Gazete ekine doğrudan erişilemedi."
+    "lastAttempt": "Aynı PDF yeniden açıldı. Görsel tablonun içeriği metinden doğrulanamadı."
   },
   "https://www.aile.gov.tr/media/5lcdki1s/2026-aralik-doenemi-tercih-kilavuzu.pdf": {
     "status": "ineligible",
@@ -22156,9 +22158,10 @@
   },
   "https://depo.btu.edu.tr/img/duyurular/1796886161_a45871d433d8e9280c9e.pdf": {
     "status": "verified",
-    "checkedAt": "2026-12-10T17:07:27Z",
+    "checkedAt": "2026-12-19T15:08:05Z",
     "evidence": "https://depo.btu.edu.tr/img/duyurular/1796886161_a45871d433d8e9280c9e.pdf",
-    "reason": "Üniversitenin ilan tablosu 2026/3-1 kodlu iki kadın destek personeli için 2026 P94 en az 70 puan, 10–28 Aralık başvuru aralığı ve saat 13.00 kapanışını doğruluyor."
+    "reason": "Üniversitenin ilan tablosu 2026/3-1 kodlu iki kadın destek personeli için 2026 P94 en az 70 puan, 10–28 Aralık başvuru aralığı ve saat 13.00 kapanışını doğruluyor.",
+    "lastAttempt": "Aynı resmî bağlantı yeniden açıldı. İlanın okunabilen kısmında yeni bir düzeltme doğrulanmadı."
   },
   "https://www.bozkoy.bel.tr/uploads/files/BOZK%C3%96Y%20BELED%C4%B0YE%20BA%C5%9EKANLI%C4%9EINA%20%C4%B0LK%20DEFA%20ATANMAK%20%C3%9CZERE%20ZABITA%20MEMURU%20ALIM%20%C4%B0LANI.pdf": {
     "checkedAt": "2026-12-10T20:07:51Z",
@@ -22326,9 +22329,9 @@
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-15.pdf": {
     "status": "verified",
     "reason": "D01 için 3 kişilik P94 alımı açık. Yaş şartındaki kaynak farkı ilan koşullarına işlendi.",
-    "checkedAt": "2026-12-11T15:07:53Z",
+    "checkedAt": "2026-12-19T15:08:05Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-15.pdf",
-    "lastAttempt": "D01 için 3 kişilik P94 alımı açık. Yaş şartındaki kaynak farkı ilan koşullarına işlendi."
+    "lastAttempt": "Aynı PDF yeniden açıldı. Görsel tablonun içeriği metinden doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-13.pdf": {
     "status": "ineligible",
@@ -22620,8 +22623,8 @@
     "status": "verified",
     "reason": "15. alt ilanda üç ortaöğretim temizlik görevlisi için 2026 P94 en az 50 ve belirtilen lise alanlarından mezuniyet aranıyor.",
     "evidence": "https://kariyerkapisi.gov.tr/Ups/Evraklar/tob111226-nitelik.pdf",
-    "checkedAt": "2026-12-12T07:09:06Z",
-    "lastAttempt": "15. alt ilanda üç ortaöğretim temizlik görevlisi için 2026 P94 en az 50 ve belirtilen lise alanlarından mezuniyet aranıyor."
+    "checkedAt": "2026-12-19T15:08:05Z",
+    "lastAttempt": "Aynı resmî bağlantı yeniden açıldı. İlanın okunabilen kısmında yeni bir düzeltme doğrulanmadı."
   },
   "https://kariyerkapisi.gov.tr/Ups/Evraklar/tob111226-kontenjan.pdf": {
     "status": "verified",
@@ -23362,32 +23365,32 @@
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-4.pdf": {
     "status": "verified",
     "reason": "Resmî Gazete kadro tablosu, özel şartlar ve başvuru tarihleri doğrulandı. İlgili P94 pozisyonları akışta.",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "lastAttempt": "Resmî Gazete kadro tablosu, özel şartlar ve başvuru tarihleri doğrulandı. İlgili P94 pozisyonları akışta."
+    "checkedAt": "2026-12-19T15:08:05Z",
+    "lastAttempt": "Aynı resmî bağlantı yeniden açıldı. İlanın okunabilen kısmında yeni bir düzeltme doğrulanmadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-7.pdf": {
     "status": "verified",
     "reason": "Resmî Gazete kadro tablosu, özel şartlar ve başvuru tarihleri doğrulandı. İlgili P94 pozisyonları akışta.",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "lastAttempt": "Resmî Gazete kadro tablosu, özel şartlar ve başvuru tarihleri doğrulandı. İlgili P94 pozisyonları akışta."
+    "checkedAt": "2026-12-19T15:08:05Z",
+    "lastAttempt": "Aynı resmî bağlantı yeniden açıldı. İlanın okunabilen kısmında yeni bir düzeltme doğrulanmadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-8.pdf": {
     "status": "verified",
     "reason": "Resmî Gazete kadro tablosu, özel şartlar ve başvuru tarihleri doğrulandı. İlgili P94 pozisyonları akışta.",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "lastAttempt": "Resmî Gazete kadro tablosu, özel şartlar ve başvuru tarihleri doğrulandı. İlgili P94 pozisyonları akışta."
+    "checkedAt": "2026-12-19T15:08:05Z",
+    "lastAttempt": "Aynı resmî bağlantı yeniden açıldı. İlanın okunabilen kısmında yeni bir düzeltme doğrulanmadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-14.pdf": {
     "status": "verified",
     "reason": "Resmî Gazete kadro tablosu, özel şartlar ve başvuru tarihleri doğrulandı. İlgili P94 pozisyonları akışta.",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "lastAttempt": "Resmî Gazete kadro tablosu, özel şartlar ve başvuru tarihleri doğrulandı. İlgili P94 pozisyonları akışta."
+    "checkedAt": "2026-12-19T15:08:05Z",
+    "lastAttempt": "Aynı resmî bağlantı yeniden açıldı. İlanın okunabilen kısmında yeni bir düzeltme doğrulanmadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-1.pdf": {
     "status": "verified",
     "reason": "Siber Güvenlik Başkanlığı için 2026 P94 en az 60 puanla 188 kontenjan doğrulandı. İl ve kadro dağılımı, teknisyen mezuniyet dalları, güvenlik grupları ve destek personeli şartları akışta düzeltildi.",
-    "checkedAt": "2026-12-19T14:08:36Z",
-    "lastAttempt": "Siber Güvenlik Başkanlığı için 2026 P94 en az 60 puanla 188 kontenjan doğrulandı. İl ve kadro dağılımı, teknisyen mezuniyet dalları, güvenlik grupları ve destek personeli şartları akışta düzeltildi.",
+    "checkedAt": "2026-12-19T15:08:05Z",
+    "lastAttempt": "Aynı PDF yeniden açıldı. Görsel tablonun içeriği metinden doğrulanamadı.",
     "evidence": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214.pdf#page=76"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-1.pdf": {
@@ -23847,10 +23850,10 @@
   },
   "https://dokuman.osym.gov.tr/web/2026/12/tablo-1ortaogretim-mezunlarinin-tercihleri-arasinda-gosterebilecegi-kadro-ve-pozisyonlar-wc0ydr-16151005.pdf": {
     "status": "verified",
-    "checkedAt": "2026-12-19T06:07:39Z",
+    "checkedAt": "2026-12-19T15:08:05Z",
     "evidence": "https://dokuman.osym.gov.tr/web/2026/12/tablo-1ortaogretim-mezunlarinin-tercihleri-arasinda-gosterebilecegi-kadro-ve-pozisyonlar-wc0ydr-16151005.pdf",
     "reason": "KPSS-2026/2 Tablo 1’deki 184 tercih kodunun tümü akışta yer alıyor. Her kodun kontenjanı ve nitelik kodları resmî satırla eşleşti.",
-    "lastAttempt": "2026/2 ortaöğretim tablosundaki 184 tercih kodu, kontenjan ve nitelik kodları site kayıtlarıyla karşılaştırıldı. Fark bulunmadı."
+    "lastAttempt": "Aynı resmî bağlantı yeniden açıldı. İlanın okunabilen kısmında yeni bir düzeltme doğrulanmadı."
   },
   "https://www.haymana.bel.tr/duyurular/isci-alimi-mulakat-tarihi-duyurusu": {
     "status": "ineligible",
@@ -23891,8 +23894,8 @@
     "status": "verified",
     "reason": "Belediyenin 2027 ilanındaki 1 ve 2 numaralı satırlar 2026 P94 için en az 65 puan, 9 erkek ve 2 kadın kontenjanı gösteriyor. Şahsen başvuru 15–19 Mart 2027.",
     "evidence": "https://kadikoyapi.kadikoy.bel.tr/ea02b30bc3ee4bdc87c02d0bfb7747fb.pdf",
-    "checkedAt": "2026-12-17T19:09:02Z",
-    "lastAttempt": "Belediyenin 2027 ilanındaki 1 ve 2 numaralı satırlar 2026 P94 için en az 65 puan, 9 erkek ve 2 kadın kontenjanı gösteriyor. Şahsen başvuru 15–19 Mart 2027."
+    "checkedAt": "2026-12-19T15:08:05Z",
+    "lastAttempt": "Aynı resmî bağlantı yeniden açıldı. İlanın okunabilen kısmında yeni bir düzeltme doğrulanmadı."
   },
   "https://www.kadikoy.bel.tr/tr/duyuru-detay/2027-yili-zabita-memuru-alim-ilani-1506": {
     "status": "verified",
@@ -24603,10 +24606,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-13.pdf": {
     "status": "pending",
-    "checkedAt": "2026-12-19T08:07:22Z",
+    "checkedAt": "2026-12-19T15:08:05Z",
     "reason": "İlk sayfada sit alanı ilanı var. 18 sayfalık ekin diğer görsel sayfaları yeniden kontrol edilecek.",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-13.pdf",
-    "lastAttempt": "İlk sayfada sit alanı ilanı var. 18 sayfalık ekin diğer görsel sayfaları yeniden kontrol edilecek."
+    "lastAttempt": "18 sayfalık PDF günlük dizinden açıldı. Görsel sayfaların tamamı okunamadı."
   },
   "https://www.gap.gov.tr/duyuru/t-c-ipekyolu-kalkinma-ajansi-personel-alim-ilani": {
     "checkedAt": "2026-12-19T14:08:36Z",
