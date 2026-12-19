@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-19T23:06:15+03:00",
-  "coverage": "19 Aralık 2026 23:06 TSİ kontrolü. ÖSYM’nin 17 Aralık tarihli KPSS-2026/2 duyurusu, AİS tercih ekranı ve ortaöğretim Tablo-1 kılavuzu doğrulandı: P94 merkezi yerleştirme tercihleri 17 Aralık 14.45–24 Aralık 23.59 arasında açık. Akışta bu dönem için 228 başvuru tarihi henüz kapanmamış/gelecek tarihli kayıt bulunuyor; bunların tamamı yeni ilan değil, aynı ÖSYM kılavuzunun kadro satırları ve diğer önceden eklenmiş ilanlardır. Çankırı’da TCDD Taşımacılık Vagon Teknisyeni 2 kontenjan (tercih kodu 102010416); Samsun’da Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Destek Personeli 1 kontenjan (kod 102010290) mevcut akışta yer alıyor. Bu satırlarda asgari puan ilan edilmemiş; nitelik kodları ve mezuniyet şartları kılavuzdan kontrol edilmeli. Ayrıca Cumhurbaşkanlığı Siber Güvenlik Başkanlığının 188 P94 kontenjanlı ilanı (asgari 60, 25 Aralık son gün) ve Gazi Üniversitesi P94 destek personeli satırları akışta mevcut. Bugünkü kontrolde bu kayıtlara ek yeni doğrulanmış P94 ilanı veya önemli düzeltme tespit edilmedi. Kapsam sınırlaması: SBB, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Nüfus/İçişleri ve Yerel Yönetimler ana listeleri tam doğrulanamadı; ÖSYM dışındaki tüm kurumların ülke çapındaki ilanları eksiksiz taranmış sayılmaz. OGM ve Adalet arşivlerinde dönem kontrolü kısmi; görsel/PDF ekleri tam okunamayan kayıtlar review.json içinde beklemede tutuluyor. Bu nedenle sıfır ilan sonucu değil, kısmi doğrulama raporudur.",
+  "checkedAt": "2026-12-20T00:06:12+03:00",
+  "coverage": "20 Aralık 2026 00:06 TSİ kontrolü. Yeni doğrulananlar: OGM 76 silahlı koruma ve güvenlik görevlisi (Ankara; 2026 P94 en az 70; 14–28 Aralık; erkek 70/kadın 6; silahlı özel güvenlik kimlik kartı ve diğer özel şartlar) ve Selçuk Üniversitesi 4 destek personeli (Konya; 2026 P94 en az 60; 4–21 Aralık; 3 hizmetli + 1 temizlik). ÖSYM KPSS-2026/2 tercihleri 17 Aralık 14.45–24 Aralık 23.59 arasında açık. Adıyaman Belediyesi 16 Aralık ilanı incelendi; yalnız lisans mimar kadrosu ve P3, P94 kapsamı değil. Tarım ve Orman Bakanlığı 128 kişilik haberlerde P94 dağılımı olduğu iddia edilse de resmî kadro tablosu bu kontrolde doğrulanamadığı için eklenmedi. SBB, Kariyer Kapısı genel listesi, İŞKUR, ilan.gov.tr, Nüfus/İçişleri ve Yerel Yönetimler ana listeleri tam doğrulanamadı; bu kaynaklar için kapsam eksikliği sürüyor. OGM sayfası ve Selçuk Üniversitesi resmî ilan metni doğrulandı; tüm ülke çapındaki kurum duyurularının eksiksiz tarandığı iddia edilmez.",
   "notices": [
     {
       "id": "osym-2026-2-102010290",
@@ -3849,6 +3849,32 @@
       "start": "2027-03-15",
       "end": "2027-03-19",
       "url": "https://kadikoyapi.kadikoy.bel.tr/ea02b30bc3ee4bdc87c02d0bfb7747fb.pdf"
+    },
+    {
+      "id": "ogm-2026-koruma-guvenlik-76",
+      "title": "Koruma ve Güvenlik Görevlisi (Silahlı)",
+      "institution": "Orman Genel Müdürlüğü",
+      "city": "Ankara",
+      "quota": 76,
+      "year": 2026,
+      "min": 70,
+      "conditions": "Ortaöğretim mezunu olmak; 2026 KPSS P94 en az 70; geçerli silahlı özel güvenlik kimlik kartı; aktif örgün yükseköğretim öğrencisi olmamak ve daha üst öğrenim mezunu olmamak; 29/12/1991 ve sonrası doğumlu olmak; 7/24 vardiyalı çalışmaya uygunluk. Erkek 70, kadın 6 kontenjanı. Boy-kilo ve sağlık kurulu şartları ilanda.",
+      "start": "2026-12-14",
+      "end": "2026-12-28",
+      "url": "https://www.ogm.gov.tr/tr/duyurular/tarim-ve-orman-bakanligi-orman-genel-mudurlugu-2026-yili-76-adet-sozlesmeli-koruma-ve-guvenlik-gorevlisi-(silahli)-alim-i%CC%87l"
+    },
+    {
+      "id": "selcuk-universitesi-2026-4b-p94-destek-4",
+      "title": "Destek Personeli (Hizmetli 3; Temizlik Görevlisi 1)",
+      "institution": "Selçuk Üniversitesi",
+      "city": "Konya",
+      "quota": 4,
+      "year": 2026,
+      "min": 60,
+      "conditions": "Ortaöğretim mezunu; 2026 KPSS P94 en az 60. 3 hizmetli, 1 temizlik görevlisi; vardiyalı çalışmaya engel durum bulunmamalı. Başvuru Kariyer Kapısı üzerinden; yalnız bir pozisyona başvuru.",
+      "start": "2026-12-04",
+      "end": "2026-12-21",
+      "url": "https://selcuk.edu.tr/icerik/duyuru/85560/selcuk-universitesi-rektorlugu-sozlesmeli-4b-personel-alim-ilani"
     }
   ]
 }
