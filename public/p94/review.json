@@ -6708,10 +6708,10 @@
   },
   "https://ula.bel.tr/duyurular/zabita-memuru-alim-ilani": {
     "status": "ineligible",
-    "reason": "Dört zabıta memuru kadrosunda ön lisans mezuniyeti ve 2026 P93 türünde en az 70 puan aranıyor.",
+    "reason": "Dört zabıta kadrosunun tamamı ön lisans, 2026 KPSS P93 ve en az 70 puan gerektiriyor.",
     "evidence": "https://ula.bel.tr/duyurular/zabita-memuru-alim-ilani",
-    "checkedAt": "2026-12-04T17:43:39Z",
-    "lastAttempt": "Dört zabıta memuru kadrosunda ön lisans mezuniyeti ve 2026 P93 türünde en az 70 puan aranıyor."
+    "checkedAt": "2026-12-19T02:07:22Z",
+    "lastAttempt": "Dört zabıta kadrosunun tamamı ön lisans, 2026 KPSS P93 ve en az 70 puan gerektiriyor."
   },
   "https://yerelyonetimler.csb.gov.tr/mudurnu-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani-duyuru-479031": {
     "status": "ineligible",
@@ -23201,10 +23201,11 @@
     "lastAttempt": "Kaynak açıldı. Bu adreste P94 kontenjanı ve başvuru şartlarının birlikte doğrulanması bekleniyor."
   },
   "https://www.tbb.gov.tr/tr/duyurular/turkiye-belediyeler-birligi-personel-alim-ilani-0": {
-    "status": "pending",
-    "reason": "Kaynak açıldı. Bu adreste P94 kontenjanı ve başvuru şartlarının birlikte doğrulanması bekleniyor.",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "lastAttempt": "Kaynak açıldı. Bu adreste P94 kontenjanı ve başvuru şartlarının birlikte doğrulanması bekleniyor."
+    "status": "ineligible",
+    "reason": "20 Aralık’ta kapanan proje finans uzmanlığı için dört yıllık lisans ve beş yıl deneyim şartı var.",
+    "checkedAt": "2026-12-19T02:07:22Z",
+    "lastAttempt": "20 Aralık’ta kapanan proje finans uzmanlığı için dört yıllık lisans ve beş yıl deneyim şartı var.",
+    "evidence": "https://www.tbb.gov.tr/sites/default/files/attachments/2026-12/proje_finans_uzmani_ilan_formu_14.12.2026.pdf"
   },
   "https://www.tbb.gov.tr/tr/duyurular/personel-alimi-mulakat-duyurusu": {
     "status": "reviewed",
@@ -24380,5 +24381,19 @@
     "reason": "Belediyenin zabıta memuru kadrosunda lisans mezuniyeti aranıyor.",
     "lastAttempt": "Belediyenin zabıta memuru kadrosunda lisans mezuniyeti aranıyor.",
     "evidence": "https://www.aydindere.bel.tr/?pnum=5&pt=Zab%C4%B1ta+Memuru+Al%C4%B1m+%C4%B0lan%C4%B1"
+  },
+  "https://www.mehmetakif.edu.tr/content/13812/1/17112025-tarih-ve-33080-sayili-resmi-gazetede-yayimlanan-sozlesmeli-personel-ilanina-ait-yedek-olarak-atanmaya-hak-kazanan-adaylara-iliskin-duyuru": {
+    "status": "ineligible",
+    "reason": "15–29 Aralık tarihleri, 17 Kasım 2025 alımındaki yedek adayların belge teslimine ayrılmıştır.",
+    "lastAttempt": "15–29 Aralık tarihleri, 17 Kasım 2025 alımındaki yedek adayların belge teslimine ayrılmıştır.",
+    "checkedAt": "2026-12-19T02:07:22Z",
+    "evidence": "https://www.mehmetakif.edu.tr/content/13812/1/17112025-tarih-ve-33080-sayili-resmi-gazetede-yayimlanan-sozlesmeli-personel-ilanina-ait-yedek-olarak-atanmaya-hak-kazanan-adaylara-iliskin-duyuru"
+  },
+  "https://www.deski.gov.tr/haber/buyuksehir-zabitasi-nda-kamerali-yeni-donem": {
+    "status": "ineligible",
+    "reason": "18 Aralık tarihli haber, zabıta ekiplerinin kamera kullanımını anlatıyor. Personel başvurusu içermiyor.",
+    "lastAttempt": "18 Aralık tarihli haber, zabıta ekiplerinin kamera kullanımını anlatıyor. Personel başvurusu içermiyor.",
+    "checkedAt": "2026-12-19T02:07:22Z",
+    "evidence": "https://www.deski.gov.tr/haber/buyuksehir-zabitasi-nda-kamerali-yeni-donem"
   }
 }
