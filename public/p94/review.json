@@ -8485,10 +8485,10 @@
   },
   "https://www.kesap.bel.tr/haber/personel-alimi-ilani": {
     "status": "pending",
-    "reason": "15 Ekim 2025 tarihli beş büro personeli duyurusunda KPSS ve başvuru bitiş tarihi belirtilmiyor.",
-    "checkedAt": "2026-12-13T12:07:06Z",
+    "reason": "Keşap Belediyesi duyurusunun metni alınamadı.",
+    "checkedAt": "2026-12-19T05:07:50Z",
     "evidence": "https://www.kesap.bel.tr/haber/personel-alimi-ilani",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Keşap Belediyesi duyurusunun metni alınamadı."
   },
   "https://www.kestel.bel.tr/sayfa/nobetci-zabita-listesi": {
     "status": "ineligible",
@@ -8696,45 +8696,45 @@
   },
   "https://www.kop.gov.tr/haber/dicle-kalkinma-ajansi-personel-alim-ilani-1": {
     "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T12:07:06Z",
-    "evidence": "https://www.kop.gov.tr/haber/dicle-kalkinma-ajansi-personel-alim-ilani-1",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "reason": "Dicle Kalkınma Ajansının dört uzman duyurusu bulundu. KOP ekinden başvuru takvimi doğrulanamadı.",
+    "checkedAt": "2026-12-19T05:07:50Z",
+    "evidence": "https://www.dika.org.tr/duyuru/ajansimiza-dort-uzman-personel-alimi/322",
+    "lastAttempt": "Dicle Kalkınma Ajansının dört uzman duyurusu bulundu. KOP ekinden başvuru takvimi doğrulanamadı."
   },
   "https://www.kop.gov.tr/haber/zafer-kalkinma-ajansi-personel-alim-ilani": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T12:07:06Z",
-    "evidence": "https://www.kop.gov.tr/haber/zafer-kalkinma-ajansi-personel-alim-ilani",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "status": "closed",
+    "reason": "Resmî ilan ekindeki başvuru süresi 14 Aralık 2026 tarihinde sona erdi.",
+    "checkedAt": "2026-12-19T05:07:50Z",
+    "evidence": "https://kop.gov.tr/storage/attachments/cstNn5SCCoZn8q9hVD2KYdeTpVLBIUbo2BRGvBZ6.pdf",
+    "lastAttempt": "Resmî ilan ekindeki başvuru süresi 14 Aralık 2026 tarihinde sona erdi."
   },
   "https://www.kop.gov.tr/haber/mevlana-kalkinma-ajansi-mevka-personel-alim-ilani-1": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T12:07:06Z",
-    "evidence": "https://www.kop.gov.tr/haber/mevlana-kalkinma-ajansi-mevka-personel-alim-ilani-1",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "status": "closed",
+    "reason": "Resmî ilan ekindeki başvuru süresi 13 Kasım 2026 tarihinde sona erdi.",
+    "checkedAt": "2026-12-19T05:07:50Z",
+    "evidence": "https://kop.gov.tr/storage/attachments/Dhl8GJ4L2FMYN4BcSOd8NvJgRtgCg0fpoTU0G1BS.pdf",
+    "lastAttempt": "Resmî ilan ekindeki başvuru süresi 13 Kasım 2026 tarihinde sona erdi."
   },
   "https://www.kop.gov.tr/haber/bati-akdeniz-kalkinma-ajansi-personel-alim-ilani": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T12:07:06Z",
-    "evidence": "https://www.kop.gov.tr/haber/bati-akdeniz-kalkinma-ajansi-personel-alim-ilani",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "status": "closed",
+    "reason": "Resmî ilan ekindeki başvuru süresi 31 Ekim 2026 tarihinde sona erdi.",
+    "checkedAt": "2026-12-19T05:07:50Z",
+    "evidence": "https://kop.gov.tr/storage/attachments/8LG7qblbYsSq75VF2IYZz9eCX4n84IfUyLTrOeUR.pdf",
+    "lastAttempt": "Resmî ilan ekindeki başvuru süresi 31 Ekim 2026 tarihinde sona erdi."
   },
   "https://www.kop.gov.tr/haber/dogu-marmara-kalkinma-ajansi-marka-personel-alim-ilani-1": {
-    "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T12:07:06Z",
-    "evidence": "https://www.kop.gov.tr/haber/dogu-marmara-kalkinma-ajansi-marka-personel-alim-ilani-1",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "status": "closed",
+    "reason": "Resmî ilan ekindeki başvuru süresi 27 Ekim 2026 tarihinde sona erdi.",
+    "checkedAt": "2026-12-19T05:07:50Z",
+    "evidence": "https://kop.gov.tr/storage/attachments/MFmoNVVCJsQj9gkRDNW2wjsshgltB44yeAqsoUTe.pdf",
+    "lastAttempt": "Resmî ilan ekindeki başvuru süresi 27 Ekim 2026 tarihinde sona erdi."
   },
   "https://www.kop.gov.tr/haber/bebka-personel-alim-ilani": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T12:07:06Z",
-    "evidence": "https://www.kop.gov.tr/haber/bebka-personel-alim-ilani",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "status": "closed",
+    "reason": "Resmî ilan ekindeki başvuru süresi 25 Eylül 2026 tarihinde sona erdi.",
+    "checkedAt": "2026-12-19T05:07:50Z",
+    "evidence": "https://kop.gov.tr/storage/attachments/MMuy9fD10FmYbetnN0HYidwAReQWCMwEw6YuZyR5.pdf",
+    "lastAttempt": "Resmî ilan ekindeki başvuru süresi 25 Eylül 2026 tarihinde sona erdi."
   },
   "https://www.kop.gov.tr/haber/mevlana-kalkinma-ajansi-mevka-personel-alim-ilani": {
     "status": "closed",
@@ -8744,11 +8744,11 @@
     "lastAttempt": "Süre uzatımı duyurusunda son başvuru 8 Nisan 2026 olarak güncellendi."
   },
   "https://www.kop.gov.tr/haber/dogu-marmara-kalkinma-ajansi-marka-personel-alim-ilani": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T12:07:06Z",
-    "evidence": "https://www.kop.gov.tr/haber/dogu-marmara-kalkinma-ajansi-marka-personel-alim-ilani",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "status": "closed",
+    "reason": "Resmî ilan ekindeki başvuru süresi 2 Mart 2026 tarihinde sona erdi.",
+    "checkedAt": "2026-12-19T05:07:50Z",
+    "evidence": "https://www.kop.gov.tr/storage/attachments/OdeG9rlwoXUw0iALKzqlXtlyhE1kAz57UfpTE1Qm.pdf",
+    "lastAttempt": "Resmî ilan ekindeki başvuru süresi 2 Mart 2026 tarihinde sona erdi."
   },
   "https://www.kop.gov.tr/haber/dogu-akdeniz-kalkinma-ajansi-personel-alim-ilani": {
     "status": "closed",
@@ -8758,11 +8758,11 @@
     "lastAttempt": "Kurum duyurusunda başvuru dönemi 19 Ocak–1 Şubat 2026."
   },
   "https://www.kop.gov.tr/haber/bursa-eskisehir-bilecik-kalkinma-ajansi-personel-alim-ilani": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T12:07:06Z",
-    "evidence": "https://www.kop.gov.tr/haber/bursa-eskisehir-bilecik-kalkinma-ajansi-personel-alim-ilani",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "status": "closed",
+    "reason": "Resmî ilan ekindeki başvuru süresi 25 Kasım 2025 tarihinde sona erdi.",
+    "checkedAt": "2026-12-19T05:07:50Z",
+    "evidence": "https://www.kop.gov.tr/storage/attachments/PKMKn5715FAyxt6VDeSYPLMFBc8kCEuCD1U8FwtP.pdf",
+    "lastAttempt": "Resmî ilan ekindeki başvuru süresi 25 Kasım 2025 tarihinde sona erdi."
   },
   "https://www.koski.gov.tr/duyuru/koski-genel-mudurlugu-memur-alim-sinav-sonuclari-2023-03-24-37": {
     "status": "closed",
@@ -24402,5 +24402,12 @@
     "reason": "Başvurular 6 Aralık’ta kapandı. 21–29 Aralık tarihleri sözlü sınav içindir.",
     "lastAttempt": "Başvurular 6 Aralık’ta kapandı. 21–29 Aralık tarihleri sözlü sınav içindir.",
     "evidence": "https://atk.gov.tr/haber14.12.26.html"
+  },
+  "https://ika.org.tr/duyuru/t-c-ipekyolu-kalkinma-ajansi-personel-alim-ilani/935": {
+    "status": "ineligible",
+    "checkedAt": "2026-12-19T05:07:50Z",
+    "reason": "6–20 Ocak 2027 başvurularında uzman ve büro görevlisi kadrolarının her ikisi için lisans mezuniyeti gerekiyor.",
+    "lastAttempt": "6–20 Ocak 2027 başvurularında uzman ve büro görevlisi kadrolarının her ikisi için lisans mezuniyeti gerekiyor.",
+    "evidence": "https://ika.org.tr/assets/user_files/Tam%20Metin.pdf"
   }
 }
