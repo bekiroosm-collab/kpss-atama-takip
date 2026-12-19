@@ -5195,9 +5195,9 @@
   "https://www.dap.gov.tr/duyuru/dicle-kalkinma-ajansi-dika-personel-alim-ilani-2016/": {
     "status": "pending",
     "reason": "Kurumun bu adresteki metnine erişilemedi. Sonraki kontrolde yeniden denenecek.",
-    "checkedAt": "2026-12-17T01:08:08Z",
+    "checkedAt": "2026-12-19T18:08:02Z",
     "evidence": "https://www.dap.gov.tr/duyuru/dicle-kalkinma-ajansi-dika-personel-alim-ilani-2016/",
-    "lastAttempt": "Kaynak yeniden sorgulandı. Önceki incelemede eksik kalan şartlar ve tarihler doğrulanamadı."
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
   },
   "https://www.dokap.gov.tr/duyurular/tc-dicle-kalkinma-ajansi-personel-alim-ilani/650/Detay": {
     "status": "ineligible",
@@ -5223,9 +5223,9 @@
   "https://www.dokap.gov.tr/duyurular/tc-bati-akdeniz-kalkinma-ajansi-baka-personel-alim-ilani/643/Detay": {
     "status": "pending",
     "reason": "Bu sayfadan açık P94 kadrosu ile başvuru dönemi birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-17T01:08:08Z",
+    "checkedAt": "2026-12-19T18:08:02Z",
     "evidence": "https://www.dokap.gov.tr/duyurular/tc-bati-akdeniz-kalkinma-ajansi-baka-personel-alim-ilani/643/Detay",
-    "lastAttempt": "Kaynak yeniden sorgulandı. Önceki incelemede eksik kalan şartlar ve tarihler doğrulanamadı."
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
   },
   "https://www.dokap.gov.tr/duyurular/dogu-marmara-kalkinma-ajansi-personel-alim-ilani/642/Detay": {
     "status": "closed",
@@ -7315,16 +7315,16 @@
   "https://www.karacadag.gov.tr/duyuru/27463/mevlana-kalkinma-ajansi-personel-alim-ilani/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-18T02:08:09Z",
+    "checkedAt": "2026-12-19T18:08:02Z",
     "evidence": "https://www.karacadag.gov.tr/duyuru/27463/mevlana-kalkinma-ajansi-personel-alim-ilani/",
-    "lastAttempt": "Resmî duyuru bağlantısı yeniden kontrol edildi. Güncel P94 başvurusu teyit edilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
   },
   "https://www.karacadag.gov.tr/duyuru/27461/t-c-firat-kalkinma-ajansi-personel-alim-ilani/": {
     "status": "pending",
     "reason": "Asıl ilanda son başvuru 18 Mart 2026. Ayrı süre uzatımı duyurusunun son tarihi doğrulanamadı.",
     "evidence": "https://www.karacadag.gov.tr/duyuru/27461/t-c-firat-kalkinma-ajansi-personel-alim-ilani/",
-    "checkedAt": "2026-12-18T02:08:09Z",
-    "lastAttempt": "Resmî duyuru bağlantısı yeniden kontrol edildi. Güncel P94 başvurusu teyit edilemedi."
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
   },
   "https://www.karacadag.gov.tr/duyuru/27460/tc-bati-akdeniz-kalkinma-ajansi-baka-personel-alim-ilani/": {
     "status": "closed",
@@ -7343,30 +7343,30 @@
   "https://www.karacadag.gov.tr/duyuru/27455/guney-marmara-kalkinma-ajansi-personel-alim-ilani/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-18T02:08:09Z",
+    "checkedAt": "2026-12-19T18:08:02Z",
     "evidence": "https://www.karacadag.gov.tr/duyuru/27455/guney-marmara-kalkinma-ajansi-personel-alim-ilani/",
-    "lastAttempt": "Resmî duyuru bağlantısı yeniden kontrol edildi. Güncel P94 başvurusu teyit edilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
   },
   "https://www.karacadag.gov.tr/duyuru/27454/tc-serhat-kalkinma-ajansi-serka-personel-alim-ilani/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-18T02:08:09Z",
+    "checkedAt": "2026-12-19T18:08:02Z",
     "evidence": "https://www.karacadag.gov.tr/duyuru/27454/tc-serhat-kalkinma-ajansi-serka-personel-alim-ilani/",
-    "lastAttempt": "Resmî duyuru bağlantısı yeniden kontrol edildi. Güncel P94 başvurusu teyit edilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
   },
   "https://www.karacadag.gov.tr/duyuru/27452/cukurova-kalkinma-ajansi-personel-alim-ilani/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-18T02:08:09Z",
+    "checkedAt": "2026-12-19T18:08:02Z",
     "evidence": "https://www.karacadag.gov.tr/duyuru/27452/cukurova-kalkinma-ajansi-personel-alim-ilani/",
-    "lastAttempt": "Resmî duyuru bağlantısı yeniden kontrol edildi. Güncel P94 başvurusu teyit edilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
   },
   "https://www.karacadag.gov.tr/duyuru/27453/dogu-akdeniz-kalkinma-ajansi-personel-alim-ilani/": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-18T02:08:09Z",
+    "checkedAt": "2026-12-19T18:08:02Z",
     "evidence": "https://www.karacadag.gov.tr/duyuru/27453/dogu-akdeniz-kalkinma-ajansi-personel-alim-ilani/",
-    "lastAttempt": "Resmî duyuru bağlantısı yeniden kontrol edildi. Güncel P94 başvurusu teyit edilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
   },
   "https://www.karacadag.gov.tr/duyuru/27451/guney-ege-kalkinma-ajansi-personel-giris-sinavi-ilani/": {
     "status": "ineligible",
@@ -8697,9 +8697,9 @@
   "https://www.kop.gov.tr/haber/dicle-kalkinma-ajansi-personel-alim-ilani-1": {
     "status": "pending",
     "reason": "Dicle Kalkınma Ajansının dört uzman duyurusu bulundu. KOP ekinden başvuru takvimi doğrulanamadı.",
-    "checkedAt": "2026-12-19T05:07:50Z",
+    "checkedAt": "2026-12-19T18:08:02Z",
     "evidence": "https://www.dika.org.tr/duyuru/ajansimiza-dort-uzman-personel-alimi/322",
-    "lastAttempt": "Dicle Kalkınma Ajansının dört uzman duyurusu bulundu. KOP ekinden başvuru takvimi doğrulanamadı."
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
   },
   "https://www.kop.gov.tr/haber/zafer-kalkinma-ajansi-personel-alim-ilani": {
     "status": "closed",
@@ -11281,17 +11281,17 @@
   },
   "https://www.serka.gov.tr/duyuru/duyurular-bursa-eskisehir-bilecik-kalkinma-ajansi-personel-alim-ilani/2965": {
     "status": "pending",
-    "checkedAt": "2026-12-13T14:07:39Z",
+    "checkedAt": "2026-12-19T18:08:02Z",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
     "evidence": "https://www.serka.gov.tr/duyuru/duyurular-bursa-eskisehir-bilecik-kalkinma-ajansi-personel-alim-ilani/2965",
-    "lastAttempt": "Bağlantı yeniden incelendi. Açık P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
   },
   "https://www.serka.gov.tr/duyuru/duyurular-t-c-kuzey-anadolu-kalkinma-ajansi-personel-alim-ilani/2961": {
     "status": "pending",
-    "checkedAt": "2026-12-13T14:07:39Z",
+    "checkedAt": "2026-12-19T18:08:02Z",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
     "evidence": "https://www.serka.gov.tr/duyuru/duyurular-t-c-kuzey-anadolu-kalkinma-ajansi-personel-alim-ilani/2961",
-    "lastAttempt": "Bağlantı yeniden incelendi. Açık P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Resmî sayfanın ilan içeriğine erişilemedi."
   },
   "https://spk.gov.tr/data/6aabe4168f95db07100fd7ff/SPK Meslek Personel Yardımcılığı  İlan Metni 2026.pdf": {
     "status": "closed",
@@ -20609,10 +20609,10 @@
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-20.pdf": {
     "status": "verified",
-    "checkedAt": "2026-12-19T17:07:36Z",
+    "checkedAt": "2026-12-19T18:08:02Z",
     "reason": "Kurumun üç sayfalık ilan metni ve kadro tablosu incelendi. 4 ve 5 numaralı pozisyonlar 2026 P94 en az 60 istiyor.",
     "evidence": "https://kamuilantakip.com/belge/3736",
-    "lastAttempt": "PDF açıldı. Görsel tablonun tamamı metinden okunamadı."
+    "lastAttempt": "PDF açıldı. Görsel tabloların tamamı metinden okunamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-21.pdf": {
     "status": "reviewed",
@@ -21231,10 +21231,10 @@
   },
   "https://www.gerede.bel.tr/duyuru/1/72/2026-yili-zabita-memuru-alim-ilani": {
     "status": "verified",
-    "checkedAt": "2026-12-19T17:07:36Z",
+    "checkedAt": "2026-12-19T18:08:02Z",
     "reason": "Belediyenin kadro tablosu 1 zabıta memuru için 2026 P94 türünde en az 70 puan istiyor. Şahsen başvuru 6–8 Ocak 2027.",
     "evidence": "https://www.gerede.bel.tr/duyuru/1/72/2026-yili-zabita-memuru-alim-ilani",
-    "lastAttempt": "Resmî bağlantı açıldı. Okunabilen bölümde akışa işlenecek yeni bilgi doğrulanamadı."
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
   },
   "https://ikcu.edu.tr/Haber/21342": {
     "status": "ineligible",
@@ -22127,8 +22127,8 @@
     "status": "verified",
     "reason": "2–6 numaralı beş pozisyonda sekiz P94 kontenjanı. Elektronik başvuru 23 Aralık saat 13.00, şahsen belge teslimi 25 Aralık saat 17.00.",
     "evidence": "https://cdn.munzur.edu.tr/www/media/sozlesmeli-personel-alim-ilani.pdf",
-    "checkedAt": "2026-12-19T17:07:36Z",
-    "lastAttempt": "Resmî bağlantı açıldı. Okunabilen bölümde akışa işlenecek yeni bilgi doğrulanamadı."
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-13.pdf": {
     "status": "verified",
@@ -22138,17 +22138,17 @@
   },
   "https://personel.sivas.edu.tr/uploads/announcements/attachments/c76f7deb2625725134cdfc992a16dafc.pdf": {
     "status": "verified",
-    "checkedAt": "2026-12-19T17:07:36Z",
+    "checkedAt": "2026-12-19T18:08:02Z",
     "evidence": "https://personel.sivas.edu.tr/uploads/announcements/attachments/c76f7deb2625725134cdfc992a16dafc.pdf",
     "reason": "TS1 ve TS2 pozisyonlarının her biri bir erkek teknisyen için. 2026 P94 alt sınırı 60. İki kadro da akışta mevcut.",
-    "lastAttempt": "Resmî bağlantı açıldı. Okunabilen bölümde akışa işlenecek yeni bilgi doğrulanamadı."
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-16.pdf": {
     "status": "verified",
-    "checkedAt": "2026-12-19T17:07:36Z",
+    "checkedAt": "2026-12-19T18:08:02Z",
     "evidence": "https://api.kadrobul.com/api/v1/postings/2020/source-document",
     "reason": "Rektörlük ilanının PDF kopyasında bir hasta bakımı ve temizliği destek personeli ve iki makine bakım onarım teknisyeni doğrulandı. Çevrim içi başvurudan sonra 25 Aralık saat 17.00’ye kadar şahsen belge teslimi gerekiyor. Resmî Gazete ekine doğrudan erişilemedi.",
-    "lastAttempt": "PDF açıldı. Görsel tablonun tamamı metinden okunamadı."
+    "lastAttempt": "PDF açıldı. Görsel tabloların tamamı metinden okunamadı."
   },
   "https://www.aile.gov.tr/media/5lcdki1s/2026-aralik-doenemi-tercih-kilavuzu.pdf": {
     "status": "ineligible",
@@ -22158,10 +22158,10 @@
   },
   "https://depo.btu.edu.tr/img/duyurular/1796886161_a45871d433d8e9280c9e.pdf": {
     "status": "verified",
-    "checkedAt": "2026-12-19T17:07:36Z",
+    "checkedAt": "2026-12-19T18:08:02Z",
     "evidence": "https://depo.btu.edu.tr/img/duyurular/1796886161_a45871d433d8e9280c9e.pdf",
     "reason": "Üniversitenin ilan tablosu 2026/3-1 kodlu iki kadın destek personeli için 2026 P94 en az 70 puan, 10–28 Aralık başvuru aralığı ve saat 13.00 kapanışını doğruluyor.",
-    "lastAttempt": "Resmî bağlantı açıldı. Okunabilen bölümde akışa işlenecek yeni bilgi doğrulanamadı."
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
   },
   "https://www.bozkoy.bel.tr/uploads/files/BOZK%C3%96Y%20BELED%C4%B0YE%20BA%C5%9EKANLI%C4%9EINA%20%C4%B0LK%20DEFA%20ATANMAK%20%C3%9CZERE%20ZABITA%20MEMURU%20ALIM%20%C4%B0LANI.pdf": {
     "checkedAt": "2026-12-10T20:07:51Z",
@@ -22329,9 +22329,9 @@
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-15.pdf": {
     "status": "verified",
     "reason": "D01 için 3 kişilik P94 alımı açık. Yaş şartındaki kaynak farkı ilan koşullarına işlendi.",
-    "checkedAt": "2026-12-19T17:07:36Z",
+    "checkedAt": "2026-12-19T18:08:02Z",
     "evidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-15.pdf",
-    "lastAttempt": "PDF açıldı. Görsel tablonun tamamı metinden okunamadı."
+    "lastAttempt": "PDF açıldı. Görsel tabloların tamamı metinden okunamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-13.pdf": {
     "status": "ineligible",
@@ -22574,8 +22574,8 @@
     "status": "pending",
     "reason": "İlanın açık olduğu ve ortaöğretim P94 kabul ettiği birlikte doğrulanamadı.",
     "evidence": "https://www.foca.bel.tr/guncel/duyurular/kurum-disi-isci-alim-ilani",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "lastAttempt": "Kaynak yeniden sorgulandı. Önceki belirsizliği giderecek ilan ve ek doğrulaması tamamlanamadı."
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
   },
   "https://gaziantep.bel.tr/tr/haberler/gaziantep-buyuksehirden-egitimde-dijital-donusum-hamlesi": {
     "status": "pending",
@@ -22623,8 +22623,8 @@
     "status": "verified",
     "reason": "15. alt ilanda üç ortaöğretim temizlik görevlisi için 2026 P94 en az 50 ve belirtilen lise alanlarından mezuniyet aranıyor.",
     "evidence": "https://kariyerkapisi.gov.tr/Ups/Evraklar/tob111226-nitelik.pdf",
-    "checkedAt": "2026-12-19T17:07:36Z",
-    "lastAttempt": "Resmî bağlantı açıldı. Okunabilen bölümde akışa işlenecek yeni bilgi doğrulanamadı."
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
   },
   "https://kariyerkapisi.gov.tr/Ups/Evraklar/tob111226-kontenjan.pdf": {
     "status": "verified",
@@ -22981,14 +22981,15 @@
   "https://www.tavsanli.bel.tr/isbasvuru2026/": {
     "status": "pending",
     "reason": "Resmî sayfanın içeriği alınamadı. Sonraki kontrolde kurumun ilanı ve ekleri yeniden aranacak.",
-    "checkedAt": "2026-12-16T19:10:04Z",
-    "lastAttempt": "Resmî sayfanın içeriği alınamadı. Sonraki kontrolde kurumun ilanı ve ekleri yeniden aranacak."
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "lastAttempt": "Resmî sayfanın ilan içeriğine erişilemedi."
   },
   "https://kudaka.gov.tr/duyuru/t-c-ankara-kalkinma-ajansi-personel-alim-ilani/274": {
-    "status": "pending",
-    "reason": "İlan sayfası erişim denetimi gösterdi. Ankara Kalkınma Ajansı ilanının şartları doğrulanamadı.",
-    "checkedAt": "2026-12-19T03:07:38Z",
-    "lastAttempt": "İlan sayfası erişim denetimi gösterdi. Ankara Kalkınma Ajansı ilanının şartları doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Uzman ve büro görevlisi için lisans mezuniyeti aranıyor.",
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "lastAttempt": "Uzman ve büro görevlisi için lisans mezuniyeti aranıyor.",
+    "evidence": "https://www.ankaraka.org.tr/sites/default/files/article-documents/ankara-kalkinma-ajansi-personel-alim-ilani-2026.pdf#page=3"
   },
   "https://www.manisa.bel.tr/Duyurular/3396_zabita-dairesi-baskanligi-ilanen-tebligat.aspx": {
     "status": "pending",
@@ -23367,32 +23368,32 @@
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-4.pdf": {
     "status": "verified",
     "reason": "Resmî Gazete kadro tablosu, özel şartlar ve başvuru tarihleri doğrulandı. İlgili P94 pozisyonları akışta.",
-    "checkedAt": "2026-12-19T17:07:36Z",
-    "lastAttempt": "Resmî bağlantı açıldı. Okunabilen bölümde akışa işlenecek yeni bilgi doğrulanamadı."
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-7.pdf": {
     "status": "verified",
     "reason": "Resmî Gazete kadro tablosu, özel şartlar ve başvuru tarihleri doğrulandı. İlgili P94 pozisyonları akışta.",
-    "checkedAt": "2026-12-19T17:07:36Z",
-    "lastAttempt": "Resmî bağlantı açıldı. Okunabilen bölümde akışa işlenecek yeni bilgi doğrulanamadı."
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-8.pdf": {
     "status": "verified",
     "reason": "Resmî Gazete kadro tablosu, özel şartlar ve başvuru tarihleri doğrulandı. İlgili P94 pozisyonları akışta.",
-    "checkedAt": "2026-12-19T17:07:36Z",
-    "lastAttempt": "Resmî bağlantı açıldı. Okunabilen bölümde akışa işlenecek yeni bilgi doğrulanamadı."
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-14.pdf": {
     "status": "verified",
     "reason": "Resmî Gazete kadro tablosu, özel şartlar ve başvuru tarihleri doğrulandı. İlgili P94 pozisyonları akışta.",
-    "checkedAt": "2026-12-19T17:07:36Z",
-    "lastAttempt": "Resmî bağlantı açıldı. Okunabilen bölümde akışa işlenecek yeni bilgi doğrulanamadı."
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-1.pdf": {
     "status": "verified",
     "reason": "Siber Güvenlik Başkanlığı için 2026 P94 en az 60 puanla 188 kontenjan doğrulandı. İl ve kadro dağılımı, teknisyen mezuniyet dalları, güvenlik grupları ve destek personeli şartları akışta düzeltildi.",
-    "checkedAt": "2026-12-19T17:07:36Z",
-    "lastAttempt": "PDF açıldı. Görsel tablonun tamamı metinden okunamadı.",
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "lastAttempt": "PDF açıldı. Görsel tabloların tamamı metinden okunamadı.",
     "evidence": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214.pdf#page=76"
   },
   "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-1.pdf": {
@@ -23852,10 +23853,10 @@
   },
   "https://dokuman.osym.gov.tr/web/2026/12/tablo-1ortaogretim-mezunlarinin-tercihleri-arasinda-gosterebilecegi-kadro-ve-pozisyonlar-wc0ydr-16151005.pdf": {
     "status": "verified",
-    "checkedAt": "2026-12-19T17:07:36Z",
+    "checkedAt": "2026-12-19T18:08:02Z",
     "evidence": "https://dokuman.osym.gov.tr/web/2026/12/tablo-1ortaogretim-mezunlarinin-tercihleri-arasinda-gosterebilecegi-kadro-ve-pozisyonlar-wc0ydr-16151005.pdf",
     "reason": "KPSS-2026/2 Tablo 1’deki 184 tercih kodunun tümü akışta yer alıyor. Her kodun kontenjanı ve nitelik kodları resmî satırla eşleşti.",
-    "lastAttempt": "Resmî bağlantı açıldı. Okunabilen bölümde akışa işlenecek yeni bilgi doğrulanamadı."
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
   },
   "https://www.haymana.bel.tr/duyurular/isci-alimi-mulakat-tarihi-duyurusu": {
     "status": "ineligible",
@@ -23896,8 +23897,8 @@
     "status": "verified",
     "reason": "Belediyenin 2027 ilanındaki 1 ve 2 numaralı satırlar 2026 P94 için en az 65 puan, 9 erkek ve 2 kadın kontenjanı gösteriyor. Şahsen başvuru 15–19 Mart 2027.",
     "evidence": "https://kadikoyapi.kadikoy.bel.tr/ea02b30bc3ee4bdc87c02d0bfb7747fb.pdf",
-    "checkedAt": "2026-12-19T17:07:36Z",
-    "lastAttempt": "Resmî bağlantı açıldı. Okunabilen bölümde akışa işlenecek yeni bilgi doğrulanamadı."
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
   },
   "https://www.kadikoy.bel.tr/tr/duyuru-detay/2027-yili-zabita-memuru-alim-ilani-1506": {
     "status": "verified",
@@ -24633,5 +24634,91 @@
     "reason": "Siber Güvenlik Başkanlığı için 2026 P94 en az 60 puanla 188 kontenjan doğrulandı. İl ve kadro dağılımı, teknisyen mezuniyet dalları, güvenlik grupları ve destek personeli şartları akışta düzeltildi.",
     "lastAttempt": "Siber Güvenlik Başkanlığı için 2026 P94 en az 60 puanla 188 kontenjan doğrulandı. İl ve kadro dağılımı, teknisyen mezuniyet dalları, güvenlik grupları ve destek personeli şartları akışta düzeltildi.",
     "evidence": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214.pdf#page=76"
+  },
+  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-9.pdf": {
+    "status": "pending",
+    "reason": "İlan şartları doğrulanamadı.",
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "lastAttempt": "Resmî bağlantı yeniden açıldı. Okunabilen bölümde akışı değiştirecek bilgi doğrulanamadı."
+  },
+  "https://bakircay.edu.tr/duyuru-haber.aspx?type=0&id=815": {
+    "status": "closed",
+    "reason": "İkinci yedek adayların evrak teslim süresi 15 Aralık’ta sona erdi.",
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "evidence": "https://www.bakircay.edu.tr/duyuru-haber.aspx?id=815&type=0",
+    "lastAttempt": "İkinci yedek adayların evrak teslim süresi 15 Aralık’ta sona erdi."
+  },
+  "https://bakircay.edu.tr/duyuru-haber.aspx?type=0&id=719": {
+    "status": "closed",
+    "reason": "Birinci yedek adayların evrak teslim süresi 27 Kasım’da sona erdi.",
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "evidence": "https://www.bakircay.edu.tr/duyuru-haber.aspx?id=719&type=0",
+    "lastAttempt": "Birinci yedek adayların evrak teslim süresi 27 Kasım’da sona erdi."
+  },
+  "https://bakircay.edu.tr/duyuru-haber.aspx?type=0&id=655": {
+    "status": "ineligible",
+    "reason": "28 Eylül alımının yerleştirme sonuçları.",
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "evidence": "https://www.bakircay.edu.tr/duyuru-haber.aspx?id=655&type=0",
+    "lastAttempt": "28 Eylül alımının yerleştirme sonuçları."
+  },
+  "https://bakircay.edu.tr/duyuru-haber.aspx?type=0&id=569": {
+    "status": "ineligible",
+    "reason": "Duyuru, İşgücü Uyum Programına başvuranlardan istenen belgeler hakkında.",
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "evidence": "https://www.bakircay.edu.tr/duyuru-haber.aspx?id=569&type=0",
+    "lastAttempt": "Duyuru, İşgücü Uyum Programına başvuranlardan istenen belgeler hakkında."
+  },
+  "https://bakircay.edu.tr/duyuru-haber.aspx?type=0&id=565": {
+    "status": "closed",
+    "reason": "İşgücü Uyum Programı başvuruları 5 Ekim’de kapandı.",
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "evidence": "https://www.bakircay.edu.tr/duyuru-haber.aspx?id=565&type=0",
+    "lastAttempt": "İşgücü Uyum Programı başvuruları 5 Ekim’de kapandı."
+  },
+  "https://bakircay.edu.tr/duyuru-haber.aspx?type=0&id=542": {
+    "status": "closed",
+    "reason": "28 Eylül alımı sonuçlandı. Üniversite ikinci yedek çağrısını yayımladı.",
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "evidence": "https://www.bakircay.edu.tr/duyuru-haber.aspx?id=815&type=0",
+    "lastAttempt": "28 Eylül alımı sonuçlandı. Üniversite ikinci yedek çağrısını yayımladı."
+  },
+  "https://www.karacadag.gov.tr/duyuru/27510/tc-ipekyolu-kalkinma-ajansi-personel-alim-ilani/": {
+    "status": "ineligible",
+    "reason": "Büro görevlisi dâhil lisans mezuniyeti aranıyor.",
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "evidence": "https://kop.gov.tr/storage/attachments/tPDFopEPXfKbelrJaGsRu7xGShXcRMORwOASb3my.pdf#page=3",
+    "lastAttempt": "Büro görevlisi dâhil lisans mezuniyeti aranıyor."
+  },
+  "https://www.karacadag.gov.tr/duyuru/27509/ankara-kalkinma-ajansi-personel-alim-ilani/": {
+    "status": "ineligible",
+    "reason": "Uzman ve büro görevlisi için lisans mezuniyeti aranıyor.",
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "evidence": "https://www.ankaraka.org.tr/sites/default/files/article-documents/ankara-kalkinma-ajansi-personel-alim-ilani-2026.pdf#page=3",
+    "lastAttempt": "Uzman ve büro görevlisi için lisans mezuniyeti aranıyor."
+  },
+  "https://www.ktu.edu.tr/personel/duyuru/04092026-tarihli-4-b-sozlesmeli-personel-alim-ilanina-iliskin-yedek-adaylara-duyuru-sg": {
+    "status": "ineligible",
+    "reason": "4 Eylül alımının yedek adaylarına duyuru.",
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "lastAttempt": "4 Eylül alımının yedek adaylarına duyuru."
+  },
+  "https://kmu.edu.tr/personel/duyuru/60080/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
+    "status": "ineligible",
+    "reason": "18 Aralık duyurusu yalnızca yedek adaylara yönelik.",
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "lastAttempt": "18 Aralık duyurusu yalnızca yedek adaylara yönelik."
+  },
+  "https://kku.edu.tr/Anasayfa/Duyuru/Index/40340": {
+    "status": "ineligible",
+    "reason": "Dördüncü yedek aday listesi açıklandı.",
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "lastAttempt": "Dördüncü yedek aday listesi açıklandı."
+  },
+  "https://www.isu.gov.tr/content/mufettis-yardimciligi-giris-sinavi-sonucu": {
+    "status": "ineligible",
+    "reason": "Müfettiş yardımcılığı giriş sınavı sonucu.",
+    "checkedAt": "2026-12-19T18:08:02Z",
+    "lastAttempt": "Müfettiş yardımcılığı giriş sınavı sonucu."
   }
 }
