@@ -9344,9 +9344,9 @@
   "https://www.manisa.bel.tr/Duyurular/3373_zabita-dairesi-baskanligi-ilanen-teblig-listesi.aspx": {
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T12:07:06Z",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "evidence": "https://www.manisa.bel.tr/Duyurular/3373_zabita-dairesi-baskanligi-ilanen-teblig-listesi.aspx",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://www.artuklu.edu.tr/tr/personel-daire-baskanligi/ihaleler/personel-daire-baskanligi-dogrudan-temin-malzeme-alim-ilani": {
     "status": "ineligible",
@@ -9454,8 +9454,8 @@
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
     "evidence": "https://www.millisaraylar.gov.tr/Kurumsal/PersonelAlimDuyuru",
-    "checkedAt": "2026-12-13T12:07:06Z",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "checkedAt": "2026-12-19T13:07:38Z",
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://msgsu.edu.tr/genel-duyurular/sozlesmeli-canli-model-alim-ilani-2/": {
     "status": "closed",
@@ -9553,32 +9553,32 @@
     "lastAttempt": "17651 numaralı İşgücü Uyum Programı duyurusu. İlan program katılımcılarına yönelik."
   },
   "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20023975&MevzuatTur=21&MevzuatTertip=5": {
-    "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "status": "ineligible",
+    "reason": "Mevzuat Bilgi Sistemindeki düzenleme sayfası.",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "evidence": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20023975&MevzuatTur=21&MevzuatTertip=5",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Mevzuat Bilgi Sistemindeki düzenleme sayfası."
   },
   "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=21&MevzuatNo=715754&MevzuatTertip=5": {
-    "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "status": "ineligible",
+    "reason": "Sözleşmeli personel istihdamına ilişkin mevzuat metni.",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "evidence": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=21&MevzuatNo=715754&MevzuatTertip=5",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Sözleşmeli personel istihdamına ilişkin mevzuat metni."
   },
   "https://muweb.mu.edu.tr/Newfiles/16/16/441c6f10-7878-4653-afbc-9954d2cc5c9c.pdf": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "status": "ineligible",
+    "reason": "Muğla Sıtkı Koçman Üniversitesi Senatosunun emeklilik yaşına ulaşan öğretim üyelerine ilişkin kararı.",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "evidence": "https://muweb.mu.edu.tr/Newfiles/16/16/441c6f10-7878-4653-afbc-9954d2cc5c9c.pdf",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Muğla Sıtkı Koçman Üniversitesi Senatosunun emeklilik yaşına ulaşan öğretim üyelerine ilişkin kararı."
   },
   "https://www.yok.gov.tr/documents/documents/68ecae6161bdd.pdf": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "evidence": "https://www.yok.gov.tr/documents/documents/68ecae6161bdd.pdf",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://personel.mu.edu.tr/tr/duyuru/17_08_2026-tarihli-sozlesmeli-personel-4b-alim-ilani-17_11_2026-tarihli-yedek-aday-cagri-duyurusu4-78650": {
     "status": "ineligible",
@@ -9610,9 +9610,9 @@
   "https://www.nallihan.bel.tr/duyurular/ba77e7e3-4d73-48cd-a658-1654c9556a31": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "evidence": "https://www.nallihan.bel.tr/duyurular/ba77e7e3-4d73-48cd-a658-1654c9556a31",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://narlidere.bel.tr/DuyuruDetay/2183/memur-personelden-zabita-memurlugu-unvan-degisikligi-sinavinda-basarili-olanlarin-duyurulmasi": {
     "status": "ineligible",
@@ -9691,9 +9691,9 @@
   "https://soft.ohu.edu.tr/basvuru/IstihdamBasvuruGiris": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "evidence": "https://soft.ohu.edu.tr/basvuru/IstihdamBasvuruGiris",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://www.ohu.edu.tr/personel/duyuru/96837": {
     "status": "ineligible",
@@ -9843,11 +9843,11 @@
     "checkedAt": "2026-11-20T19:16:11Z"
   },
   "https://www.osym.gov.tr/2026-teknik-ogretmenler-icin-muhendislik-tamamlama-programlari-tercih-kilavuzu": {
-    "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "status": "ineligible",
+    "reason": "ÖSYM teknik öğretmenler için mühendislik tamamlama programı tercih kılavuzu.",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "evidence": "https://www.osym.gov.tr/2026-teknik-ogretmenler-icin-muhendislik-tamamlama-programlari-tercih-kilavuzu",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "ÖSYM teknik öğretmenler için mühendislik tamamlama programı tercih kılavuzu."
   },
   "https://www.osym.gov.tr/2026-ozyes-tercih-islemleri-tercih-kilavuzu": {
     "status": "ineligible",
@@ -10082,11 +10082,11 @@
     "lastAttempt": "Başvuru dönemi 12–26 Ocak 2026 tarihinde tamamlandı."
   },
   "https://www.onikisubat.bel.tr/Duyurular/DuyuruDetay/43": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "status": "ineligible",
+    "reason": "Onikişubat Belediyesinin tehlikeli yapıya ilişkin tebligatı.",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "evidence": "https://www.onikisubat.bel.tr/Duyurular/DuyuruDetay/43",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Onikişubat Belediyesinin tehlikeli yapıya ilişkin tebligatı."
   },
   "https://www.ordu.bel.tr/haber/buyuksehir-zabitasindan-kacak-et-operasyonu-49375": {
     "status": "ineligible",
@@ -10225,11 +10225,11 @@
     "reason": "Duyuru, daha önce başvurmuş adayların sınav, değerlendirme veya yerleştirme aşamasına ilişkin."
   },
   "https://www.palu.bel.tr/sayfa/zabita-islemleri": {
-    "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "checkedAt": "2026-12-19T13:07:38Z",
+    "reason": "Palu Belediyesinin zabıta işlemleri hizmet sayfası.",
     "evidence": "https://www.palu.bel.tr/sayfa/zabita-islemleri",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Palu Belediyesinin zabıta işlemleri hizmet sayfası."
   },
   "https://www.palu.bel.tr/duyuru/2024-yili-palu-belediye-baskanligi-vhki-memur-alimi-sinav-sonuc-listesi": {
     "status": "closed",
@@ -10237,18 +10237,18 @@
     "reason": "Duyuru, daha önce başvurmuş adayların sınav, değerlendirme veya yerleştirme aşamasına ilişkin."
   },
   "https://www.palu.bel.tr/duyuru/memur-alimi-muracaat-belgeleri": {
-    "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
-    "reason": "Belediyenin ilan sayfasından bu kontrolde güncel başvuru tarihleri ve kadro tablosu okunamadı.",
+    "status": "ineligible",
+    "checkedAt": "2026-12-19T13:07:38Z",
+    "reason": "Palu Belediyesinin boş müracaat formu. Tek başına güncel kadro veya başvuru takvimi yayımlamıyor.",
     "evidence": "https://www.palu.bel.tr/duyuru/memur-alimi-muracaat-belgeleri",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Palu Belediyesinin boş müracaat formu. Tek başına güncel kadro veya başvuru takvimi yayımlamıyor."
   },
   "https://www.payas.bel.tr/sayfa.php?idno=12": {
     "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
     "evidence": "https://www.payas.bel.tr/sayfa.php?idno=12",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://www.polatli.bel.tr/haberler/baskan-yildizkaya-zabita-teskilatimizin-200-kurulus-yil-donumu-kutlu-olsun": {
     "status": "ineligible",
@@ -10294,10 +10294,10 @@
   },
   "https://www.rekabet.gov.tr/tr/Sayfa/Kurumsal/insan-kaynaklari/meslek-personeli-giris-sinavi-ve-eski-donem-sinav-sorulari": {
     "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.rekabet.gov.tr/tr/Sayfa/Kurumsal/insan-kaynaklari/meslek-personeli-giris-sinavi-ve-eski-donem-sinav-sorulari",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://www.reyhanli.bel.tr/haber/kasap-denetimleri": {
     "status": "ineligible",
@@ -10308,17 +10308,17 @@
   },
   "https://www.reyhanli.bel.tr/duyuru/reyhanli-belediye-baskanligi-ilk-defa-atanmak-uzere-sozlesmeli-personel-alimi-kesin-sinav-sonuc-ilani": {
     "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "reason": "Kurum bağlantısının içeriği bu kontrolde okunamadı.",
     "evidence": "https://www.reyhanli.bel.tr/duyuru/reyhanli-belediye-baskanligi-ilk-defa-atanmak-uzere-sozlesmeli-personel-alimi-kesin-sinav-sonuc-ilani",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://www.reyhanli.bel.tr/duyuru/reyhanli-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-veteriner-hekim-alim-ilani-sonuclari": {
     "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.reyhanli.bel.tr/duyuru/reyhanli-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-veteriner-hekim-alim-ilani-sonuclari",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://www.reyhanli.bel.tr/ilan/reyhanli-belediye-baskanligi-ilk-defa-atanmak-uzere-sozlesmeli-personel-alimi-sozlu-sinava-girmeye-hak-kazanan-adaylarin-listesi": {
     "status": "closed",
@@ -10327,31 +10327,31 @@
   },
   "https://www.reyhanli.bel.tr/ilan/reyhanli-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani": {
     "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "reason": "Belediyenin ilan sayfasından bu kontrolde güncel başvuru tarihleri ve kadro tablosu okunamadı.",
     "evidence": "https://www.reyhanli.bel.tr/ilan/reyhanli-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://www.reyhanli.bel.tr/ilan/reyhanli-belediye-baskanligi-ilk-defa-atanmak-uzere-memur-alimi-yazili-sinav-kesin-sonuc-ilani": {
     "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "reason": "Kurum bağlantısının içeriği bu kontrolde okunamadı.",
     "evidence": "https://www.reyhanli.bel.tr/ilan/reyhanli-belediye-baskanligi-ilk-defa-atanmak-uzere-memur-alimi-yazili-sinav-kesin-sonuc-ilani",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://www.reyhanli.bel.tr/ilan/reyhanli-belediye-baskanligi-ilk-defa-atanmak-uzere-memur-alim-ilani": {
     "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "reason": "Belediyenin ilan sayfasından bu kontrolde güncel başvuru tarihleri ve kadro tablosu okunamadı.",
     "evidence": "https://www.reyhanli.bel.tr/ilan/reyhanli-belediye-baskanligi-ilk-defa-atanmak-uzere-memur-alim-ilani",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://www.reyhanli.bel.tr/ilan/reyhanli-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-veteriner-hekim-alim-ilani": {
-    "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "checkedAt": "2026-12-19T13:07:38Z",
+    "reason": "Veteriner hekim kadrosu P3 puan türü ve en az 60 puan gerektiriyor.",
     "evidence": "https://www.reyhanli.bel.tr/ilan/reyhanli-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-veteriner-hekim-alim-ilani",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Veteriner hekim kadrosu P3 puan türü ve en az 60 puan gerektiriyor."
   },
   "https://www.reyhanli.bel.tr/ilan/memur-alimi": {
     "status": "ineligible",
@@ -10362,10 +10362,10 @@
   },
   "https://www.reyhanli.bel.tr/duyuru/duyuru/reyhanli-belediye-baskanligi-ilk-defa-atanmak-uzere-sozlesmeli-personel-alimi-kesin-sinav-sonuc-ilani": {
     "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "reason": "Kurum bağlantısının içeriği bu kontrolde okunamadı.",
     "evidence": "https://www.reyhanli.bel.tr/duyuru/duyuru/reyhanli-belediye-baskanligi-ilk-defa-atanmak-uzere-sozlesmeli-personel-alimi-kesin-sinav-sonuc-ilani",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://www.rize.bel.tr/duyuru/sozlesmeli-personel-ziraat-muhendisi-alim-iptali-hakkinda": {
     "status": "cancelled",
@@ -10425,10 +10425,10 @@
     "lastAttempt": "20 Ağustos tarihli başvuru formu. Bu sayfada yeni bir alım ilanı bulunmuyor."
   },
   "https://www.safranbolu.bel.tr/duyurular/saf-bel-kultur-turizm-ticaret-anonim-sirketi-personel-alim-ilani": {
-    "status": "ineligible",
-    "checkedAt": "2026-11-26T20:25:03Z",
-    "reason": "Otopark görevlisi formunda ikamet, mezuniyet aralığı ve yaş koşulları sayılıyor. P94 koşulu bulunmuyor.",
-    "evidence": "https://www.safranbolu.bel.tr/uploads/files/ilan%20(2).pdf",
+    "status": "closed",
+    "checkedAt": "2026-12-19T13:07:38Z",
+    "reason": "Otopark görevlisi başvuruları 3 Aralık 2026 saat 17.30’da kapandı.",
+    "evidence": "https://www.safranbolu.bel.tr/duyurular/saf-bel-kultur-turizm-ticaret-anonim-sirketi-personel-alim-ilani",
     "lastAttempt": "Otopark görevlisi formunda ikamet, mezuniyet aralığı ve yaş koşulları sayılıyor. P94 koşulu bulunmuyor."
   },
   "https://www.safranbolu.bel.tr/duyurular/ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-sinavi-sonuclari-aciklandi": {
@@ -10443,10 +10443,10 @@
   },
   "https://www.safranbolu.bel.tr/duyurular/safranbolu-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani": {
     "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
     "evidence": "https://www.safranbolu.bel.tr/duyurular/safranbolu-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://www.safranbolu.bel.tr/duyurular/kpss-20252-yerlestirme-sonuclarina-gore-kurumumuza-sozlesmeli-avukat-olarak-yerlesen-adaydan-istenen-belgelere-iliskin-duyuru": {
     "status": "closed",
@@ -10550,17 +10550,17 @@
   },
   "https://www.saglik.gov.tr/TR-10494/sozlesmeli-saglik-personeli-atama-ve-nakil-yonetmeligi.html": {
     "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.saglik.gov.tr/TR-10494/sozlesmeli-saglik-personeli-atama-ve-nakil-yonetmeligi.html",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://www.saglik.gov.tr/TR-103626/4924-sozlesmeli-personel-hakkinda-genelge-20231.html": {
     "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.saglik.gov.tr/TR-103626/4924-sozlesmeli-personel-hakkinda-genelge-20231.html",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://www.saglik.gov.tr/TR-10570/sozlesmeli-personeli-alimi-hakkinda-genelge.html": {
     "status": "ineligible",
@@ -10570,11 +10570,11 @@
     "lastAttempt": "Sözleşmeli personel alımına ilişkin genelge."
   },
   "https://www.saglik.gov.tr/TR-11017/halkla-iliskiler-personeli-ve-tibbi-sekreter-istihdami-201032.html": {
-    "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "checkedAt": "2026-12-19T13:07:38Z",
+    "reason": "2010/32 numaralı sağlık personeli istihdamı genelgesi.",
     "evidence": "https://www.saglik.gov.tr/TR-11017/halkla-iliskiler-personeli-ve-tibbi-sekreter-istihdami-201032.html",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "lastAttempt": "2010/32 numaralı sağlık personeli istihdamı genelgesi."
   },
   "https://www.saglik.gov.tr/TR-11002/4b-sozlesmeli-personele-iliskin--saglik-kurulu-raporlari-hakkinda-genelge-200949.html": {
     "status": "ineligible",
@@ -10585,31 +10585,31 @@
   },
   "https://www.saglik.gov.tr/TR-103765/4924-sayili-kanuna-gore-gorev-yapan-sozlesmeli-personelin-hizmet-hedefleri-ile-sozlesme-yenilenmesine-iliskin-usul-ve-esaslar.html": {
     "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.saglik.gov.tr/TR-103765/4924-sayili-kanuna-gore-gorev-yapan-sozlesmeli-personelin-hizmet-hedefleri-ile-sozlesme-yenilenmesine-iliskin-usul-ve-esaslar.html",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://www.saglik.gov.tr/TR-103808/saglik-bakanligi-4b-sozlesmeli-personelininin-yeniden-hizmete-alinmasi-ve-kurum-ici-yer-degisikligine-dair-yonerge.html": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.saglik.gov.tr/TR-103808/saglik-bakanligi-4b-sozlesmeli-personelininin-yeniden-hizmete-alinmasi-ve-kurum-ici-yer-degisikligine-dair-yonerge.html",
-    "checkedAt": "2026-12-13T13:07:12Z",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "checkedAt": "2026-12-19T13:07:38Z",
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://www.saglik.gov.tr/TR-103809/saglik-bakanligi-4b-sozlesmeli-personelinin-yeniden-hizmete-alinmasi-ve-kurum-ici-yer-degisikligine-dair-yonergede-degisiklik-yapilmasi.html": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.saglik.gov.tr/TR-103809/saglik-bakanligi-4b-sozlesmeli-personelinin-yeniden-hizmete-alinmasi-ve-kurum-ici-yer-degisikligine-dair-yonergede-degisiklik-yapilmasi.html",
-    "checkedAt": "2026-12-13T13:07:12Z",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "checkedAt": "2026-12-19T13:07:38Z",
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://www.saglik.gov.tr/TR-103814/sozlesmeli-yonetici-performans-degerlendirme-yonergesi.html": {
     "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.saglik.gov.tr/TR-103814/sozlesmeli-yonetici-performans-degerlendirme-yonergesi.html",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://www.saglik.gov.tr/TR-111576/dis-hekimliginde-uzmanlik-egitimi-giris-sinavi-dus-ve-tipta-yan-dal-uzmanlik-egitimi-giris-sinavi-ydus-hakkinda-kamuoyu-duyurusu.html": {
     "status": "ineligible",
@@ -10643,8 +10643,8 @@
     "status": "pending",
     "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
     "evidence": "https://yhgm.saglik.gov.tr/TR-12092/sozlesmeli-personel-kuralari.html",
-    "checkedAt": "2026-12-13T13:07:12Z",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "checkedAt": "2026-12-19T13:07:38Z",
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://pdb.sbu.edu.tr/duyuru/duyuru/sozlesmeli-bilisim-personeli-alimi-hk/": {
     "status": "pending",
@@ -10660,10 +10660,10 @@
   },
   "https://www.sg.gov.tr/personel-temini": {
     "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "checkedAt": "2026-12-19T13:07:38Z",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
     "evidence": "https://www.sg.gov.tr/personel-temini",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://www.salihli.bel.tr/Duyurular/81": {
     "status": "ineligible",
@@ -10679,25 +10679,25 @@
     "lastAttempt": "Sayfa belediye hizmetini veya mevcut personelin kurum içi işlemini açıklıyor."
   },
   "https://www.sapanca.bel.tr/sayfa/sabita-hizmet-menu": {
-    "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "checkedAt": "2026-12-19T13:07:38Z",
+    "reason": "Sapanca Belediyesinin zabıta hizmetleri menüsü.",
     "evidence": "https://www.sapanca.bel.tr/sayfa/sabita-hizmet-menu",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Sapanca Belediyesinin zabıta hizmetleri menüsü."
   },
   "https://www.sapanca.bel.tr/hizmet/sabita-hizmet-menu": {
-    "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "checkedAt": "2026-12-19T13:07:38Z",
+    "reason": "Sapanca Belediyesinin zabıta hizmetleri menüsü.",
     "evidence": "https://www.sapanca.bel.tr/hizmet/sabita-hizmet-menu",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Sapanca Belediyesinin zabıta hizmetleri menüsü."
   },
   "https://www.saricam.bel.tr/mudurlukler/zabita-mudurlugu-12": {
-    "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "status": "ineligible",
+    "checkedAt": "2026-12-19T13:07:38Z",
+    "reason": "Sarıçam Zabıta Müdürlüğünün görev, yetki ve iletişim bilgileri.",
     "evidence": "https://www.saricam.bel.tr/mudurlukler/zabita-mudurlugu-12",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Sarıçam Zabıta Müdürlüğünün görev, yetki ve iletişim bilgileri."
   },
   "https://www.sarikamis.bel.tr/zabita-mudurlugu-kamu-hizmet-standartlari": {
     "status": "pending",
@@ -17407,16 +17407,17 @@
     "lastAttempt": "Sayfa belediye hizmetini veya mevcut personelin kurum içi işlemini açıklıyor."
   },
   "https://www.kilimli.bel.tr/haber/ogrencilerimizin-sagligi-ve-guvenligi-icin-sahadayiz": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T12:07:06Z",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "status": "ineligible",
+    "reason": "Kilimli Belediyesinin öğrencilerin güvenliğiyle ilgili saha çalışması haberi.",
+    "checkedAt": "2026-12-19T13:07:38Z",
+    "lastAttempt": "Kilimli Belediyesinin öğrencilerin güvenliğiyle ilgili saha çalışması haberi.",
+    "evidence": "https://www.kilimli.bel.tr/haber/ogrencilerimizin-sagligi-ve-guvenligi-icin-sahadayiz"
   },
   "https://www.kilimli.bel.tr/haber/birim/zabita-mudurlugu": {
     "status": "pending",
     "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T12:07:06Z",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "checkedAt": "2026-12-19T13:07:38Z",
+    "lastAttempt": "Resmî bağlantı yeniden kontrol edildi. Açık P94 kadrosu ve başvuru şartları teyit edilemedi."
   },
   "https://www.kilis.bel.tr/index.php/category/haber/hizmet_birimleri/zabita-mudurlugu/": {
     "status": "ineligible",
