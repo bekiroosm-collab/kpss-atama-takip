@@ -8028,10 +8028,10 @@
   },
   "https://kmu.edu.tr/personel/duyuru/41383/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
     "status": "pending",
-    "reason": "Resmî metne bu kontrolde erişilemedi. Yeniden incelenecek.",
+    "reason": "KMÜ bağlantısından duyuru metni alınamadı. Yedek aday çağrısının tarih ve kapsamı doğrulanamadı.",
     "evidence": "https://kmu.edu.tr/personel/duyuru/41383/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr",
-    "checkedAt": "2026-12-13T11:07:27Z",
-    "lastAttempt": "Kaynak açılamadı."
+    "checkedAt": "2026-12-19T04:07:50Z",
+    "lastAttempt": "KMÜ bağlantısından duyuru metni alınamadı. Yedek aday çağrısının tarih ve kapsamı doğrulanamadı."
   },
   "https://kmu.edu.tr/personel/duyuru/41332/28022023-tarihli-sozlesmeli-personel-alim-ilani-degerlendirme-sonuclari/tr": {
     "status": "ineligible",
@@ -8060,10 +8060,10 @@
   },
   "https://kmu.edu.tr/personel/duyuru/40837/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
     "status": "pending",
-    "reason": "Resmî metne bu kontrolde erişilemedi. Yeniden incelenecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "reason": "KMÜ bağlantısından duyuru metni alınamadı. Yedek aday çağrısının tarih ve kapsamı doğrulanamadı.",
+    "checkedAt": "2026-12-19T04:07:50Z",
     "evidence": "https://kmu.edu.tr/personel/duyuru/40837/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "KMÜ bağlantısından duyuru metni alınamadı. Yedek aday çağrısının tarih ve kapsamı doğrulanamadı."
   },
   "https://kmu.edu.tr/personel/duyuru/40777/22072022-tarihli-sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
     "status": "ineligible",
@@ -8081,10 +8081,10 @@
   },
   "https://kmu.edu.tr/personel/duyuru/40661/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
     "status": "pending",
-    "reason": "Resmî metne bu kontrolde erişilemedi. Yeniden incelenecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "reason": "KMÜ bağlantısından duyuru metni alınamadı. Yedek aday çağrısının tarih ve kapsamı doğrulanamadı.",
+    "checkedAt": "2026-12-19T04:07:50Z",
     "evidence": "https://kmu.edu.tr/personel/duyuru/40661/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "KMÜ bağlantısından duyuru metni alınamadı. Yedek aday çağrısının tarih ve kapsamı doğrulanamadı."
   },
   "https://kmu.edu.tr/personel/duyuru/40503/22072022-tarihli-sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
     "status": "ineligible",
@@ -8095,10 +8095,10 @@
   },
   "https://kmu.edu.tr/personel/duyuru/40402/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr": {
     "status": "pending",
-    "reason": "Resmî metne bu kontrolde erişilemedi. Yeniden incelenecek.",
-    "checkedAt": "2026-12-13T11:07:27Z",
+    "reason": "KMÜ bağlantısından duyuru metni alınamadı. Yedek aday çağrısının tarih ve kapsamı doğrulanamadı.",
+    "checkedAt": "2026-12-19T04:07:50Z",
     "evidence": "https://kmu.edu.tr/personel/duyuru/40402/sozlesmeli-personel-alimi-yedek-aday-duyurusu/tr",
-    "lastAttempt": "Kaynak açılamadı."
+    "lastAttempt": "KMÜ bağlantısından duyuru metni alınamadı. Yedek aday çağrısının tarih ve kapsamı doğrulanamadı."
   },
   "https://kmu.edu.tr/personel/duyuru/40304/22072022-tarihli-sozlesmeli-personel-alim-ilani-degerlendirme-sonuclari/tr": {
     "status": "ineligible",
@@ -9367,11 +9367,11 @@
     "checkedAt": "2026-11-20T19:16:11Z"
   },
   "https://www.marmara.edu.tr/notice/marmara-universitesi-sozlesmeli-bilisim-personeli-alim-ilani-1": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T12:07:06Z",
+    "status": "closed",
+    "reason": "Marmara Üniversitesi bu bilişim personeli duyurusunu 12 Kasım 2020 tarihinde yayımladı.",
+    "checkedAt": "2026-12-19T04:07:50Z",
     "evidence": "https://www.marmara.edu.tr/notice/marmara-universitesi-sozlesmeli-bilisim-personeli-alim-ilani-1",
-    "lastAttempt": "Kaynak sorgulandı. Açık P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Marmara Üniversitesi bu bilişim personeli duyurusunu 12 Kasım 2020 tarihinde yayımladı."
   },
   "https://menderes.bel.tr/zabita-amirligi/": {
     "status": "ineligible",
@@ -9663,11 +9663,11 @@
     "lastAttempt": "Yabancı uyruklu öğretim elemanlarına ilişkin sayfa."
   },
   "https://personel.nevsehir.edu.tr/tr/ogretim-uyelerinin-sozlesmeli-olarak-calistirilmasina-ait-kriterler": {
-    "status": "pending",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
-    "checkedAt": "2026-12-13T13:07:12Z",
+    "status": "ineligible",
+    "reason": "Sayfa öğretim üyelerinin sözleşmeli çalıştırılmasına ait ölçütleri içeriyor.",
+    "checkedAt": "2026-12-19T04:07:50Z",
     "evidence": "https://personel.nevsehir.edu.tr/tr/ogretim-uyelerinin-sozlesmeli-olarak-calistirilmasina-ait-kriterler",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "Sayfa öğretim üyelerinin sözleşmeli çalıştırılmasına ait ölçütleri içeriyor."
   },
   "https://personel.nevsehir.edu.tr/tr/57250": {
     "status": "ineligible",
@@ -10648,10 +10648,10 @@
   },
   "https://pdb.sbu.edu.tr/duyuru/duyuru/sozlesmeli-bilisim-personeli-alimi-hk/": {
     "status": "pending",
-    "checkedAt": "2026-12-13T13:07:12Z",
-    "reason": "Resmî bağlantıdan okunabilir ilan metni alınamadı. Kurum duyurusu ve ekleri yeniden kontrol edilecek.",
+    "checkedAt": "2026-12-19T04:07:50Z",
+    "reason": "26 Haziran 2026 tarihli Resmî Gazete eki bulundu. Güncel bir başvuru dönemi doğrulanamadı.",
     "evidence": "https://pdb.sbu.edu.tr/duyuru/duyuru/sozlesmeli-bilisim-personeli-alimi-hk/",
-    "lastAttempt": "İlan içeriğine erişilemedi."
+    "lastAttempt": "26 Haziran 2026 tarihli Resmî Gazete eki bulundu. Güncel bir başvuru dönemi doğrulanamadı."
   },
   "https://pdb.sbu.edu.tr/duyuru/duyuru/gulhane-kulliyesi-surekli-isci-eski-hukumlu-terorle-mucadele-malul-sayilmayacak-sekilde-yaralanan-tmy-ve-engelli-surekli-isci-alim-ilani-kapsaminda-belgelerini-teslim-ederek-sozlu-sinava-katilmaya-hak-kazanan-aday-listesi-hk/": {
     "status": "closed",
@@ -11408,18 +11408,18 @@
     "lastAttempt": "Çalışan sözleşmeli personelin kadroya geçiş duyurusu."
   },
   "https://personeldb.sirnak.edu.tr/tr/menu/sozlesmeli-personel-ilanlari/1921": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "status": "reviewed",
+    "reason": "Kurumun arşiv dizininde 2021, 2022, 2023 ve 2025 ilanlarına bağlantılar var. Dizin tek başına güncel bir alım göstermiyor.",
     "evidence": "https://personeldb.sirnak.edu.tr/tr/menu/sozlesmeli-personel-ilanlari/1921",
-    "checkedAt": "2026-12-13T14:07:39Z",
-    "lastAttempt": "Bağlantı yeniden incelendi. Açık P94 başvurusu doğrulanamadı."
+    "checkedAt": "2026-12-19T04:07:50Z",
+    "lastAttempt": "Kurumun arşiv dizininde 2021, 2022, 2023 ve 2025 ilanlarına bağlantılar var. Dizin tek başına güncel bir alım göstermiyor."
   },
   "https://personeldb.sirnak.edu.tr/tr/menu/surekli-isci-alim-ilanlari/1922": {
-    "status": "pending",
-    "checkedAt": "2026-12-13T14:07:39Z",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
+    "status": "reviewed",
+    "checkedAt": "2026-12-19T04:07:50Z",
+    "reason": "Bu URL sürekli işçi ilanları arşividir. Güncel P94 kadrosu doğrulanamadı.",
     "evidence": "https://personeldb.sirnak.edu.tr/tr/menu/surekli-isci-alim-ilanlari/1922",
-    "lastAttempt": "Bağlantı yeniden incelendi. Açık P94 başvurusu doğrulanamadı."
+    "lastAttempt": "Bu URL sürekli işçi ilanları arşividir. Güncel P94 kadrosu doğrulanamadı."
   },
   "https://www.sisli.bel.tr/duyuru/52/zabita-mudurlugu-antika-pazar-yonetmeligi": {
     "status": "ineligible",
@@ -11658,10 +11658,10 @@
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/36985-2026-tipta-yan-dal-uzmanlik-egitimi-giris-sinavi-ydus-yerlestirme-sonuclari-kapsaminda-universitemize-yerlesenlerin-dikkatine": {
     "status": "pending",
-    "reason": "Kurum bağlantısı bu kontrolde açılamadı. İlan şartları yeniden incelenecek.",
-    "checkedAt": "2026-12-13T14:07:39Z",
+    "reason": "Üniversitenin duyuru metnine erişilemedi.",
+    "checkedAt": "2026-12-19T04:07:50Z",
     "evidence": "https://www.cumhuriyet.edu.tr/personel/duyuru/36985-2026-tipta-yan-dal-uzmanlik-egitimi-giris-sinavi-ydus-yerlestirme-sonuclari-kapsaminda-universitemize-yerlesenlerin-dikkatine",
-    "lastAttempt": "Resmî bağlantı yeniden denendi. Belge içeriğine erişilemedi."
+    "lastAttempt": "Üniversitenin duyuru metnine erişilemedi."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/36950-2026-dis-hekimliginde-uzmanlik-egitimi-giris-sinavi-dus-1-donem-yerlestirme-sonuclari-kapsaminda-universitemizde-egitim-almaya-hak-kazananlarin-dikkatine": {
     "status": "ineligible",
@@ -11678,11 +11678,11 @@
     "lastAttempt": "Sayfanın konusu “Personel Daire Başkanlığı - Sivas Cumhuriyet Üniversitesi”. Açık bir P94 personel alımı içermiyor."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/36245-2025-tipta-yan-dal-uzmanlik-egitimi-giris-sinavi-ydus-2-donem-yerlestirme-sonuclari": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T14:07:39Z",
+    "status": "ineligible",
+    "reason": "Duyuru 2025 uzmanlık eğitimi sınavının yerleştirme sonuçlarına ilişkin.",
+    "checkedAt": "2026-12-19T04:07:50Z",
     "evidence": "https://www.cumhuriyet.edu.tr/personel/duyuru/36245-2025-tipta-yan-dal-uzmanlik-egitimi-giris-sinavi-ydus-2-donem-yerlestirme-sonuclari",
-    "lastAttempt": "Resmî bağlantı yeniden denendi. Belge içeriğine erişilemedi."
+    "lastAttempt": "Duyuru 2025 uzmanlık eğitimi sınavının yerleştirme sonuçlarına ilişkin."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/36052-sozlesmeli-personel-on-ucuncu-yedek-alim-duyurusu": {
     "status": "closed",
@@ -11706,11 +11706,11 @@
     "lastAttempt": "Resmî bağlantı yeniden denendi. Belge içeriğine erişilemedi."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/26206-2025-dis-hekimliginde-uzmanlik-egitimi-giris-sinavi-dus-2-donem-yerlestirme-sonuclari-kapsaminda-universitemizde-egitim-almaya-hak-kazananlarin-dikkatine": {
-    "status": "pending",
-    "reason": "İlanın P94 şartı ve başvuru tarihleri kurum metninde birlikte doğrulanamadı.",
-    "checkedAt": "2026-12-13T14:07:39Z",
+    "status": "ineligible",
+    "reason": "Duyuru 2025 uzmanlık eğitimi sınavının yerleştirme sonuçlarına ilişkin.",
+    "checkedAt": "2026-12-19T04:07:50Z",
     "evidence": "https://www.cumhuriyet.edu.tr/personel/duyuru/26206-2025-dis-hekimliginde-uzmanlik-egitimi-giris-sinavi-dus-2-donem-yerlestirme-sonuclari-kapsaminda-universitemizde-egitim-almaya-hak-kazananlarin-dikkatine",
-    "lastAttempt": "Resmî bağlantı yeniden denendi. Belge içeriğine erişilemedi."
+    "lastAttempt": "Duyuru 2025 uzmanlık eğitimi sınavının yerleştirme sonuçlarına ilişkin."
   },
   "https://www.cumhuriyet.edu.tr/personel/duyuru/35486-2025-tipta-uzmanlik-egitimi-giris-sinavi-tus-2-donem-ek-yerlestirme-sonuclari-kapsaminda-universitemizde-egitim-almaya-hak-kazananlarin-dikkatine": {
     "status": "pending",
@@ -20064,11 +20064,11 @@
     "lastAttempt": "Açık P94 başvurusu doğrulanamadı. Bağlantı yeniden incelenecek."
   },
   "https://www.esk.gov.tr/tr/17485/Yeni-4857-Sayili-Kanuna-T-bi-Surekli-Isci-Statusunde-Engelli-Eski-Hukumlu-ve-Terorle-Mucadelede-Malul-Sayilmayacak-Sekilde-Yaralanan-Niteliklerini-Haiz-Personel-Alimi-Hakkinda-Duyuru": {
-    "status": "pending",
-    "reason": "Kurumun 2 Aralık ilanı ve 4 kişilik nitelik tablosu okundu. Ortaöğretim kabul ediliyor. P94 şartını doğrulamak için ilgili İŞKUR talebi bekleniyor.",
-    "evidence": "https://www.esk.gov.tr/upload/Node/17485/files/SUREKLI_ISCI_STATUSUNDE_ENGELLI_ESKI_HUKUMLU_VE_TERORLE_MUCADELEDE_MALUL_SAYILMAYACAK_SEKILDE_YARALANAN_PERSONEL_ALIMI_NITELIK_NICELIK_TABLOSU.pdf",
-    "checkedAt": "2026-12-13T19:07:52Z",
-    "lastAttempt": "Açık P94 başvurusu doğrulanamadı. Bağlantı yeniden incelenecek."
+    "status": "closed",
+    "reason": "İŞKUR başvurularından sonra evrak teslimi de 18 Aralık mesai bitiminde sona erdi.",
+    "evidence": "https://www.esk.gov.tr/tr/17503/Yeni-4857-Sayili-Kanuna-Tabi-Surekli-Isci-Alimi-Hakkinda-Duyuru-Evrak-Kontrolu",
+    "checkedAt": "2026-12-19T04:07:50Z",
+    "lastAttempt": "İŞKUR başvurularından sonra evrak teslimi de 18 Aralık mesai bitiminde sona erdi."
   },
   "https://omerhalisdemir.edu.tr/personel/personel/duyuru/97027": {
     "status": "closed",
@@ -24395,5 +24395,12 @@
     "lastAttempt": "18 Aralık tarihli haber, zabıta ekiplerinin kamera kullanımını anlatıyor. Personel başvurusu içermiyor.",
     "checkedAt": "2026-12-19T02:07:22Z",
     "evidence": "https://www.deski.gov.tr/haber/buyuksehir-zabitasi-nda-kamerali-yeni-donem"
+  },
+  "https://atk.gov.tr/haber14.12.26.html": {
+    "status": "closed",
+    "checkedAt": "2026-12-19T04:07:50Z",
+    "reason": "Başvurular 6 Aralık’ta kapandı. 21–29 Aralık tarihleri sözlü sınav içindir.",
+    "lastAttempt": "Başvurular 6 Aralık’ta kapandı. 21–29 Aralık tarihleri sözlü sınav içindir.",
+    "evidence": "https://atk.gov.tr/haber14.12.26.html"
   }
 }
